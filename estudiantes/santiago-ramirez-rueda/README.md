@@ -1,0 +1,26 @@
+# Santiago Ramirez Rueda
+
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 11:33. Las notas manuales van en [bitacora.md](bitacora.md).
+
+| Campo | Valor |
+|---|---|
+| Correo | santi2remprendedor@gmail.com |
+| Teléfono | +34626983072 |
+| Usuario Skool |  |
+| País | España |
+| Fecha de ingreso | 2026-11-28 (10 días) |
+| Fin de contrato |  ·  |
+| Closer |  |
+| CSM | Giomar |
+| Líder | Luis |
+| Estado Airtable | ACTIVO |
+
+## Estado actual
+- **Salud:** atención
+- **Entregables:** 3/15 aprobados · 0 vencidos ([detalle](entregables.md))
+- **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
+- **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
+- **Último contacto registrado:** 2026-12-07 · 1a1 CSM
+
+## Observaciones
+_Sin observaciones en Airtable._

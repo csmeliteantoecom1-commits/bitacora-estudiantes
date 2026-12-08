@@ -1,0 +1,21 @@
+# Entregables · Jhonatan Legarda Perez
+
+_Generado desde Airtable · 2026-12-08 11:33_
+
+| Código | Entregable | Vence | Estado |
+|---|---|---|---|
+| E01 | Visión Planner | 2026-10-19 | vencido |
+| E02 | Registro Dropi | 2026-10-20 | vencido |
+| E03 | Lista de productos ganadores | 2026-10-26 | vencido |
+| E04 | Crea tu tienda | 2026-10-25 | vencido |
+| E05 | Configuración Shopify | 2026-10-26 | vencido |
+| E06 | Releasit | 2026-10-27 | vencido |
+| E07 | Product page | 2026-11-01 | vencido |
+| E08 | Creativos | 2026-11-06 | vencido |
+| E09 | Examen de logística | 2026-11-14 | vencido |
+| E10 | Contabilidad | 2026-11-21 | vencido |
+| E11 | Campaña interacción FB | 2026-11-22 | vencido |
+| E12 | Análisis métricas Facebook | 2026-11-25 | vencido |
+| E13 | Contingencia Facebook | 2026-11-29 | vencido |
+| E14 | Análisis métricas TikTok | 2026-12-05 | vencido |
+| E15 | Contingencia TikTok | 2026-12-05 | vencido |

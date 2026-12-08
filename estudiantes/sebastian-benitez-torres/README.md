@@ -1,0 +1,26 @@
+# Sebastian benitez torres
+
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 11:33. Las notas manuales van en [bitacora.md](bitacora.md).
+
+| Campo | Valor |
+|---|---|
+| Correo | tinox784@gmail.com |
+| Teléfono | +573000026552 |
+| Usuario Skool |  |
+| País | medellin |
+| Fecha de ingreso | 2026-11-10 (28 días) |
+| Fin de contrato |  ·  |
+| Closer |  |
+| CSM | Giomar |
+| Líder |  |
+| Estado Airtable | ACTIVO |
+
+## Estado actual
+- **Salud:** en riesgo
+- **Entregables:** 2/15 aprobados · 5 vencidos ([detalle](entregables.md))
+- **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
+- **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
+- **Último contacto registrado:** 2026-12-04 · 1a1 CSM
+
+## Observaciones
+_Sin observaciones en Airtable._

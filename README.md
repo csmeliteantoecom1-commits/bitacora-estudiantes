@@ -26,7 +26,7 @@ responder en segundos: *¿cómo va este estudiante y qué ha pasado con él?*
 │       ├── entregables.md    ← estado de cada entregable
 │       ├── asistencia.md     ← clases en vivo, subgrupos y reuniones
 │       └── bitacora.md       ← historial cronológico (1a1, DMs, llamadas, notas CSM)
-└── estudiantes/
+
     └── <apellido-nombre>/    ← una carpeta por estudiante, misma forma que la plantilla
 ```
 
@@ -69,3 +69,11 @@ Mensajes de commit sugeridos: `pago: perez-juan cuota 3`, `entregable: perez-jua
 - *¿Quién debe cuotas?* → buscar `vencida` en `estudiantes/*/pagos.md`.
 - *¿Quién está en riesgo?* → columna Estado en `INDICE.md`.
 - *¿Qué pasó con X?* → `estudiantes/<x>/README.md` (resumen) y `bitacora.md` (detalle).
+
+## Actualización automática (cada 12 horas)
+
+Una tarea programada lee Airtable (Estudiantes, 💳 Cuotas y ☎️ Llamadas CSM/Onboarding),
+ejecuta `scripts/construir.py` y hace commit aquí. Regenera `README.md`, `entregables.md`,
+`pagos.md`, `asistencia.md` de cada estudiante y el `INDICE.md`. En `bitacora.md` solo
+**agrega** llamadas nuevas (marcadas `<!-- auto:... -->`) y conserva todo lo escrito a mano.
+Por eso las notas manuales van siempre en `bitacora.md`. También actualiza el panel visual.
