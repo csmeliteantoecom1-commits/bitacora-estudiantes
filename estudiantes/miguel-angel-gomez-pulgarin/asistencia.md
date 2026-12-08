@@ -1,6 +1,6 @@
-# Asistencia · Miguel Angel Gomez Pulgarin
+# Asistencia · Miguel Angel  Gomez Pulgarin
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-08 11:33_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-08 18:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # DIEGO ANDRE QUINTANA ENCINAS
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 11:33. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -13,7 +13,7 @@
 | Closer | Moises |
 | CSM | Giomar |
 | Líder | Wilton |
-| Estado Airtable | ACTIVO |
+| Estado Airtable | EXTENSIÓN SIN PAGO |
 
 ## Estado actual
 - **Salud:** en riesgo

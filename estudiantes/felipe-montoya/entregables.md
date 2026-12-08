@@ -1,6 +1,6 @@
 # Entregables · Felipe Montoya
 
-_Generado desde Airtable · 2026-12-08 11:33_
+_Generado desde Airtable · 2026-12-08 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

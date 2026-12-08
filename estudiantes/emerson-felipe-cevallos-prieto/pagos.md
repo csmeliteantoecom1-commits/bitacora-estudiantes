@@ -1,6 +1,6 @@
 # Pagos · Emerson Felipe Cevallos Prieto
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-08 11:33_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-08 18:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

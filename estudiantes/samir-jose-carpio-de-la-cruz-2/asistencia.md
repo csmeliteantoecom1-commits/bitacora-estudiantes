@@ -1,6 +1,6 @@
 # Asistencia · Samir José Carpio de la cruz
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-08 11:33_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-08 18:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

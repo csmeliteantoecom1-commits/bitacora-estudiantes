@@ -1,14 +1,14 @@
 # Entregables · Juan Camilo Hernandez
 
-_Generado desde Airtable · 2026-12-08 11:33_
+_Generado desde Airtable · 2026-12-08 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-12-03 | aprobado |
-| E02 | Registro Dropi | 2026-12-04 | vencido |
-| E03 | Lista de productos ganadores | 2026-12-10 | vencido |
-| E04 | Crea tu tienda | 2026-12-09 | próximo |
-| E05 | Configuración Shopify | 2026-12-10 | próximo |
+| E02 | Registro Dropi | 2026-12-04 | aprobado |
+| E03 | Lista de productos ganadores | 2026-12-10 | por revisar |
+| E04 | Crea tu tienda | 2026-12-09 | aprobado |
+| E05 | Configuración Shopify | 2026-12-10 | aprobado |
 | E06 | Releasit | 2026-12-11 | próximo |
 | E07 | Product page | 2026-12-16 | próximo |
 | E08 | Creativos | 2026-12-21 | próximo |

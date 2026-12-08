@@ -1,11 +1,11 @@
 # Entregables · Leidy Tatiana  Lugo Holguin
 
-_Generado desde Airtable · 2026-12-08 11:33_
+_Generado desde Airtable · 2026-12-08 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-12-05 | aprobado |
-| E02 | Registro Dropi | 2026-12-06 | vencido |
+| E02 | Registro Dropi | 2026-12-06 | aprobado |
 | E03 | Lista de productos ganadores | 2026-12-12 | próximo |
 | E04 | Crea tu tienda | 2026-12-11 | próximo |
 | E05 | Configuración Shopify | 2026-12-12 | próximo |
