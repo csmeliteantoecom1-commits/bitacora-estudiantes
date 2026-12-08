@@ -32,8 +32,8 @@ responder en segundos: *¿cómo va este estudiante y qué ha pasado con él?*
 
 ## Convenciones
 
-- **Nombre de carpeta:** `apellido-nombre` en minúsculas, sin tildes ni ñ, con guiones.
-  Ej.: `perez-juan`, `munoz-maria-jose`. Si hay homónimos, agregar sufijo: `perez-juan-2`.
+- **Nombre de carpeta:** nombre completo como está en Airtable, en minúsculas, sin tildes ni ñ, con guiones.
+  Ej.: `juan-perez`, `maria-jose-munoz`. Si hay homónimos, se agrega sufijo: `juan-perez-2`.
 - **Fechas:** siempre `AAAA-MM-DD`.
 - **Montos:** número + moneda, ej. `350 USD`, `1.200.000 COP`.
 - **Estados del estudiante:** `activo` · `pausado` · `en riesgo` · `offboarding` · `finalizado` · `retirado`.
@@ -46,10 +46,10 @@ responder en segundos: *¿cómo va este estudiante y qué ha pasado con él?*
 
 ## Cómo dar de alta a un estudiante
 
-1. Copiar `plantillas/estudiante/` a `estudiantes/<apellido-nombre>/`.
+1. Copiar `plantillas/estudiante/` a `estudiantes/<nombre-apellido>/`.
 2. Llenar la ficha (`README.md`) con los datos básicos y el CSM asignado.
 3. Agregar el renglón en `INDICE.md`.
-4. Commit: `alta: <apellido-nombre>`.
+4. Commit: `alta: <nombre-apellido>`.
 
 ## Cómo actualizar
 
