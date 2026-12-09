@@ -1,6 +1,6 @@
 # Entregables · Laura Piazzalunga
 
-_Generado desde Airtable · 2026-12-09 06:42_
+_Generado desde Airtable · 2026-12-09 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generado desde Airtable · 2026-12-09 06:42_
 | E04 | Crea tu tienda | 2026-11-08 | aprobado |
 | E05 | Configuración Shopify | 2026-11-09 | aprobado |
 | E06 | Releasit | 2026-11-10 | aprobado |
-| E07 | Product page | 2026-11-15 | vencido |
+| E07 | Product page | 2026-11-15 | aprobado |
 | E08 | Creativos | 2026-11-20 | vencido |
 | E09 | Examen de logística | 2026-11-28 | vencido |
 | E10 | Contabilidad | 2026-12-05 | vencido |

@@ -1,6 +1,6 @@
 # Entregables · Valeria Molina Cairasco
 
-_Generado desde Airtable · 2026-12-09 06:42_
+_Generado desde Airtable · 2026-12-09 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -15,7 +15,7 @@ _Generado desde Airtable · 2026-12-09 06:42_
 | E09 | Examen de logística | 2026-11-14 | aprobado |
 | E10 | Contabilidad | 2026-11-21 | aprobado |
 | E11 | Campaña interacción FB | 2026-11-22 | aprobado |
-| E12 | Análisis métricas Facebook | 2026-11-25 | vencido |
+| E12 | Análisis métricas Facebook | 2026-11-25 | aprobado |
 | E13 | Contingencia Facebook | 2026-11-29 | vencido |
 | E14 | Análisis métricas TikTok | 2026-12-05 | vencido |
 | E15 | Contingencia TikTok | 2026-12-05 | vencido |

@@ -1,14 +1,14 @@
 # Entregables · Viviana Andrea Vasquez
 
-_Generado desde Airtable · 2026-12-09 06:42_
+_Generado desde Airtable · 2026-12-09 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner |  | aprobado |
 | E02 | Registro Dropi |  | aprobado |
-| E03 | Lista de productos ganadores |  | por revisar |
+| E03 | Lista de productos ganadores |  | aprobado |
 | E04 | Crea tu tienda |  | aprobado |
-| E05 | Configuración Shopify |  | próximo |
+| E05 | Configuración Shopify |  | aprobado |
 | E06 | Releasit |  | próximo |
 | E07 | Product page |  | próximo |
 | E08 | Creativos |  | próximo |

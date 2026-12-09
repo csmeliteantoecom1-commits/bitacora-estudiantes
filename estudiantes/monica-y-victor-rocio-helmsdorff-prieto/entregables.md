@@ -1,6 +1,6 @@
 # Entregables · Mónica y Victor  Rocío Helmsdorff Prieto
 
-_Generado desde Airtable · 2026-12-09 06:42_
+_Generado desde Airtable · 2026-12-09 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

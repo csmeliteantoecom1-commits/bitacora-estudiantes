@@ -1,6 +1,6 @@
 # Pagos · Fernando Daniel Sierra Amaris
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-09 06:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-09 18:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|
