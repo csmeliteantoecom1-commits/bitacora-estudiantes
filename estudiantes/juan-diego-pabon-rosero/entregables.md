@@ -1,6 +1,6 @@
 # Entregables · Juan Diego Pabon Rosero
 
-_Generado desde Airtable · 2026-12-08 18:42_
+_Generado desde Airtable · 2026-12-09 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -14,7 +14,7 @@ _Generado desde Airtable · 2026-12-08 18:42_
 | E08 | Creativos | 2026-11-18 | aprobado |
 | E09 | Examen de logística | 2026-11-26 | aprobado |
 | E10 | Contabilidad | 2026-12-03 | aprobado |
-| E11 | Campaña interacción FB | 2026-12-04 | vencido |
+| E11 | Campaña interacción FB | 2026-12-04 | aprobado |
 | E12 | Análisis métricas Facebook | 2026-12-07 | vencido |
 | E13 | Contingencia Facebook | 2026-12-11 | próximo |
 | E14 | Análisis métricas TikTok | 2026-12-17 | próximo |

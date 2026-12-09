@@ -1,6 +1,6 @@
 # Entregables · María Paula Grimaldos
 
-_Generado desde Airtable · 2026-12-08 18:42_
+_Generado desde Airtable · 2026-12-09 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -14,7 +14,7 @@ _Generado desde Airtable · 2026-12-08 18:42_
 | E08 | Creativos | 2026-11-23 | vencido |
 | E09 | Examen de logística | 2026-12-01 | pendiente |
 | E10 | Contabilidad | 2026-12-08 | vencido |
-| E11 | Campaña interacción FB | 2026-12-09 | próximo |
+| E11 | Campaña interacción FB | 2026-12-09 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-12 | próximo |
 | E13 | Contingencia Facebook | 2026-12-16 | próximo |
 | E14 | Análisis métricas TikTok | 2026-12-22 | próximo |

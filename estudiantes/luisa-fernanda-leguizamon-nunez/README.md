@@ -1,6 +1,6 @@
 # Luisa Fernanda Leguizamon Nuñez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +61420562967 |
 | Usuario Skool | luisaleguizamon23@gmail.com |
 | País | Australia |
-| Fecha de ingreso | 2026-10-20 (49 días) |
+| Fecha de ingreso | 2026-10-20 (50 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Luisa |

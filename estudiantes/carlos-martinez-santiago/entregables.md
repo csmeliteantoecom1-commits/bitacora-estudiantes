@@ -1,6 +1,6 @@
 # Entregables · Carlos Martinez Santiago
 
-_Generado desde Airtable · 2026-12-08 18:42_
+_Generado desde Airtable · 2026-12-09 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -10,8 +10,8 @@ _Generado desde Airtable · 2026-12-08 18:42_
 | E04 | Crea tu tienda | 2026-10-11 | aprobado |
 | E05 | Configuración Shopify | 2026-10-12 | aprobado |
 | E06 | Releasit | 2026-10-13 | aprobado |
-| E07 | Product page | 2026-10-18 | por revisar |
-| E08 | Creativos | 2026-10-23 | por revisar |
+| E07 | Product page | 2026-10-18 | aprobado |
+| E08 | Creativos | 2026-10-23 | aprobado |
 | E09 | Examen de logística | 2026-10-31 | pendiente |
 | E10 | Contabilidad | 2026-11-07 | vencido |
 | E11 | Campaña interacción FB | 2026-11-08 | vencido |

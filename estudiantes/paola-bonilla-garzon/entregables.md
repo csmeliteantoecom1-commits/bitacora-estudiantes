@@ -1,6 +1,6 @@
 # Entregables · Paola Bonilla Garzon
 
-_Generado desde Airtable · 2026-12-08 18:42_
+_Generado desde Airtable · 2026-12-09 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Generado desde Airtable · 2026-12-08 18:42_
 | E07 | Product page | 2026-11-19 | vencido |
 | E08 | Creativos | 2026-11-24 | vencido |
 | E09 | Examen de logística | 2026-12-02 | vencido |
-| E10 | Contabilidad | 2026-12-09 | próximo |
+| E10 | Contabilidad | 2026-12-09 | vencido |
 | E11 | Campaña interacción FB | 2026-12-10 | próximo |
 | E12 | Análisis métricas Facebook | 2026-12-13 | próximo |
 | E13 | Contingencia Facebook | 2026-12-17 | próximo |

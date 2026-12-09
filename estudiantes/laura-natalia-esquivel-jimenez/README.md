@@ -1,6 +1,6 @@
 # LAURA NATALIA ESQUIVEL JIMENEZ
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | laura_natalia01@hotmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-09-18 (81 días) |
+| Fecha de ingreso | 2026-09-18 (82 días) |
 | Fin de contrato | 2027-03-18 · Firmado |
 | Closer | Otro |
 | CSM | Luisa |

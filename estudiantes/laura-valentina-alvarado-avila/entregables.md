@@ -1,6 +1,6 @@
 # Entregables · LAURA VALENTINA ALVARADO AVILA
 
-_Generado desde Airtable · 2026-12-08 18:42_
+_Generado desde Airtable · 2026-12-09 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -16,6 +16,6 @@ _Generado desde Airtable · 2026-12-08 18:42_
 | E10 | Contabilidad | 2026-12-01 | aprobado |
 | E11 | Campaña interacción FB | 2026-12-02 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-05 | vencido |
-| E13 | Contingencia Facebook | 2026-12-09 | próximo |
+| E13 | Contingencia Facebook | 2026-12-09 | vencido |
 | E14 | Análisis métricas TikTok | 2026-12-15 | próximo |
 | E15 | Contingencia TikTok | 2026-12-15 | próximo |

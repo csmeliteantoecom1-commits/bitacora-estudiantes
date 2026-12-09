@@ -1,6 +1,6 @@
 # María Quinche
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +593979944450 |
 | Usuario Skool | quinchemaria87@gmail.com |
 | País | Ecuador |
-| Fecha de ingreso | 2026-10-05 (64 días) |
+| Fecha de ingreso | 2026-10-05 (65 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

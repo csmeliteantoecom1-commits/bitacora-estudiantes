@@ -1,6 +1,6 @@
 # Joan Steven Ariza Mejía
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-07-23 (138 días) |
+| Fecha de ingreso | 2026-07-23 (139 días) |
 | Fin de contrato | 2027-01-23 · Firmado |
 | Closer | Moises |
 | CSM | Wilton |

@@ -1,6 +1,6 @@
 # Miguel Angel  Villoria Olaya
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573118874226 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-10-19 (50 días) |
+| Fecha de ingreso | 2026-10-19 (51 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |

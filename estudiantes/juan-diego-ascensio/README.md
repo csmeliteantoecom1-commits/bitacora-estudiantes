@@ -1,6 +1,6 @@
 # Juan diego Ascensio
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @juan-diego-ascensio-9765 |
 | País | COLOMBIA |
-| Fecha de ingreso | 2025-07-14 (512 días) |
+| Fecha de ingreso | 2025-07-14 (513 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

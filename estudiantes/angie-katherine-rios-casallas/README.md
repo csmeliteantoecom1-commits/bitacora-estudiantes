@@ -1,6 +1,6 @@
 # Angie Katherine Rios Casallas
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-08 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-04-10 (242 días) |
+| Fecha de ingreso | 2026-04-10 (243 días) |
 | Fin de contrato | 2026-10-13 · Firmado |
 | Closer | Luz Maria |
 | CSM | Wilton |

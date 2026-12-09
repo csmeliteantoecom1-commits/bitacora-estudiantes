@@ -1,6 +1,6 @@
 # Entregables · Marleivy Sánchez Martínez
 
-_Generado desde Airtable · 2026-12-08 18:42_
+_Generado desde Airtable · 2026-12-09 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -11,11 +11,11 @@ _Generado desde Airtable · 2026-12-08 18:42_
 | E05 | Configuración Shopify | 2026-11-09 | aprobado |
 | E06 | Releasit | 2026-11-10 | aprobado |
 | E07 | Product page | 2026-11-15 | pendiente |
-| E08 | Creativos | 2026-11-20 | por revisar |
+| E08 | Creativos | 2026-11-20 | aprobado |
 | E09 | Examen de logística | 2026-11-28 | vencido |
 | E10 | Contabilidad | 2026-12-05 | vencido |
 | E11 | Campaña interacción FB | 2026-12-06 | vencido |
-| E12 | Análisis métricas Facebook | 2026-12-09 | próximo |
+| E12 | Análisis métricas Facebook | 2026-12-09 | vencido |
 | E13 | Contingencia Facebook | 2026-12-13 | próximo |
 | E14 | Análisis métricas TikTok | 2026-12-19 | próximo |
 | E15 | Contingencia TikTok | 2026-12-19 | próximo |

@@ -1,6 +1,6 @@
 # Entregables · Rodrigo Sebastián Valdebenito Vallejos
 
-_Generado desde Airtable · 2026-12-08 18:42_
+_Generado desde Airtable · 2026-12-09 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

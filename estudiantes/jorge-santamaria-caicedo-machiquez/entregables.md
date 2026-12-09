@@ -1,6 +1,6 @@
 # Entregables · Jorge Santamaria  Caicedo Machiquez
 
-_Generado desde Airtable · 2026-12-08 18:42_
+_Generado desde Airtable · 2026-12-09 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Generado desde Airtable · 2026-12-08 18:42_
 | E07 | Product page | 2026-11-14 | aprobado |
 | E08 | Creativos | 2026-11-19 | aprobado |
 | E09 | Examen de logística | 2026-11-27 | aprobado |
-| E10 | Contabilidad | 2026-12-04 | vencido |
+| E10 | Contabilidad | 2026-12-04 | aprobado |
 | E11 | Campaña interacción FB | 2026-12-05 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-08 | vencido |
 | E13 | Contingencia Facebook | 2026-12-12 | próximo |
