@@ -1,10 +1,10 @@
 # Alba Lucero Avila López
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
-| Correo | alal.2@hotmail.com |
+| Correo | ofertasexpress2027@gmail.com |
 | Teléfono |  |
 | Usuario Skool |  |
 | País |  |
