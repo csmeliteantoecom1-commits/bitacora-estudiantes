@@ -1,6 +1,6 @@
 # Entregables · Paula Verano
 
-_Generado desde Airtable · 2026-12-09 18:42_
+_Generado desde Airtable · 2026-12-10 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -17,5 +17,5 @@ _Generado desde Airtable · 2026-12-09 18:42_
 | E11 | Campaña interacción FB | 2026-11-27 | aprobado |
 | E12 | Análisis métricas Facebook | 2026-11-30 | vencido |
 | E13 | Contingencia Facebook | 2026-12-04 | aprobado |
-| E14 | Análisis métricas TikTok | 2026-12-10 | próximo |
-| E15 | Contingencia TikTok | 2026-12-10 | próximo |
+| E14 | Análisis métricas TikTok | 2026-12-10 | vencido |
+| E15 | Contingencia TikTok | 2026-12-10 | vencido |

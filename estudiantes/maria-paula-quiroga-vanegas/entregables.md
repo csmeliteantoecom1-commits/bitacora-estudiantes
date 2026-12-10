@@ -1,6 +1,6 @@
 # Entregables · Maria Paula Quiroga Vanegas
 
-_Generado desde Airtable · 2026-12-09 18:42_
+_Generado desde Airtable · 2026-12-10 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -9,7 +9,7 @@ _Generado desde Airtable · 2026-12-09 18:42_
 | E03 | Lista de productos ganadores | 2026-12-09 | vencido |
 | E04 | Crea tu tienda | 2026-12-08 | vencido |
 | E05 | Configuración Shopify | 2026-12-09 | vencido |
-| E06 | Releasit | 2026-12-10 | próximo |
+| E06 | Releasit | 2026-12-10 | vencido |
 | E07 | Product page | 2026-12-15 | próximo |
 | E08 | Creativos | 2026-12-20 | próximo |
 | E09 | Examen de logística | 2026-12-28 | próximo |

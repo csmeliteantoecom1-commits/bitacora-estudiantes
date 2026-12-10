@@ -1,12 +1,12 @@
 # Entregables · Verónica vergara Arenas
 
-_Generado desde Airtable · 2026-12-09 18:42_
+_Generado desde Airtable · 2026-12-10 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-11-19 | aprobado |
 | E02 | Registro Dropi | 2026-11-20 | aprobado |
-| E03 | Lista de productos ganadores | 2026-11-26 | por revisar |
+| E03 | Lista de productos ganadores | 2026-11-26 | aprobado |
 | E04 | Crea tu tienda | 2026-11-25 | aprobado |
 | E05 | Configuración Shopify | 2026-11-26 | aprobado |
 | E06 | Releasit | 2026-11-27 | vencido |

@@ -1,6 +1,6 @@
 # Jolarnis Maldonado
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | jolarnisi1209@gmail.com |
 | País | España |
-| Fecha de ingreso | 2026-07-28 (134 días) |
+| Fecha de ingreso | 2026-07-28 (135 días) |
 | Fin de contrato | 2027-01-29 · Firmado |
 | Closer | Otro |
 | CSM | Giomar |

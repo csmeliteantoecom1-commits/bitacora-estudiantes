@@ -1,6 +1,6 @@
 # Juan Diego Pabon Rosero
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573177060026 |
 | Usuario Skool | jund5560@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-10-26 (44 días) |
+| Fecha de ingreso | 2026-10-26 (45 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

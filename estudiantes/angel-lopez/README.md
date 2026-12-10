@@ -1,6 +1,6 @@
 # Ángel López
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-05-17 (206 días) |
+| Fecha de ingreso | 2026-05-17 (207 días) |
 | Fin de contrato | 2026-11-16 · Firmado |
 | Closer | Moises |
 | CSM | Wilton |

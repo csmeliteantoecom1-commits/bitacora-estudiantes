@@ -1,6 +1,6 @@
 # Elias Varela
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @elias-varela-2999 |
 | País | Colombia |
-| Fecha de ingreso | 2025-04-04 (614 días) |
+| Fecha de ingreso | 2025-04-04 (615 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

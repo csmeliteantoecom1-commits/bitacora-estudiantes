@@ -1,6 +1,6 @@
-# Entregables · Camilo Andrés Guzmán Guzmán
+# Entregables · Camilo Andres Guzman Guzman
 
-_Generado desde Airtable · 2026-12-09 18:42_
+_Generado desde Airtable · 2026-12-10 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

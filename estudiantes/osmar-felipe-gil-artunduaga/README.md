@@ -1,6 +1,6 @@
 # osmar felipe gil artunduaga
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573153076828 |
 | Usuario Skool |  |
 | País | colombia |
-| Fecha de ingreso | 2026-11-25 (14 días) |
+| Fecha de ingreso | 2026-11-25 (15 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |
@@ -20,7 +20,7 @@
 - **Entregables:** 2/15 aprobados · 3 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-11-30 · 1a1 CSM
+- **Último contacto registrado:** 2026-12-12 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

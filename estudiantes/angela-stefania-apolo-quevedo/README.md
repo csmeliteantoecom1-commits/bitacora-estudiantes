@@ -1,6 +1,6 @@
 # Angela Stefanía  Apolo Quevedo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +593980705350 |
 | Usuario Skool | @angela-apolo-8459 |
 | País | Ecuador |
-| Fecha de ingreso | 2026-03-03 (281 días) |
+| Fecha de ingreso | 2026-03-03 (282 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

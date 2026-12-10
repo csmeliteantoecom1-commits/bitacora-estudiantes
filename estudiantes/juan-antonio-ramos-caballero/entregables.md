@@ -1,6 +1,6 @@
 # Entregables · Juan Antonio Ramos Caballero
 
-_Generado desde Airtable · 2026-12-09 18:42_
+_Generado desde Airtable · 2026-12-10 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-09 18:42_
 | E06 | Releasit | 2026-11-22 | vencido |
 | E07 | Product page | 2026-11-27 | vencido |
 | E08 | Creativos | 2026-12-02 | vencido |
-| E09 | Examen de logística | 2026-12-10 | próximo |
+| E09 | Examen de logística | 2026-12-10 | vencido |
 | E10 | Contabilidad | 2026-12-17 | próximo |
 | E11 | Campaña interacción FB | 2026-12-18 | próximo |
 | E12 | Análisis métricas Facebook | 2026-12-21 | próximo |

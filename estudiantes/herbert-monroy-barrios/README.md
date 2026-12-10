@@ -1,6 +1,6 @@
 # Herbert Monroy Barrios
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-09 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573245632206 |
 | Usuario Skool | monroyherbert8@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-09-21 (79 días) |
+| Fecha de ingreso | 2026-09-21 (80 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

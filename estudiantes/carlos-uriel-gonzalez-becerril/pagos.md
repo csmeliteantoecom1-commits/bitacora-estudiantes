@@ -1,6 +1,6 @@
 # Pagos · Carlos Uriel González Becerril
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-09 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-10 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|
