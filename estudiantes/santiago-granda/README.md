@@ -1,6 +1,6 @@
 # SANTIAGO GRANDA
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573161792729 |
 | Usuario Skool | santi.granda.1998@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-28 (12 días) |
+| Fecha de ingreso | 2026-11-28 (13 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

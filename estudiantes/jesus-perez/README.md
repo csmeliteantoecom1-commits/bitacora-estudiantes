@@ -1,6 +1,6 @@
 # jesús Pérez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573168330513 |
 | Usuario Skool | jesusdavidp0407@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-08-29 (103 días) |
+| Fecha de ingreso | 2026-08-29 (104 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

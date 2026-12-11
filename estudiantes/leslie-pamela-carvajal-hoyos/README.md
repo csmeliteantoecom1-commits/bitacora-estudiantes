@@ -1,6 +1,6 @@
 # LESLIE PAMELA CARVAJAL HOYOS
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | LPAMELACARVAJALH@GMAIL.COM |
 | País | COLOMBIA |
-| Fecha de ingreso | 2026-05-17 (207 días) |
+| Fecha de ingreso | 2026-05-17 (208 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

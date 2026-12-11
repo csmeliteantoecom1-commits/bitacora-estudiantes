@@ -1,6 +1,6 @@
 # Pagos · Alejandra duitama Duitama
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-10 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-11 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

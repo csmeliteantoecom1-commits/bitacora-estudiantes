@@ -1,6 +1,6 @@
 # David Florez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @david-florez-2063 |
 | País |  |
-| Fecha de ingreso | 2025-11-29 (376 días) |
+| Fecha de ingreso | 2025-11-29 (377 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

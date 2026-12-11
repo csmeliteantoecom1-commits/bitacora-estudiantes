@@ -1,6 +1,6 @@
 # Entregables · Yorlady Elena Restrepo Pérez
 
-_Generado desde Airtable · 2026-12-10 18:42_
+_Generado desde Airtable · 2026-12-11 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -16,6 +16,6 @@ _Generado desde Airtable · 2026-12-10 18:42_
 | E10 | Contabilidad | 2026-12-03 | aprobado |
 | E11 | Campaña interacción FB | 2026-12-04 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-07 | vencido |
-| E13 | Contingencia Facebook | 2026-12-11 | próximo |
+| E13 | Contingencia Facebook | 2026-12-11 | vencido |
 | E14 | Análisis métricas TikTok | 2026-12-17 | próximo |
 | E15 | Contingencia TikTok | 2026-12-17 | próximo |

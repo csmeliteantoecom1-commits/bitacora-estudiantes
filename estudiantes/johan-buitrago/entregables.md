@@ -1,6 +1,6 @@
 # Entregables · Johan buitrago
 
-_Generado desde Airtable · 2026-12-10 18:42_
+_Generado desde Airtable · 2026-12-11 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

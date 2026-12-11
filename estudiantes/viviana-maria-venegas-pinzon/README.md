@@ -1,6 +1,6 @@
 # Viviana Maria Venegas Pinzón
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | vivi.venegas.pinzon12@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-09-30 (71 días) |
+| Fecha de ingreso | 2026-09-30 (72 días) |
 | Fin de contrato | 2027-04-01 · Firmado |
 | Closer | David Marulanda |
 | CSM | Giomar |
@@ -20,7 +20,7 @@
 - **Entregables:** 10/15 aprobados · 5 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-12-04 · 1a1 CSM
+- **Último contacto registrado:** 2026-12-12 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

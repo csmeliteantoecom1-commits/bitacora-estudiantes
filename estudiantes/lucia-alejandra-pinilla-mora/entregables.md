@@ -1,6 +1,6 @@
 # Entregables · Lucia Alejandra Pinilla Mora
 
-_Generado desde Airtable · 2026-12-10 18:42_
+_Generado desde Airtable · 2026-12-11 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -8,8 +8,8 @@ _Generado desde Airtable · 2026-12-10 18:42_
 | E02 | Registro Dropi | 2026-12-01 | aprobado |
 | E03 | Lista de productos ganadores | 2026-12-07 | por revisar |
 | E04 | Crea tu tienda | 2026-12-06 | aprobado |
-| E05 | Configuración Shopify | 2026-12-07 | vencido |
-| E06 | Releasit | 2026-12-08 | vencido |
+| E05 | Configuración Shopify | 2026-12-07 | aprobado |
+| E06 | Releasit | 2026-12-08 | aprobado |
 | E07 | Product page | 2026-12-13 | próximo |
 | E08 | Creativos | 2026-12-18 | próximo |
 | E09 | Examen de logística | 2026-12-26 | próximo |

@@ -1,6 +1,6 @@
 # Mariana Jaramillo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -9,7 +9,7 @@
 | Usuario Skool | @mariana-jaramillo-6246
  |
 | País | Colombia |
-| Fecha de ingreso | 2026-02-17 (296 días) |
+| Fecha de ingreso | 2026-02-17 (297 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

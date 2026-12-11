@@ -1,6 +1,6 @@
 # Entregables · Juan camilo Zapata ibarra
 
-_Generado desde Airtable · 2026-12-10 18:42_
+_Generado desde Airtable · 2026-12-11 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -11,7 +11,7 @@ _Generado desde Airtable · 2026-12-10 18:42_
 | E05 | Configuración Shopify | 2026-11-30 | vencido |
 | E06 | Releasit | 2026-12-01 | vencido |
 | E07 | Product page | 2026-12-06 | vencido |
-| E08 | Creativos | 2026-12-11 | próximo |
+| E08 | Creativos | 2026-12-11 | vencido |
 | E09 | Examen de logística | 2026-12-19 | aprobado |
 | E10 | Contabilidad | 2026-12-26 | próximo |
 | E11 | Campaña interacción FB | 2026-12-27 | próximo |

@@ -1,6 +1,6 @@
 # OSCAR IVAN ARIZA TORRES
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | oariza300@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-10-01 (70 días) |
+| Fecha de ingreso | 2026-10-01 (71 días) |
 | Fin de contrato | 2027-04-02 · Firmado |
 | Closer | Otro |
 | CSM | Giomar |

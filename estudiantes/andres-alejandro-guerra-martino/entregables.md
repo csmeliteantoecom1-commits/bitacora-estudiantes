@@ -1,6 +1,6 @@
 # Entregables · Andres Alejandro Guerra Martino
 
-_Generado desde Airtable · 2026-12-10 18:42_
+_Generado desde Airtable · 2026-12-11 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-10 18:42_
 | E06 | Releasit | 2026-11-23 | vencido |
 | E07 | Product page | 2026-11-28 | vencido |
 | E08 | Creativos | 2026-12-03 | vencido |
-| E09 | Examen de logística | 2026-12-11 | próximo |
+| E09 | Examen de logística | 2026-12-11 | vencido |
 | E10 | Contabilidad | 2026-12-18 | próximo |
 | E11 | Campaña interacción FB | 2026-12-19 | próximo |
 | E12 | Análisis métricas Facebook | 2026-12-22 | próximo |

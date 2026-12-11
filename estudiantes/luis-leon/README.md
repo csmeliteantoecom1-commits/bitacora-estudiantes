@@ -1,6 +1,6 @@
 # Luis Leon
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-10 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573202674634 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-18 (22 días) |
+| Fecha de ingreso | 2026-11-18 (23 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |
@@ -16,8 +16,8 @@
 | Estado Airtable | ACTIVO |
 
 ## Estado actual
-- **Salud:** atención
-- **Entregables:** 5/15 aprobados · 2 vencidos ([detalle](entregables.md))
+- **Salud:** en riesgo
+- **Entregables:** 5/15 aprobados · 3 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-11-24 · 1a1 CSM
