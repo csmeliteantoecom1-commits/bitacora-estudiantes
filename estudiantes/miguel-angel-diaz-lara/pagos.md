@@ -1,6 +1,6 @@
 # Pagos · Miguel Angel Diaz Lara
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-11 06:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-11 18:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

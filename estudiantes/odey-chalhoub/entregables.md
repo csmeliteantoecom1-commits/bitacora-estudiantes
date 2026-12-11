@@ -1,12 +1,12 @@
 # Entregables · Odey Chalhoub
 
-_Generado desde Airtable · 2026-12-11 06:42_
+_Generado desde Airtable · 2026-12-11 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner |  | aprobado |
 | E02 | Registro Dropi |  | aprobado |
-| E03 | Lista de productos ganadores |  | por revisar |
+| E03 | Lista de productos ganadores |  | aprobado |
 | E04 | Crea tu tienda |  | aprobado |
 | E05 | Configuración Shopify |  | próximo |
 | E06 | Releasit |  | próximo |

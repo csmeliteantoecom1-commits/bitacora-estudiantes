@@ -1,6 +1,6 @@
 # Asistencia · Olmen Romel Pai Nastacuas
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-11 06:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-11 18:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

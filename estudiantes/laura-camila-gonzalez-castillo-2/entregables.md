@@ -1,6 +1,6 @@
 # Entregables · Laura Camila Gonzalez Castillo
 
-_Generado desde Airtable · 2026-12-11 06:42_
+_Generado desde Airtable · 2026-12-11 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -11,8 +11,8 @@ _Generado desde Airtable · 2026-12-11 06:42_
 | E05 | Configuración Shopify |  | próximo |
 | E06 | Releasit |  | próximo |
 | E07 | Product page |  | aprobado |
-| E08 | Creativos |  | por revisar |
-| E09 | Examen de logística |  | próximo |
+| E08 | Creativos |  | aprobado |
+| E09 | Examen de logística |  | aprobado |
 | E10 | Contabilidad |  | próximo |
 | E11 | Campaña interacción FB |  | próximo |
 | E12 | Análisis métricas Facebook |  | próximo |

@@ -1,6 +1,6 @@
 # Entregables · Mariana De Los Angeles  Ramirez Rosas
 
-_Generado desde Airtable · 2026-12-11 06:42_
+_Generado desde Airtable · 2026-12-11 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
