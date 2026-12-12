@@ -1,6 +1,6 @@
 # Entregables · Efrain David  Perez Romero
 
-_Generado desde Airtable · 2026-12-12 06:42_
+_Generado desde Airtable · 2026-12-12 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -16,6 +16,6 @@ _Generado desde Airtable · 2026-12-12 06:42_
 | E10 | Contabilidad | 2026-10-23 | aprobado |
 | E11 | Campaña interacción FB | 2026-10-24 | aprobado |
 | E12 | Análisis métricas Facebook | 2026-10-27 | aprobado |
-| E13 | Contingencia Facebook | 2026-10-31 | vencido |
+| E13 | Contingencia Facebook | 2026-10-31 | aprobado |
 | E14 | Análisis métricas TikTok | 2026-11-06 | vencido |
 | E15 | Contingencia TikTok | 2026-11-06 | vencido |

@@ -1,6 +1,6 @@
 # Pagos · Diego Alejandro Achury Aguilar
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-12 06:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-12 18:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

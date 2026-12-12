@@ -1,6 +1,6 @@
 # Entregables · Alejandro Muñoz Agudelo
 
-_Generado desde Airtable · 2026-12-12 06:42_
+_Generado desde Airtable · 2026-12-12 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-12 06:42_
 | E06 | Releasit | 2026-11-09 | aprobado |
 | E07 | Product page | 2026-11-14 | aprobado |
 | E08 | Creativos | 2026-11-19 | pendiente |
-| E09 | Examen de logística | 2026-11-27 | pendiente |
+| E09 | Examen de logística | 2026-11-27 | aprobado |
 | E10 | Contabilidad | 2026-12-04 | vencido |
 | E11 | Campaña interacción FB | 2026-12-05 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-08 | vencido |
