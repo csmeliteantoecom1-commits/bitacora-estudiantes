@@ -1,6 +1,6 @@
 # Entregables · moises perez bechara
 
-_Generado desde Airtable · 2026-12-11 18:42_
+_Generado desde Airtable · 2026-12-12 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -17,5 +17,5 @@ _Generado desde Airtable · 2026-12-11 18:42_
 | E11 | Campaña interacción FB | 2026-11-29 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-02 | vencido |
 | E13 | Contingencia Facebook | 2026-12-06 | vencido |
-| E14 | Análisis métricas TikTok | 2026-12-12 | próximo |
-| E15 | Contingencia TikTok | 2026-12-12 | próximo |
+| E14 | Análisis métricas TikTok | 2026-12-12 | vencido |
+| E15 | Contingencia TikTok | 2026-12-12 | vencido |

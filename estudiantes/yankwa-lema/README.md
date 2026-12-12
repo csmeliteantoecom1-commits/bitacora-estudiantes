@@ -1,6 +1,6 @@
 # Yankwa Lema
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | lemayankwa@gmail.com |
 | País | Ecuador |
-| Fecha de ingreso | 2026-08-24 (109 días) |
+| Fecha de ingreso | 2026-08-24 (110 días) |
 | Fin de contrato | 2027-02-24 · Firmado |
 | Closer | David Marulanda |
 | CSM | Giomar |

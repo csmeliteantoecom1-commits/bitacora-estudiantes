@@ -1,6 +1,6 @@
 # Greidy Andrea Cardenas Correa
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-30 (11 días) |
+| Fecha de ingreso | 2026-11-30 (12 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 1/15 aprobados · 3 vencidos ([detalle](entregables.md))
+- **Entregables:** 1/15 aprobados · 4 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-01 · onboarding

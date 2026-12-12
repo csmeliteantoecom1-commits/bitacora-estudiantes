@@ -1,6 +1,6 @@
 # Danna Violeta  Palacio Pabon
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +13128606550 |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-07-28 (136 días) |
+| Fecha de ingreso | 2026-07-28 (137 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

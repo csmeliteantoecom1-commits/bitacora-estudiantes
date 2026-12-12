@@ -1,6 +1,6 @@
 # Entregables · Nataly Giraldo Betancur
 
-_Generado desde Airtable · 2026-12-11 18:42_
+_Generado desde Airtable · 2026-12-12 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-11 18:42_
 | E06 | Releasit | 2026-11-24 | vencido |
 | E07 | Product page | 2026-11-29 | vencido |
 | E08 | Creativos | 2026-12-04 | vencido |
-| E09 | Examen de logística | 2026-12-12 | próximo |
+| E09 | Examen de logística | 2026-12-12 | vencido |
 | E10 | Contabilidad | 2026-12-19 | próximo |
 | E11 | Campaña interacción FB | 2026-12-20 | próximo |
 | E12 | Análisis métricas Facebook | 2026-12-23 | próximo |

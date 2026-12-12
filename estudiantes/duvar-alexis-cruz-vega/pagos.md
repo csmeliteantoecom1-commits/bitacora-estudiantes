@@ -1,6 +1,6 @@
 # Pagos · DUVAR ALEXIS CRUZ VEGA
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-11 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-12 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

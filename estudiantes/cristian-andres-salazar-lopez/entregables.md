@@ -1,6 +1,6 @@
 # Entregables · Cristian Andres Salazar Lopez
 
-_Generado desde Airtable · 2026-12-11 18:42_
+_Generado desde Airtable · 2026-12-12 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

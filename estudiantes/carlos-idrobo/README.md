@@ -1,6 +1,6 @@
 # Carlos Idrobo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +593980135659 |
 | Usuario Skool | idroboc37@gmail.com |
 | País | Ecuador |
-| Fecha de ingreso | 2026-06-12 (182 días) |
+| Fecha de ingreso | 2026-06-12 (183 días) |
 | Fin de contrato | 2026-12-13 · Firmado |
 | Closer | David Marulanda |
 | CSM | Luisa |

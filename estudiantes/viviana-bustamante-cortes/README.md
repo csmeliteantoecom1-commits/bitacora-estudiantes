@@ -1,6 +1,6 @@
 # Viviana  Bustamante cortés
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573194176004 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-27 (14 días) |
+| Fecha de ingreso | 2026-11-27 (15 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |

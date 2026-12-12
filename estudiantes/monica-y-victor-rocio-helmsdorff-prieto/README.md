@@ -1,6 +1,6 @@
 # Mónica y Victor  Rocío Helmsdorff Prieto
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-07-06 (158 días) |
+| Fecha de ingreso | 2026-07-06 (159 días) |
 | Fin de contrato | 2027-01-07 · Firmado |
 | Closer |  |
 | CSM | Wilton |

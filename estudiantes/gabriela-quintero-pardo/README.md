@@ -1,6 +1,6 @@
 # Gabriela Quintero Pardo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,8 +8,8 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-12-10 (1 días) |
-| Fin de contrato | 2027-06-11 · Enviado |
+| Fecha de ingreso | 2026-12-10 (2 días) |
+| Fin de contrato | 2027-06-11 · Firmado |
 | Closer | Moises |
 | CSM | Sin Asignar |
 | Líder |  |

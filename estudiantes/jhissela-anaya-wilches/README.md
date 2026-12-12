@@ -1,6 +1,6 @@
 # jhissela anaya wilches
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573123636505 |
 | Usuario Skool | jhissa2709@hotmail.es |
 | País | colombia |
-| Fecha de ingreso | 2026-04-03 (252 días) |
+| Fecha de ingreso | 2026-04-03 (253 días) |
 | Fin de contrato | 2026-10-04 · Firmado |
 | Closer | Moises |
 | CSM | Giomar |

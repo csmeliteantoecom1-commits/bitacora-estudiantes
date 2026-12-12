@@ -1,6 +1,6 @@
 # Felipe Montoya
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @felipe-montoya-5414 |
 | País | ESTADOS UNIDOS |
-| Fecha de ingreso | 2025-03-07 (644 días) |
+| Fecha de ingreso | 2025-03-07 (645 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

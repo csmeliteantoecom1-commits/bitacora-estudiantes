@@ -1,6 +1,6 @@
 # Guadalupe Fernandez Bolaños
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Ibagué |
-| Fecha de ingreso | 2026-12-04 (7 días) |
+| Fecha de ingreso | 2026-12-04 (8 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Luisa |

@@ -1,6 +1,6 @@
 # Santiago Ramirez Rueda
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +34626983072 |
 | Usuario Skool |  |
 | País | España |
-| Fecha de ingreso | 2026-11-28 (13 días) |
+| Fecha de ingreso | 2026-11-28 (14 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 3/15 aprobados · 3 vencidos ([detalle](entregables.md))
+- **Entregables:** 4/15 aprobados · 3 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-07 · 1a1 CSM

@@ -1,6 +1,6 @@
 # Miguel Angel  Gomez Pulgarin
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | marlonyesid321@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-05 (36 días) |
+| Fecha de ingreso | 2026-11-05 (37 días) |
 | Fin de contrato | 2027-05-06 · Firmado |
 | Closer | David Marulanda |
 | CSM | Giomar |

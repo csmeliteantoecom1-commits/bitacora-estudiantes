@@ -1,6 +1,6 @@
 # Fabián  Monroy
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @fabian-monroy-1578 |
 | País | bogota |
-| Fecha de ingreso | 2025-09-30 (437 días) |
+| Fecha de ingreso | 2025-09-30 (438 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

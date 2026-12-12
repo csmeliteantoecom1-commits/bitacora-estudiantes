@@ -1,6 +1,6 @@
 # Sonia Maricielo Gonzales Quincho
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-11 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Perú |
-| Fecha de ingreso | 2026-06-26 (168 días) |
+| Fecha de ingreso | 2026-06-26 (169 días) |
 | Fin de contrato |  · Firmado |
 | Closer | Otro |
 | CSM | Giomar |
