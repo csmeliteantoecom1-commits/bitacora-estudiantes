@@ -1,6 +1,6 @@
 # Entregables · Luigy Esteban Santos
 
-_Generado desde Airtable · 2026-12-12 18:42_
+_Generado desde Airtable · 2026-12-13 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generado desde Airtable · 2026-12-12 18:42_
 | E04 | Crea tu tienda | 2026-12-06 | vencido |
 | E05 | Configuración Shopify | 2026-12-07 | vencido |
 | E06 | Releasit | 2026-12-08 | vencido |
-| E07 | Product page | 2026-12-13 | próximo |
+| E07 | Product page | 2026-12-13 | vencido |
 | E08 | Creativos | 2026-12-18 | próximo |
 | E09 | Examen de logística | 2026-12-26 | próximo |
 | E10 | Contabilidad | 2027-01-02 | próximo |

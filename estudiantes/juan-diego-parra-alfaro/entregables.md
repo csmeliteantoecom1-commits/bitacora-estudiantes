@@ -1,6 +1,6 @@
 # Entregables · Juan Diego Parra Alfaro
 
-_Generado desde Airtable · 2026-12-12 18:42_
+_Generado desde Airtable · 2026-12-13 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

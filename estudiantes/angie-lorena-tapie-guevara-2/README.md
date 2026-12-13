@@ -1,6 +1,6 @@
 # Angie Lorena Tapie Guevara
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-07-08 (157 días) |
+| Fecha de ingreso | 2026-07-08 (158 días) |
 | Fin de contrato |  · Firmado |
 | Closer | Moises |
 | CSM | Wilton |

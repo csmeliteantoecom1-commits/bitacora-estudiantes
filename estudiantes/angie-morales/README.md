@@ -1,6 +1,6 @@
 # Angie Morales
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @angie-katherine-morales-salina-9450 |
 | País | COLOMBIA |
-| Fecha de ingreso | 2025-01-20 (691 días) |
+| Fecha de ingreso | 2025-01-20 (692 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

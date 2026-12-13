@@ -1,6 +1,6 @@
 # Brahian Loaiza Hernández
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-05-14 (212 días) |
+| Fecha de ingreso | 2026-05-14 (213 días) |
 | Fin de contrato | 2026-11-15 · Firmado |
 | Closer | Otro |
 | CSM | Giomar |

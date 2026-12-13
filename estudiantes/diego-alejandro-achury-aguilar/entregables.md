@@ -1,6 +1,6 @@
 # Entregables · Diego Alejandro Achury Aguilar
 
-_Generado desde Airtable · 2026-12-12 18:42_
+_Generado desde Airtable · 2026-12-13 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -17,5 +17,5 @@ _Generado desde Airtable · 2026-12-12 18:42_
 | E11 | Campaña interacción FB | 2026-11-30 | aprobado |
 | E12 | Análisis métricas Facebook | 2026-12-03 | vencido |
 | E13 | Contingencia Facebook | 2026-12-07 | vencido |
-| E14 | Análisis métricas TikTok | 2026-12-13 | próximo |
-| E15 | Contingencia TikTok | 2026-12-13 | próximo |
+| E14 | Análisis métricas TikTok | 2026-12-13 | vencido |
+| E15 | Contingencia TikTok | 2026-12-13 | vencido |

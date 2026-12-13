@@ -1,6 +1,6 @@
 # Entregables · Mariana De Los Angeles  Ramirez Rosas
 
-_Generado desde Airtable · 2026-12-12 18:42_
+_Generado desde Airtable · 2026-12-13 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Generado desde Airtable · 2026-12-12 18:42_
 | E07 | Product page | 2026-10-27 | aprobado |
 | E08 | Creativos | 2026-11-01 | aprobado |
 | E09 | Examen de logística | 2026-11-09 | aprobado |
-| E10 | Contabilidad | 2026-11-16 | vencido |
+| E10 | Contabilidad | 2026-11-16 | pendiente |
 | E11 | Campaña interacción FB | 2026-11-17 | vencido |
 | E12 | Análisis métricas Facebook | 2026-11-20 | vencido |
 | E13 | Contingencia Facebook | 2026-11-24 | vencido |

@@ -1,6 +1,6 @@
 # Entregables · Naren Orlando Mariño Hernández
 
-_Generado desde Airtable · 2026-12-12 18:42_
+_Generado desde Airtable · 2026-12-13 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -14,7 +14,7 @@ _Generado desde Airtable · 2026-12-12 18:42_
 | E08 | Creativos | 2026-11-27 | vencido |
 | E09 | Examen de logística | 2026-12-05 | vencido |
 | E10 | Contabilidad | 2026-12-12 | vencido |
-| E11 | Campaña interacción FB | 2026-12-13 | próximo |
+| E11 | Campaña interacción FB | 2026-12-13 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-16 | próximo |
 | E13 | Contingencia Facebook | 2026-12-20 | próximo |
 | E14 | Análisis métricas TikTok | 2026-12-26 | próximo |

@@ -1,6 +1,6 @@
 # Paula Verano
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-12 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | paulaanverano@outlook.es |
 | País | Francia |
-| Fecha de ingreso | 2026-10-19 (54 días) |
+| Fecha de ingreso | 2026-10-19 (55 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

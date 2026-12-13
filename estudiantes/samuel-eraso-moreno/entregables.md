@@ -1,6 +1,6 @@
 # Entregables · Samuel Eraso Moreno
 
-_Generado desde Airtable · 2026-12-12 18:42_
+_Generado desde Airtable · 2026-12-13 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -11,7 +11,7 @@ _Generado desde Airtable · 2026-12-12 18:42_
 | E05 | Configuración Shopify | 2026-12-02 | vencido |
 | E06 | Releasit | 2026-12-03 | vencido |
 | E07 | Product page | 2026-12-08 | vencido |
-| E08 | Creativos | 2026-12-13 | próximo |
+| E08 | Creativos | 2026-12-13 | vencido |
 | E09 | Examen de logística | 2026-12-21 | próximo |
 | E10 | Contabilidad | 2026-12-28 | próximo |
 | E11 | Campaña interacción FB | 2026-12-29 | próximo |
