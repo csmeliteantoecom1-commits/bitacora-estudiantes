@@ -1,6 +1,6 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-13 06:42 (hora Bogotá).
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-13 18:42 (hora Bogotá).
 517 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |
@@ -308,7 +308,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Leonel Santiago  Suárez Rios | [leonel-santiago-suarez-rios](estudiantes/leonel-santiago-suarez-rios/) | Wilton |  |  | PAGÓ EXTENSIÓN | atención | 0 | 6/15 | 2026-10-14 |
 | LESLIE PAMELA CARVAJAL HOYOS | [leslie-pamela-carvajal-hoyos](estudiantes/leslie-pamela-carvajal-hoyos/) | Wilton | Wilton | 2026-05-17 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 11/15 | 2026-11-02 |
 | Leslie Pamela Carvajal Hoyos | [leslie-pamela-carvajal-hoyos-2](estudiantes/leslie-pamela-carvajal-hoyos-2/) | Sin Asignar |  | 2026-06-15 | ACTIVO | al día | 0 | 0/15 |  |
-| Leydi Rosana  Quintero real | [leydi-rosana-quintero-real](estudiantes/leydi-rosana-quintero-real/) | Giomar |  | 2026-02-12 | PAGÓ EXTENSIÓN | en riesgo | 0 | 10/15 | 2026-12-11 |
+| Leydi Rosana  Quintero real | [leydi-rosana-quintero-real](estudiantes/leydi-rosana-quintero-real/) | Giomar | Felipe | 2026-02-12 | PAGÓ EXTENSIÓN | en riesgo | 0 | 10/15 | 2026-12-11 |
 | Liceth Yuliana Parra Rodríguez | [liceth-yuliana-parra-rodriguez](estudiantes/liceth-yuliana-parra-rodriguez/) | Sin Asignar |  | 2026-02-18 | ACTIVO | al día | 0 | 0/15 |  |
 | Lina Ximena Estupiñán Múñoz | [lina-ximena-estupinan-munoz](estudiantes/lina-ximena-estupinan-munoz/) | Luisa |  | 2026-06-21 | ACTIVO | en riesgo | 0 | 7/15 |  |
 | Liseth Niyireth Villamizar Hernandez | [liseth-niyireth-villamizar-hernandez](estudiantes/liseth-niyireth-villamizar-hernandez/) | Wilton | Luis | 2026-05-19 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 10/15 |  |
@@ -348,7 +348,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | MARIA JOSE GUTIERREZ GARCIA | [maria-jose-gutierrez-garcia](estudiantes/maria-jose-gutierrez-garcia/) | Wilton | Wilton | 2026-06-26 | ACTIVO | en riesgo | 0 | 11/15 | 2026-11-25 |
 | maria jose lopez gonzalez | [maria-jose-lopez-gonzalez](estudiantes/maria-jose-lopez-gonzalez/) | Luisa | Wilton | 2026-09-25 | ACTIVO | en riesgo | 0 | 12/15 | 2026-11-28 |
 | Maria Paula Quiroga Vanegas | [maria-paula-quiroga-vanegas](estudiantes/maria-paula-quiroga-vanegas/) | Giomar |  | 2026-11-27 | ACTIVO | atención | 0 | 4/15 | 2026-11-29 |
-| Mariana De Los Angeles  Ramirez Rosas | [mariana-de-los-angeles-ramirez-rosas](estudiantes/mariana-de-los-angeles-ramirez-rosas/) | Giomar |  | 2026-10-09 | ACTIVO | en riesgo | 0 | 9/15 | 2026-11-07 |
+| Mariana De Los Angeles  Ramirez Rosas | [mariana-de-los-angeles-ramirez-rosas](estudiantes/mariana-de-los-angeles-ramirez-rosas/) | Giomar |  | 2026-10-09 | ACTIVO | en riesgo | 0 | 9/15 | 2026-12-14 |
 | Mariana García Arbeláez | [mariana-garcia-arbelaez](estudiantes/mariana-garcia-arbelaez/) | Sin Asignar |  | 2026-01-20 | ACTIVO | al día | 0 | 0/15 | 2026-06-21 |
 | Mariana Giraldo | [mariana-giraldo](estudiantes/mariana-giraldo/) | Elian | Luis | 2026-07-22 | ACTIVO | en riesgo | 0 | 11/15 | 2026-08-12 |
 | Mariana Jaramillo | [mariana-jaramillo](estudiantes/mariana-jaramillo/) | Giomar |  | 2026-02-17 | ACTIVO | en riesgo | 0 | 2/15 | 2026-02-25 |
@@ -402,7 +402,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Olmen Romel Pai Nastacuas | [olmen-romel-pai-nastacuas](estudiantes/olmen-romel-pai-nastacuas/) | Sin Asignar |  | 2026-01-12 | ACTIVO | al día | 0 | 0/15 |  |
 | OSCAR IVAN ARIZA TORRES | [oscar-ivan-ariza-torres](estudiantes/oscar-ivan-ariza-torres/) | Giomar |  | 2026-10-01 | ACTIVO | en riesgo | 0 | 10/15 | 2026-10-26 |
 | Oscar Palomarez | [oscar-palomarez](estudiantes/oscar-palomarez/) | Wilton | Felipe | 2026-02-09 | ACTIVO | en riesgo | 0 | 12/15 | 2026-09-25 |
-| osmar felipe gil artunduaga | [osmar-felipe-gil-artunduaga](estudiantes/osmar-felipe-gil-artunduaga/) | Giomar |  | 2026-11-25 | ACTIVO | en riesgo | 0 | 2/15 | 2026-12-12 |
+| osmar felipe gil artunduaga | [osmar-felipe-gil-artunduaga](estudiantes/osmar-felipe-gil-artunduaga/) | Giomar |  | 2026-11-25 | ACTIVO | atención | 0 | 5/15 | 2026-12-12 |
 | Pablo Londoño | [pablo-londono](estudiantes/pablo-londono/) | No Aplica | Wilton | 2025-01-14 | ACTIVO | en riesgo | 0 | 0/15 |  |
 | Pablo Martin Mendoza Marin | [pablo-martin-mendoza-marin](estudiantes/pablo-martin-mendoza-marin/) | Sin Asignar |  | 2026-01-14 | ACTIVO | al día | 0 | 0/15 | 2026-04-17 |
 | Paola Bonilla Garzon | [paola-bonilla-garzon](estudiantes/paola-bonilla-garzon/) | Giomar |  | 2026-11-01 | ACTIVO | en riesgo | 0 | 6/15 | 2026-11-08 |
