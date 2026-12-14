@@ -1,6 +1,6 @@
 # Daniel Felipe Tabares Alzate
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 8/15 aprobados · 7 vencidos ([detalle](entregables.md))
+- **Entregables:** 9/15 aprobados · 6 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-10-16 · onboarding

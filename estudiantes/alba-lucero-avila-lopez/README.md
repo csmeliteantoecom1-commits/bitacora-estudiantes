@@ -1,6 +1,6 @@
 # Alba Lucero Avila López
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -11,13 +11,13 @@
 | Fecha de ingreso | 2026-12-07 (7 días) |
 | Fin de contrato | 2027-06-07 · Firmado |
 | Closer | David Marulanda |
-| CSM | Sin Asignar |
+| CSM | Giomar |
 | Líder |  |
 | Estado Airtable | ACTIVO |
 
 ## Estado actual
-- **Salud:** al día
-- **Entregables:** 0/15 aprobados · 0 vencidos ([detalle](entregables.md))
+- **Salud:** atención
+- **Entregables:** 0/15 aprobados · 2 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-15 · onboarding

@@ -1,6 +1,6 @@
 # Entregables · Estiven  Romero
 
-_Generado desde Airtable · 2026-12-14 06:42_
+_Generado desde Airtable · 2026-12-14 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -14,7 +14,7 @@ _Generado desde Airtable · 2026-12-14 06:42_
 | E08 | Creativos | 2026-10-29 | aprobado |
 | E09 | Examen de logística | 2026-11-06 | aprobado |
 | E10 | Contabilidad | 2026-11-13 | vencido |
-| E11 | Campaña interacción FB | 2026-11-14 | vencido |
+| E11 | Campaña interacción FB | 2026-11-14 | aprobado |
 | E12 | Análisis métricas Facebook | 2026-11-17 | vencido |
 | E13 | Contingencia Facebook | 2026-11-21 | vencido |
 | E14 | Análisis métricas TikTok | 2026-11-27 | vencido |

@@ -1,6 +1,6 @@
 # Gabriela Quintero Pardo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -11,7 +11,7 @@
 | Fecha de ingreso | 2026-12-10 (4 días) |
 | Fin de contrato | 2027-06-11 · Firmado |
 | Closer | Moises |
-| CSM | Sin Asignar |
+| CSM | Wilton |
 | Líder |  |
 | Estado Airtable | ACTIVO |
 

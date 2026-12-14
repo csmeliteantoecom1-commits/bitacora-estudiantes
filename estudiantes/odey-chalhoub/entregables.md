@@ -1,6 +1,6 @@
 # Entregables · Odey Chalhoub
 
-_Generado desde Airtable · 2026-12-14 06:42_
+_Generado desde Airtable · 2026-12-14 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -8,8 +8,8 @@ _Generado desde Airtable · 2026-12-14 06:42_
 | E02 | Registro Dropi |  | aprobado |
 | E03 | Lista de productos ganadores |  | aprobado |
 | E04 | Crea tu tienda |  | aprobado |
-| E05 | Configuración Shopify |  | próximo |
-| E06 | Releasit |  | próximo |
+| E05 | Configuración Shopify |  | aprobado |
+| E06 | Releasit |  | aprobado |
 | E07 | Product page |  | próximo |
 | E08 | Creativos |  | próximo |
 | E09 | Examen de logística |  | próximo |
