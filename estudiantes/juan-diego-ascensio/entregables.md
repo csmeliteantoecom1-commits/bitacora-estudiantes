@@ -1,6 +1,6 @@
 # Entregables · Juan diego Ascensio
 
-_Generado desde Airtable · 2026-12-13 18:42_
+_Generado desde Airtable · 2026-12-14 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

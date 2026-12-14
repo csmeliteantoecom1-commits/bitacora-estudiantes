@@ -1,6 +1,6 @@
 # LUZ MERY RAIGOZO UÑATE
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-12-10 (3 días) |
+| Fecha de ingreso | 2026-12-10 (4 días) |
 | Fin de contrato | 2027-06-10 · Firmado |
 | Closer | Otro |
 | CSM | Sin Asignar |

@@ -1,13 +1,13 @@
 # Entregables · Greidy Andrea Cardenas Correa
 
-_Generado desde Airtable · 2026-12-13 18:42_
+_Generado desde Airtable · 2026-12-14 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-12-05 | vencido |
 | E02 | Registro Dropi | 2026-12-06 | aprobado |
 | E03 | Lista de productos ganadores | 2026-12-12 | vencido |
-| E04 | Crea tu tienda | 2026-12-11 | vencido |
+| E04 | Crea tu tienda | 2026-12-11 | aprobado |
 | E05 | Configuración Shopify | 2026-12-12 | vencido |
 | E06 | Releasit | 2026-12-13 | vencido |
 | E07 | Product page | 2026-12-18 | próximo |

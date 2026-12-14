@@ -1,6 +1,6 @@
 # Pagos · Rosimar Carolina SANCHEZ Moya
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-13 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-14 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

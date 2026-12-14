@@ -1,6 +1,6 @@
 # Kelly  Vallejo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | kellymariel2004@gmail.com |
 | País | Ecuador |
-| Fecha de ingreso | 2026-07-01 (165 días) |
+| Fecha de ingreso | 2026-07-01 (166 días) |
 | Fin de contrato | 2027-01-01 · Firmado |
 | Closer | Otro |
 | CSM | Wilton |

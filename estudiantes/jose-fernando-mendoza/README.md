@@ -1,6 +1,6 @@
 # José Fernando Mendoza
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | colombia |
-| Fecha de ingreso | 2026-09-09 (95 días) |
+| Fecha de ingreso | 2026-09-09 (96 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |

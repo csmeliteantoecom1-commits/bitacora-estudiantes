@@ -1,6 +1,6 @@
 # Sebastian Zaraza Espinosa
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @sebastian-zaraza-espinosa-2432 |
 | País | Colombia, Bucaraman |
-| Fecha de ingreso | 2024-12-04 (739 días) |
+| Fecha de ingreso | 2024-12-04 (740 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

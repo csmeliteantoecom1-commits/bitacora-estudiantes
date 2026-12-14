@@ -1,6 +1,6 @@
 # Entregables · Franky Hincapie
 
-_Generado desde Airtable · 2026-12-13 18:42_
+_Generado desde Airtable · 2026-12-14 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -16,6 +16,6 @@ _Generado desde Airtable · 2026-12-13 18:42_
 | E10 | Contabilidad | 2026-11-20 | aprobado |
 | E11 | Campaña interacción FB | 2026-11-21 | aprobado |
 | E12 | Análisis métricas Facebook | 2026-11-24 | vencido |
-| E13 | Contingencia Facebook | 2026-11-28 | vencido |
+| E13 | Contingencia Facebook | 2026-11-28 | aprobado |
 | E14 | Análisis métricas TikTok | 2026-12-04 | vencido |
 | E15 | Contingencia TikTok | 2026-12-04 | vencido |

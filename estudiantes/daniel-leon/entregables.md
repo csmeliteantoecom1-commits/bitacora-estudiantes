@@ -1,15 +1,15 @@
 # Entregables · Daniel Leon
 
-_Generado desde Airtable · 2026-12-13 18:42_
+_Generado desde Airtable · 2026-12-14 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-12-03 | aprobado |
 | E02 | Registro Dropi | 2026-12-04 | aprobado |
-| E03 | Lista de productos ganadores | 2026-12-10 | vencido |
-| E04 | Crea tu tienda | 2026-12-09 | vencido |
-| E05 | Configuración Shopify | 2026-12-10 | vencido |
-| E06 | Releasit | 2026-12-11 | vencido |
+| E03 | Lista de productos ganadores | 2026-12-10 | aprobado |
+| E04 | Crea tu tienda | 2026-12-09 | aprobado |
+| E05 | Configuración Shopify | 2026-12-10 | aprobado |
+| E06 | Releasit | 2026-12-11 | aprobado |
 | E07 | Product page | 2026-12-16 | próximo |
 | E08 | Creativos | 2026-12-21 | próximo |
 | E09 | Examen de logística | 2026-12-29 | próximo |

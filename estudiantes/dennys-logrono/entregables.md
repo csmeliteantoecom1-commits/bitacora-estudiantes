@@ -1,6 +1,6 @@
 # Entregables · Dennys Logroño
 
-_Generado desde Airtable · 2026-12-13 18:42_
+_Generado desde Airtable · 2026-12-14 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -15,7 +15,7 @@ _Generado desde Airtable · 2026-12-13 18:42_
 | E09 | Examen de logística | 2026-12-03 | pendiente |
 | E10 | Contabilidad | 2026-12-10 | vencido |
 | E11 | Campaña interacción FB | 2026-12-11 | aprobado |
-| E12 | Análisis métricas Facebook | 2026-12-14 | próximo |
+| E12 | Análisis métricas Facebook | 2026-12-14 | vencido |
 | E13 | Contingencia Facebook | 2026-12-18 | próximo |
 | E14 | Análisis métricas TikTok | 2026-12-24 | próximo |
 | E15 | Contingencia TikTok | 2026-12-24 | próximo |

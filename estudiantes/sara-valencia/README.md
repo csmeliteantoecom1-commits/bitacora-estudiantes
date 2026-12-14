@@ -1,6 +1,6 @@
 # Sara Valencia
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @sara-valencia-2011 |
 | País | Colombia |
-| Fecha de ingreso | 2025-07-19 (512 días) |
+| Fecha de ingreso | 2025-07-19 (513 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Sin Asignar |

@@ -1,6 +1,6 @@
 # Valentina Hernandez Botero
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | colombia |
-| Fecha de ingreso | 2026-10-24 (50 días) |
+| Fecha de ingreso | 2026-10-24 (51 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |
@@ -20,7 +20,7 @@
 - **Entregables:** 6/15 aprobados · 7 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-10-27 · onboarding
+- **Último contacto registrado:** 2026-12-15 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

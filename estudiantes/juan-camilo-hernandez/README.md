@@ -1,6 +1,6 @@
 # Juan Camilo Hernandez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-13 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-28 (15 días) |
+| Fecha de ingreso | 2026-11-28 (16 días) |
 | Fin de contrato | 2027-06-02 · Firmado |
 | Closer | Kevin Sanchez |
 | CSM | Wilton |
@@ -16,8 +16,8 @@
 | Estado Airtable | ACTIVO |
 
 ## Estado actual
-- **Salud:** atención
-- **Entregables:** 5/15 aprobados · 0 vencidos ([detalle](entregables.md))
+- **Salud:** al día
+- **Entregables:** 6/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-04 · onboarding
