@@ -1,12 +1,12 @@
 # Entregables · Luis Santiago  Gutiérrez Vargas
 
-_Generado desde Airtable · 2026-12-15 06:42_
+_Generado desde Airtable · 2026-12-15 18:41_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner |  | aprobado |
 | E02 | Registro Dropi |  | aprobado |
-| E03 | Lista de productos ganadores |  | por revisar |
+| E03 | Lista de productos ganadores |  | aprobado |
 | E04 | Crea tu tienda |  | aprobado |
 | E05 | Configuración Shopify |  | aprobado |
 | E06 | Releasit |  | próximo |

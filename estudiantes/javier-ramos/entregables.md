@@ -1,6 +1,6 @@
 # Entregables · Javier Ramos
 
-_Generado desde Airtable · 2026-12-15 06:42_
+_Generado desde Airtable · 2026-12-15 18:41_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Generado desde Airtable · 2026-12-15 06:42_
 | E07 | Product page | 2026-11-11 | aprobado |
 | E08 | Creativos | 2026-11-16 | por revisar |
 | E09 | Examen de logística | 2026-11-24 | aprobado |
-| E10 | Contabilidad | 2026-12-01 | vencido |
+| E10 | Contabilidad | 2026-12-01 | aprobado |
 | E11 | Campaña interacción FB | 2026-12-02 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-05 | vencido |
 | E13 | Contingencia Facebook | 2026-12-09 | vencido |

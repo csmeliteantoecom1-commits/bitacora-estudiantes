@@ -1,6 +1,6 @@
 # Asistencia · Manuel Ignacio Florez Ruiz
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-15 06:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-15 18:41_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

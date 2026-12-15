@@ -1,6 +1,6 @@
 # LUZ MERY RAIGOZO UÑATE
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -20,7 +20,7 @@
 - **Entregables:** 0/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-12-17 · onboarding
+- **Último contacto registrado:** 2026-12-15 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

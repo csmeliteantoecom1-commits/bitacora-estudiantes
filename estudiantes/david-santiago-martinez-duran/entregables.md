@@ -1,6 +1,6 @@
 # Entregables · David Santiago Martinez Duran
 
-_Generado desde Airtable · 2026-12-15 06:42_
+_Generado desde Airtable · 2026-12-15 18:41_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

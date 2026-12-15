@@ -1,6 +1,6 @@
 # Pagos · Tatiana Castellanos Pulido
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-15 06:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-15 18:41_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

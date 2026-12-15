@@ -1,6 +1,6 @@
 # Evelia Miranda Aragon
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -13,7 +13,7 @@
 | Closer | Otro |
 | CSM | Elian |
 | Líder | Wilton |
-| Estado Airtable | ACTIVO |
+| Estado Airtable | EXTENSIÓN SIN PAGO |
 
 ## Estado actual
 - **Salud:** en riesgo
