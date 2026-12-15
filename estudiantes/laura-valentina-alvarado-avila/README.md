@@ -1,6 +1,6 @@
 # LAURA VALENTINA ALVARADO AVILA
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | lauradm_2012@hotmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-10-24 (51 días) |
+| Fecha de ingreso | 2026-10-24 (52 días) |
 | Fin de contrato | 2027-04-24 · Firmado |
 | Closer | Kevin Sanchez |
 | CSM | Wilton |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 10/15 aprobados · 3 vencidos ([detalle](entregables.md))
+- **Entregables:** 10/15 aprobados · 5 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-11-03 · 1a1 CSM

@@ -1,6 +1,6 @@
 # Entregables · Jaime Andres Becerra Gomez
 
-_Generado desde Airtable · 2026-12-14 18:42_
+_Generado desde Airtable · 2026-12-15 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generado desde Airtable · 2026-12-14 18:42_
 | E04 | Crea tu tienda | 2026-12-05 | aprobado |
 | E05 | Configuración Shopify | 2026-12-06 | aprobado |
 | E06 | Releasit | 2026-12-07 | aprobado |
-| E07 | Product page | 2026-12-12 | vencido |
+| E07 | Product page | 2026-12-12 | pendiente |
 | E08 | Creativos | 2026-12-17 | próximo |
 | E09 | Examen de logística | 2026-12-25 | próximo |
 | E10 | Contabilidad | 2027-01-01 | próximo |

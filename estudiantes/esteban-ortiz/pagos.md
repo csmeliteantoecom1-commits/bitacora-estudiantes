@@ -1,6 +1,6 @@
 # Pagos · Esteban  Ortiz
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-14 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-15 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

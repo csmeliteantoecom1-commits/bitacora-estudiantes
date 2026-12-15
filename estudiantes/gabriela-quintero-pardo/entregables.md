@@ -1,10 +1,10 @@
 # Entregables · Gabriela Quintero Pardo
 
-_Generado desde Airtable · 2026-12-14 18:42_
+_Generado desde Airtable · 2026-12-15 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
-| E01 | Visión Planner | 2026-12-15 | próximo |
+| E01 | Visión Planner | 2026-12-15 | vencido |
 | E02 | Registro Dropi | 2026-12-16 | próximo |
 | E03 | Lista de productos ganadores | 2026-12-22 | próximo |
 | E04 | Crea tu tienda | 2026-12-21 | próximo |

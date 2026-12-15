@@ -1,6 +1,6 @@
 # Entregables · Juan Felipe BELTRÁN
 
-_Generado desde Airtable · 2026-12-14 18:42_
+_Generado desde Airtable · 2026-12-15 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -16,6 +16,6 @@ _Generado desde Airtable · 2026-12-14 18:42_
 | E10 | Contabilidad | 2026-12-07 | vencido |
 | E11 | Campaña interacción FB | 2026-12-08 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-11 | vencido |
-| E13 | Contingencia Facebook | 2026-12-15 | próximo |
+| E13 | Contingencia Facebook | 2026-12-15 | vencido |
 | E14 | Análisis métricas TikTok | 2026-12-21 | próximo |
 | E15 | Contingencia TikTok | 2026-12-21 | próximo |

@@ -1,6 +1,6 @@
 # Sebastian Guzman Valencia
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | COLOMBIA |
-| Fecha de ingreso | 2026-11-30 (14 días) |
+| Fecha de ingreso | 2026-11-30 (15 días) |
 | Fin de contrato | 2027-05-27 · Firmado |
 | Closer | Moises |
 | CSM | Giomar |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 2/15 aprobados · 3 vencidos ([detalle](entregables.md))
+- **Entregables:** 5/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 1 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-01 · onboarding

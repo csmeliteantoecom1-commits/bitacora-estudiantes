@@ -1,6 +1,6 @@
 # Entregables · samir jose  carpio de la cruz.
 
-_Generado desde Airtable · 2026-12-14 18:42_
+_Generado desde Airtable · 2026-12-15 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

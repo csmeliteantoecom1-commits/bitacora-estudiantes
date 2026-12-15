@@ -1,6 +1,6 @@
 # Leydi Rosana  Quintero real
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-14 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | leydiqkintero1995@gmail.com |
 | País | España |
-| Fecha de ingreso | 2026-02-12 (305 días) |
+| Fecha de ingreso | 2026-02-12 (306 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

@@ -1,6 +1,6 @@
 # Asistencia · Victor David Molina Chirinos
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-14 18:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-15 06:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|
