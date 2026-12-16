@@ -1,6 +1,6 @@
 # Yerith Doria Pérez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-08-16 (121 días) |
+| Fecha de ingreso | 2026-08-16 (122 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

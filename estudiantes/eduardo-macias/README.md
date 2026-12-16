@@ -1,6 +1,6 @@
 # Eduardo Macias
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +50497610328 |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-03-08 (282 días) |
+| Fecha de ingreso | 2026-03-08 (283 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Sin Asignar |

@@ -1,6 +1,6 @@
 # Entregables · Paola Bonilla Garzon
 
-_Generado desde Airtable · 2026-12-15 18:41_
+_Generado desde Airtable · 2026-12-16 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generado desde Airtable · 2026-12-15 18:41_
 | E04 | Crea tu tienda | 2026-11-12 | aprobado |
 | E05 | Configuración Shopify | 2026-11-13 | aprobado |
 | E06 | Releasit | 2026-11-14 | aprobado |
-| E07 | Product page | 2026-11-19 | vencido |
+| E07 | Product page | 2026-11-19 | aprobado |
 | E08 | Creativos | 2026-11-24 | vencido |
 | E09 | Examen de logística | 2026-12-02 | vencido |
 | E10 | Contabilidad | 2026-12-09 | vencido |

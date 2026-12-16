@@ -1,6 +1,6 @@
 # Asistencia · Liceth Yuliana Parra Rodríguez
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-15 18:41_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-16 06:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

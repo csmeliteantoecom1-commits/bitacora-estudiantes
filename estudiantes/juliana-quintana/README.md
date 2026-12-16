@@ -1,6 +1,6 @@
 # Juliana Quintana
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @juliana-quintana-6216 |
 | País | Colombia |
-| Fecha de ingreso | 2026-01-22 (327 días) |
+| Fecha de ingreso | 2026-01-22 (328 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

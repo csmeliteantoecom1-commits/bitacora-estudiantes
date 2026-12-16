@@ -1,6 +1,6 @@
 # Pagos · LUZ MERY RAIGOZO UÑATE
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-15 18:41_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-16 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

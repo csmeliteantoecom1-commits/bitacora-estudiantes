@@ -1,6 +1,6 @@
 # Entregables · Jair Esteban  Hinestroza Reyes
 
-_Generado desde Airtable · 2026-12-15 18:41_
+_Generado desde Airtable · 2026-12-16 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -14,7 +14,7 @@ _Generado desde Airtable · 2026-12-15 18:41_
 | E08 | Creativos | 2026-11-30 | vencido |
 | E09 | Examen de logística | 2026-12-08 | vencido |
 | E10 | Contabilidad | 2026-12-15 | vencido |
-| E11 | Campaña interacción FB | 2026-12-16 | próximo |
+| E11 | Campaña interacción FB | 2026-12-16 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-19 | próximo |
 | E13 | Contingencia Facebook | 2026-12-23 | próximo |
 | E14 | Análisis métricas TikTok | 2026-12-29 | próximo |

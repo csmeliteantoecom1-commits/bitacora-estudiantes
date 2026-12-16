@@ -1,6 +1,6 @@
 # Samuel Rincon Valencia
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +57 322 6009385 |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-06-20 (178 días) |
+| Fecha de ingreso | 2026-06-20 (179 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Sin Asignar |

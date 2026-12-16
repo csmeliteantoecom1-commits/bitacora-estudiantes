@@ -1,6 +1,6 @@
 # MARIBEL MIRTHA ROSALES ROSALES
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Bolivia |
-| Fecha de ingreso | 2026-06-28 (170 días) |
+| Fecha de ingreso | 2026-06-28 (171 días) |
 | Fin de contrato | 2026-12-29 · Firmado |
 | Closer | Otro |
 | CSM | Wilton |

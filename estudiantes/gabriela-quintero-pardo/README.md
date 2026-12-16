@@ -1,6 +1,6 @@
 # Gabriela Quintero Pardo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-15 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-12-10 (5 días) |
+| Fecha de ingreso | 2026-12-10 (6 días) |
 | Fin de contrato | 2027-06-11 · Firmado |
 | Closer | Moises |
 | CSM | Wilton |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** atención
-- **Entregables:** 0/15 aprobados · 1 vencidos ([detalle](entregables.md))
+- **Entregables:** 0/15 aprobados · 2 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-14 · onboarding
