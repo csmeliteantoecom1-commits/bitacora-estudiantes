@@ -1,17 +1,17 @@
 # Entregables · EDUARDO OSPINA
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-11-30 | aprobado |
 | E02 | Registro Dropi | 2026-12-01 | aprobado |
 | E03 | Lista de productos ganadores | 2026-12-07 | aprobado |
-| E04 | Crea tu tienda | 2026-12-06 | vencido |
-| E05 | Configuración Shopify | 2026-12-07 | vencido |
-| E06 | Releasit | 2026-12-08 | vencido |
-| E07 | Product page | 2026-12-13 | vencido |
-| E08 | Creativos | 2026-12-18 | próximo |
+| E04 | Crea tu tienda | 2026-12-06 | aprobado |
+| E05 | Configuración Shopify | 2026-12-07 | aprobado |
+| E06 | Releasit | 2026-12-08 | aprobado |
+| E07 | Product page | 2026-12-13 | por revisar |
+| E08 | Creativos | 2026-12-18 | vencido |
 | E09 | Examen de logística | 2026-12-26 | próximo |
 | E10 | Contabilidad | 2027-01-02 | próximo |
 | E11 | Campaña interacción FB | 2027-01-03 | próximo |

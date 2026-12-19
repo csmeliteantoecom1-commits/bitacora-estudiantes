@@ -1,6 +1,6 @@
 # Franky Hincapie
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | frankyhincapie2000@icloud.com |
 | País |  |
-| Fecha de ingreso | 2026-10-13 (64 días) |
+| Fecha de ingreso | 2026-10-13 (67 días) |
 | Fin de contrato | 2027-04-15 · Firmado |
 | Closer |  |
 | CSM | Wilton |

@@ -1,6 +1,6 @@
 # Alejandra duitama Duitama
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573209991395 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-06-23 (176 días) |
+| Fecha de ingreso | 2026-06-23 (179 días) |
 | Fin de contrato | 2026-12-23 · Firmado |
 | Closer | Moises |
 | CSM | Wilton |

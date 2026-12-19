@@ -1,6 +1,6 @@
 # Jennifer De Leon
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -11,7 +11,7 @@
 | Fecha de ingreso |  (0 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
-| CSM | Sin Asignar |
+| CSM | Elian |
 | Líder |  |
 | Estado Airtable | ACTIVO |
 

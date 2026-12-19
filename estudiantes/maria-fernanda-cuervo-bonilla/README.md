@@ -1,6 +1,6 @@
 # Maria Fernanda Cuervo Bonilla
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-09-05 (102 días) |
+| Fecha de ingreso | 2026-09-05 (105 días) |
 | Fin de contrato | 2027-03-06 · Firmado |
 | Closer | David Marulanda |
 | CSM | Giomar |
@@ -20,7 +20,7 @@
 - **Entregables:** 6/15 aprobados · 9 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-11-20 · 1a1 CSM
+- **Último contacto registrado:** 2026-12-17 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

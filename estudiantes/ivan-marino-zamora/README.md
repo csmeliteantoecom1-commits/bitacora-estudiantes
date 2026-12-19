@@ -1,6 +1,6 @@
 # Iván marino Zamora
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,10 +8,10 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-11-16 (30 días) |
+| Fecha de ingreso | 2026-11-16 (33 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
-| CSM | Sin Asignar |
+| CSM | Elian |
 | Líder |  |
 | Estado Airtable | ACTIVO |
 

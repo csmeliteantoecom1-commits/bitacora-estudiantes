@@ -1,6 +1,6 @@
 # Entregables · Jorge Santamaria  Caicedo Machiquez
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -17,5 +17,5 @@ _Generado desde Airtable · 2026-12-16 06:42_
 | E11 | Campaña interacción FB | 2026-12-05 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-08 | vencido |
 | E13 | Contingencia Facebook | 2026-12-12 | vencido |
-| E14 | Análisis métricas TikTok | 2026-12-18 | próximo |
-| E15 | Contingencia TikTok | 2026-12-18 | próximo |
+| E14 | Análisis métricas TikTok | 2026-12-18 | vencido |
+| E15 | Contingencia TikTok | 2026-12-18 | vencido |

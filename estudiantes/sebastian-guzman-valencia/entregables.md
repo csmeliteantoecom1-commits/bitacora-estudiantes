@@ -1,6 +1,6 @@
 # Entregables · Sebastian Guzman Valencia
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generado desde Airtable · 2026-12-16 06:42_
 | E04 | Crea tu tienda | 2026-12-11 | aprobado |
 | E05 | Configuración Shopify | 2026-12-12 | aprobado |
 | E06 | Releasit | 2026-12-13 | aprobado |
-| E07 | Product page | 2026-12-18 | próximo |
+| E07 | Product page | 2026-12-18 | vencido |
 | E08 | Creativos | 2026-12-23 | próximo |
 | E09 | Examen de logística | 2026-12-31 | próximo |
 | E10 | Contabilidad | 2027-01-07 | próximo |

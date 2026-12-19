@@ -1,6 +1,6 @@
 # Entregables · Marleivy Sánchez Martínez
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -17,5 +17,5 @@ _Generado desde Airtable · 2026-12-16 06:42_
 | E11 | Campaña interacción FB | 2026-12-06 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-09 | vencido |
 | E13 | Contingencia Facebook | 2026-12-13 | vencido |
-| E14 | Análisis métricas TikTok | 2026-12-19 | próximo |
-| E15 | Contingencia TikTok | 2026-12-19 | próximo |
+| E14 | Análisis métricas TikTok | 2026-12-19 | vencido |
+| E15 | Contingencia TikTok | 2026-12-19 | vencido |

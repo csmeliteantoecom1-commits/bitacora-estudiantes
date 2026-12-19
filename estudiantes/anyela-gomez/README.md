@@ -1,6 +1,6 @@
 # Anyela  Gómez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,15 +8,15 @@
 | Teléfono |  |
 | Usuario Skool | annyelagomez1505@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-02-27 (292 días) |
+| Fecha de ingreso | 2026-02-27 (295 días) |
 | Fin de contrato | 2026-08-27 · Firmado |
 | Closer | Luz Maria |
 | CSM | Giomar |
 | Líder | Wilton |
-| Estado Airtable | EXTENSIÓN SIN PAGO |
+| Estado Airtable | Terminado con 300 pedidos/mes |
 
 ## Estado actual
-- **Salud:** en riesgo
+- **Salud:** atención
 - **Entregables:** 7/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))

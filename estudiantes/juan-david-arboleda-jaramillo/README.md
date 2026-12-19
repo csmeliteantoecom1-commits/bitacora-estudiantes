@@ -1,6 +1,6 @@
 # Juan David arboleda Jaramillo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,19 +8,19 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-26 (20 días) |
+| Fecha de ingreso | 2026-11-26 (23 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
-| CSM | Sin Asignar |
+| CSM | Wilton |
 | Líder |  |
 | Estado Airtable | ACTIVO |
 
 ## Estado actual
-- **Salud:** al día
-- **Entregables:** 0/15 aprobados · 0 vencidos ([detalle](entregables.md))
+- **Salud:** en riesgo
+- **Entregables:** 0/15 aprobados · 8 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** sin registro
+- **Último contacto registrado:** 2026-12-17 · onboarding
 
 ## Observaciones
 _Sin observaciones en Airtable._

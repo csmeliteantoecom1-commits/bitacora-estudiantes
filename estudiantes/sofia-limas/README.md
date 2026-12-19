@@ -1,6 +1,6 @@
 # Sofi­a Limas
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @sofia-limas-2960 |
 | País | Colombia |
-| Fecha de ingreso | 2025-09-10 (462 días) |
+| Fecha de ingreso | 2025-09-10 (465 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |

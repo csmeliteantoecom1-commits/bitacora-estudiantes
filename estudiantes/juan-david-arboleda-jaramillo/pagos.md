@@ -1,6 +1,6 @@
 # Pagos · Juan David arboleda Jaramillo
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-16 06:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-18 22:03_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

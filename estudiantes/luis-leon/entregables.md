@@ -1,6 +1,6 @@
 # Entregables · Luis Leon
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-16 06:42_
 | E06 | Releasit | 2026-12-01 | aprobado |
 | E07 | Product page | 2026-12-06 | vencido |
 | E08 | Creativos | 2026-12-11 | vencido |
-| E09 | Examen de logística | 2026-12-19 | próximo |
+| E09 | Examen de logística | 2026-12-19 | vencido |
 | E10 | Contabilidad | 2026-12-26 | próximo |
 | E11 | Campaña interacción FB | 2026-12-27 | próximo |
 | E12 | Análisis métricas Facebook | 2026-12-30 | próximo |

@@ -1,6 +1,6 @@
 # Asistencia · Hilary Sofia Giraldo Sánchez
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-16 06:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-18 22:03_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

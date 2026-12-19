@@ -1,6 +1,6 @@
 # Entregables · Luis Santiago  Gutiérrez Vargas
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -9,7 +9,7 @@ _Generado desde Airtable · 2026-12-16 06:42_
 | E03 | Lista de productos ganadores |  | aprobado |
 | E04 | Crea tu tienda |  | aprobado |
 | E05 | Configuración Shopify |  | aprobado |
-| E06 | Releasit |  | próximo |
+| E06 | Releasit |  | aprobado |
 | E07 | Product page |  | próximo |
 | E08 | Creativos |  | próximo |
 | E09 | Examen de logística |  | próximo |

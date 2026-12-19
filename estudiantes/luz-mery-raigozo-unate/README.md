@@ -1,6 +1,6 @@
 # LUZ MERY RAIGOZO UÑATE
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-12-10 (6 días) |
+| Fecha de ingreso | 2026-12-10 (9 días) |
 | Fin de contrato | 2027-06-10 · Firmado |
 | Closer | Otro |
 | CSM | Luisa |
@@ -16,8 +16,8 @@
 | Estado Airtable | ACTIVO |
 
 ## Estado actual
-- **Salud:** al día
-- **Entregables:** 0/15 aprobados · 0 vencidos ([detalle](entregables.md))
+- **Salud:** atención
+- **Entregables:** 2/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-15 · 1a1 CSM

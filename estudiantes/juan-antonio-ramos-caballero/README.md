@@ -1,6 +1,6 @@
 # Juan Antonio Ramos Caballero
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | España |
-| Fecha de ingreso | 2026-11-09 (37 días) |
+| Fecha de ingreso | 2026-11-09 (40 días) |
 | Fin de contrato | 2027-05-08 · Firmado |
 | Closer | David Marulanda |
 | CSM | Wilton |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 0/15 aprobados · 9 vencidos ([detalle](entregables.md))
+- **Entregables:** 0/15 aprobados · 11 vencidos ([detalle](entregables.md))
 - **Pagos:** 2 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-11-12 · onboarding

@@ -1,6 +1,6 @@
 # Daniel Leon
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,19 +8,19 @@
 | Teléfono | +18019400742 |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-11-28 (18 días) |
+| Fecha de ingreso | 2026-11-28 (21 días) |
 | Fin de contrato | 2027-05-28 · Firmado |
 | Closer | David Marulanda |
-| CSM | Wilton |
+| CSM | Luisa |
 | Líder |  |
 | Estado Airtable | ACTIVO |
 
 ## Estado actual
 - **Salud:** atención
-- **Entregables:** 6/15 aprobados · 1 vencidos ([detalle](entregables.md))
+- **Entregables:** 6/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-12-01 · onboarding
+- **Último contacto registrado:** 2026-12-17 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

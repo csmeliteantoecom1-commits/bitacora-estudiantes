@@ -1,6 +1,6 @@
 # Entregables · Diana Marcela Avila Arias
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -11,7 +11,7 @@ _Generado desde Airtable · 2026-12-16 06:42_
 | E05 | Configuración Shopify | 2026-12-08 | vencido |
 | E06 | Releasit | 2026-12-09 | vencido |
 | E07 | Product page | 2026-12-14 | vencido |
-| E08 | Creativos | 2026-12-19 | próximo |
+| E08 | Creativos | 2026-12-19 | vencido |
 | E09 | Examen de logística | 2026-12-27 | próximo |
 | E10 | Contabilidad | 2027-01-03 | próximo |
 | E11 | Campaña interacción FB | 2027-01-04 | próximo |

@@ -1,6 +1,6 @@
 # Jair Esteban  Hinestroza Reyes
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573172215490 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-07 (39 días) |
+| Fecha de ingreso | 2026-11-07 (42 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 2/15 aprobados · 9 vencidos ([detalle](entregables.md))
+- **Entregables:** 2/15 aprobados · 10 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-11-12 · onboarding

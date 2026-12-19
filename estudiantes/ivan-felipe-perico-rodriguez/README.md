@@ -1,6 +1,6 @@
 # Ivan Felipe Perico Rodriguez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @ivan-felipe-perico-rodriguez-7891 |
 | País | Colombia |
-| Fecha de ingreso | 2025-08-01 (502 días) |
+| Fecha de ingreso | 2025-08-01 (505 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Sin Asignar |

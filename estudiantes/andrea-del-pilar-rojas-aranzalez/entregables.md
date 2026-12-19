@@ -1,6 +1,6 @@
 # Entregables · Andrea del pilar  Rojas aranzalez
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Mariana De Los Angeles  Ramirez Rosas
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573213032578 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-10-09 (68 días) |
+| Fecha de ingreso | 2026-10-09 (71 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

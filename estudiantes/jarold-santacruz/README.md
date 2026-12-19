@@ -1,6 +1,6 @@
 # Jarold Santacruz
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | jaroldsanta@gmail.com |
 | País |  |
-| Fecha de ingreso | 2026-09-29 (78 días) |
+| Fecha de ingreso | 2026-09-29 (81 días) |
 | Fin de contrato | 2027-03-30 · Firmado |
 | Closer | Kevin Sanchez |
 | CSM | Wilton |

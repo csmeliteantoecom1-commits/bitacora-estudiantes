@@ -1,6 +1,6 @@
 # Entregables · SANTIAGO GRANDA
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -15,7 +15,7 @@ _Generado desde Airtable · 2026-12-16 06:42_
 | E09 | Examen de logística | 2026-12-29 | aprobado |
 | E10 | Contabilidad | 2027-01-05 | aprobado |
 | E11 | Campaña interacción FB | 2027-01-06 | aprobado |
-| E12 | Análisis métricas Facebook | 2027-01-09 | próximo |
+| E12 | Análisis métricas Facebook | 2027-01-09 | aprobado |
 | E13 | Contingencia Facebook | 2027-01-13 | próximo |
 | E14 | Análisis métricas TikTok | 2027-01-19 | próximo |
 | E15 | Contingencia TikTok | 2027-01-19 | próximo |

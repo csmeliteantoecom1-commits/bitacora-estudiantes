@@ -1,6 +1,6 @@
 # MARIA JOSE GUTIERREZ GARCIA
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-16 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-18 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Mexico |
-| Fecha de ingreso | 2026-06-26 (173 días) |
+| Fecha de ingreso | 2026-06-26 (176 días) |
 | Fin de contrato |  · Firmado |
 | Closer | Otro |
 | CSM | Wilton |
@@ -20,7 +20,7 @@
 - **Entregables:** 11/15 aprobados · 4 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 2 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-12-17 · 1a1 CSM
+- **Último contacto registrado:** 2026-12-22 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

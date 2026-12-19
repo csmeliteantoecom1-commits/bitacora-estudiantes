@@ -1,6 +1,6 @@
 # Entregables · NELLY MARCELA AYALA RODRIGUEZ
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -14,8 +14,8 @@ _Generado desde Airtable · 2026-12-16 06:42_
 | E08 | Creativos | 2026-10-09 | aprobado |
 | E09 | Examen de logística | 2026-10-17 | aprobado |
 | E10 | Contabilidad | 2026-10-24 | aprobado |
-| E11 | Campaña interacción FB | 2026-10-25 | vencido |
-| E12 | Análisis métricas Facebook | 2026-10-28 | vencido |
+| E11 | Campaña interacción FB | 2026-10-25 | aprobado |
+| E12 | Análisis métricas Facebook | 2026-10-28 | aprobado |
 | E13 | Contingencia Facebook | 2026-11-01 | vencido |
 | E14 | Análisis métricas TikTok | 2026-11-07 | vencido |
 | E15 | Contingencia TikTok | 2026-11-07 | vencido |

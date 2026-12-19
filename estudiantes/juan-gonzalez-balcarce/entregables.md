@@ -1,6 +1,6 @@
 # Entregables · Juan González Balcarce
 
-_Generado desde Airtable · 2026-12-16 06:42_
+_Generado desde Airtable · 2026-12-18 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -15,7 +15,7 @@ _Generado desde Airtable · 2026-12-16 06:42_
 | E09 | Examen de logística | 2026-12-07 | vencido |
 | E10 | Contabilidad | 2026-12-14 | vencido |
 | E11 | Campaña interacción FB | 2026-12-15 | vencido |
-| E12 | Análisis métricas Facebook | 2026-12-18 | próximo |
+| E12 | Análisis métricas Facebook | 2026-12-18 | vencido |
 | E13 | Contingencia Facebook | 2026-12-22 | próximo |
 | E14 | Análisis métricas TikTok | 2026-12-28 | próximo |
 | E15 | Contingencia TikTok | 2026-12-28 | próximo |
