@@ -1,6 +1,6 @@
 # Entregables · Tomas Espinal Velásquez
 
-_Generado desde Airtable · 2026-12-19 06:42_
+_Generado desde Airtable · 2026-12-19 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

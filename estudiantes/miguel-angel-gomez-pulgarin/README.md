@@ -1,6 +1,6 @@
 # Miguel Angel  Gomez Pulgarin
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -12,12 +12,12 @@
 | Fin de contrato | 2027-05-06 · Firmado |
 | Closer | David Marulanda |
 | CSM | Luisa |
-| Líder |  |
+| Líder | Luis |
 | Estado Airtable | ACTIVO |
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 9/15 aprobados · 0 vencidos ([detalle](entregables.md))
+- **Entregables:** 10/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 2 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-15 · 1a1 CSM

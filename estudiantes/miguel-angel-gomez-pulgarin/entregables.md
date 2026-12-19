@@ -1,6 +1,6 @@
 # Entregables · Miguel Angel  Gomez Pulgarin
 
-_Generado desde Airtable · 2026-12-19 06:42_
+_Generado desde Airtable · 2026-12-19 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Generado desde Airtable · 2026-12-19 06:42_
 | E07 | Product page | 2026-11-23 | aprobado |
 | E08 | Creativos | 2026-11-28 | aprobado |
 | E09 | Examen de logística | 2026-12-06 | pendiente |
-| E10 | Contabilidad | 2026-12-13 | pendiente |
+| E10 | Contabilidad | 2026-12-13 | aprobado |
 | E11 | Campaña interacción FB | 2026-12-14 | aprobado |
 | E12 | Análisis métricas Facebook | 2026-12-17 | aprobado |
 | E13 | Contingencia Facebook | 2026-12-21 | próximo |

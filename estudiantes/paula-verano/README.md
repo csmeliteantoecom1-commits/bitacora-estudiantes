@@ -1,6 +1,6 @@
 # Paula Verano
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -12,7 +12,7 @@
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |
-| Líder |  |
+| Líder | Daniel |
 | Estado Airtable | ACTIVO |
 
 ## Estado actual

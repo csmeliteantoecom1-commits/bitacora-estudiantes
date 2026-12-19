@@ -1,17 +1,17 @@
-# samir jose  carpio de la cruz.
+# Samir José Carpio de la cruz
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
-| Correo | samicarpio8@gmail.com |
-| Teléfono | +573244820554 |
+| Correo | samicarpio77@gmail.com |
+| Teléfono |  |
 | Usuario Skool |  |
-| País | colombia |
-| Fecha de ingreso |  (0 días) |
+| País |  |
+| Fecha de ingreso | 2026-11-28 (21 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
-| CSM | Sin Asignar |
+| CSM | Elian |
 | Líder |  |
 | Estado Airtable | ACTIVO |
 
@@ -20,7 +20,7 @@
 - **Entregables:** 0/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** sin registro
+- **Último contacto registrado:** 2026-12-03 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

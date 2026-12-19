@@ -1,6 +1,6 @@
 # Asistencia · JULIETH NATALLY PINO MORALES
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-19 06:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-19 18:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|
