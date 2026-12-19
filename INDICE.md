@@ -1,6 +1,6 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-18 22:03 (hora Bogotá).
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-19 06:42 (hora Bogotá).
 521 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |
@@ -443,7 +443,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Santiago Isaac Infante Farías | [santiago-isaac-infante-farias](estudiantes/santiago-isaac-infante-farias/) | Wilton |  | 2026-12-16 | ACTIVO | en riesgo | 1 | 0/15 | 2026-12-17 |
 | Santiago Morales | [santiago-morales](estudiantes/santiago-morales/) | Sin Asignar |  | 2026-03-26 | ACTIVO | al día | 0 | 0/15 |  |
 | Santiago Ramirez Rueda | [santiago-ramirez-rueda](estudiantes/santiago-ramirez-rueda/) | Giomar | Luis | 2026-11-28 | ACTIVO | en riesgo | 0 | 4/15 | 2026-12-07 |
-| Santiago Rojas Beita | [santiago-rojas-beita](estudiantes/santiago-rojas-beita/) | Giomar |  | 2026-11-28 | ACTIVO | atención | 0 | 5/15 | 2026-12-17 |
+| Santiago Rojas Beita | [santiago-rojas-beita](estudiantes/santiago-rojas-beita/) | Giomar |  | 2026-11-28 | ACTIVO | atención | 0 | 5/15 | 2026-12-19 |
 | Santiago Velasco | [santiago-velasco](estudiantes/santiago-velasco/) | Wilton | Felipe | 2025-12-01 | ACTIVO | atención | 0 | 13/15 | 2026-04-29 |
 | Santiago y Joel | [santiago-y-joel](estudiantes/santiago-y-joel/) | Wilton | Luis | 2025-12-12 | ACTIVO | en riesgo | 0 | 4/15 | 2026-06-16 |
 | Sara liceth viveros Fory | [sara-liceth-viveros-fory](estudiantes/sara-liceth-viveros-fory/) | Sin Asignar |  | 2026-10-13 | ACTIVO | al día | 0 | 0/15 |  |

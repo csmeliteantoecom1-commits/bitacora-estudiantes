@@ -1,6 +1,6 @@
 # Pagos · Alejandro Muñoz Agudelo
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-18 22:03_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-19 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

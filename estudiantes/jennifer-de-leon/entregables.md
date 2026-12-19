@@ -1,6 +1,6 @@
 # Entregables · Jennifer De Leon
 
-_Generado desde Airtable · 2026-12-18 22:03_
+_Generado desde Airtable · 2026-12-19 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

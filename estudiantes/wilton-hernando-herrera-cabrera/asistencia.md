@@ -1,6 +1,6 @@
 # Asistencia · Wilton Hernando Herrera Cabrera
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-18 22:03_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-19 06:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|
