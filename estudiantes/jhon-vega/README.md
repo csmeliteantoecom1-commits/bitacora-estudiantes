@@ -1,6 +1,6 @@
 # Jhon Vega
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @jhon-vega-2741 |
 | País | Colombia |
-| Fecha de ingreso | 2025-06-27 (540 días) |
+| Fecha de ingreso | 2025-06-27 (541 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

@@ -1,6 +1,6 @@
 # Efrain David  Perez Romero
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | efrain7boxing7@gmail.com |
 | País |  |
-| Fecha de ingreso | 2026-09-15 (95 días) |
+| Fecha de ingreso | 2026-09-15 (96 días) |
 | Fin de contrato | 2027-03-15 · Firmado |
 | Closer | Kevin Sanchez |
 | CSM | Elian |

@@ -1,6 +1,6 @@
 # María Sofia Calle Ruiz
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-01-17 (336 días) |
+| Fecha de ingreso | 2026-01-17 (337 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Sin Asignar |

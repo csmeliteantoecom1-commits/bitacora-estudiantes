@@ -1,6 +1,6 @@
 # Santiago Isaac Infante Farías
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Chile |
-| Fecha de ingreso | 2026-12-16 (3 días) |
+| Fecha de ingreso | 2026-12-16 (4 días) |
 | Fin de contrato | 2027-06-16 · Firmado |
 | Closer | Otro |
 | CSM | Wilton |

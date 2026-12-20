@@ -1,6 +1,6 @@
 # Alejandro Santacruz
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @alejandro-santacruz-3232 |
 | País | Colombia |
-| Fecha de ingreso | 2026-02-18 (304 días) |
+| Fecha de ingreso | 2026-02-18 (305 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

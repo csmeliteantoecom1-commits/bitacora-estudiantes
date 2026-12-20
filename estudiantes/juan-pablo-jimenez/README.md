@@ -1,6 +1,6 @@
 # JUAN PABLO JIMENEZ
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @juan-pablo-jimenez-3800 |
 | País | Bogotá, Colombia |
-| Fecha de ingreso | 2026-08-19 (122 días) |
+| Fecha de ingreso | 2026-08-19 (123 días) |
 | Fin de contrato | 2027-02-20 · Firmado |
 | Closer | Kevin Sanchez |
 | CSM | Giomar |

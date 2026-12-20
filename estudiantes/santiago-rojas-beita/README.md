@@ -1,6 +1,6 @@
 # Santiago Rojas Beita
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Costa Rica |
-| Fecha de ingreso | 2026-11-28 (21 días) |
+| Fecha de ingreso | 2026-11-28 (22 días) |
 | Fin de contrato | 2027-05-30 · Firmado |
 | Closer | Kevin Sanchez |
 | CSM | Giomar |

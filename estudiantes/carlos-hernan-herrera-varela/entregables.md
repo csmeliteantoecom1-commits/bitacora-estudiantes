@@ -1,6 +1,6 @@
 # Entregables · Carlos Hernán  Herrera Varela
 
-_Generado desde Airtable · 2026-12-19 18:42_
+_Generado desde Airtable · 2026-12-20 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

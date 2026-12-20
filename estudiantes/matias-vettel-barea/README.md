@@ -1,6 +1,6 @@
 # matias vettel barea
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | bareamatias3@gmail.com |
 | País | Bolivia |
-| Fecha de ingreso | 2026-03-31 (263 días) |
+| Fecha de ingreso | 2026-03-31 (264 días) |
 | Fin de contrato | 2026-10-01 · Firmado |
 | Closer | Moises |
 | CSM | Giomar |

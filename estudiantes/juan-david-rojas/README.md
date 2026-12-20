@@ -1,6 +1,6 @@
 # Juan David Rojas
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @juan-david-rojas-torres-6877 |
 | País | Colombia |
-| Fecha de ingreso | 2025-09-16 (459 días) |
+| Fecha de ingreso | 2025-09-16 (460 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

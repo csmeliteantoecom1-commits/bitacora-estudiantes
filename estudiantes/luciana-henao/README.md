@@ -1,6 +1,6 @@
 # Luciana Henao
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @luciana-henao-6183 |
 | País | Colombia |
-| Fecha de ingreso | 2026-01-12 (341 días) |
+| Fecha de ingreso | 2026-01-12 (342 días) |
 | Fin de contrato |  ·  |
 | Closer | Luz Maria |
 | CSM | Elian |

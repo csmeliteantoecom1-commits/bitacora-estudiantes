@@ -1,6 +1,6 @@
 # Fernando Lopez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | fernandojosuelopezcruz37@gmail.com |
 | País | Honduras |
-| Fecha de ingreso | 2026-10-02 (78 días) |
+| Fecha de ingreso | 2026-10-02 (79 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

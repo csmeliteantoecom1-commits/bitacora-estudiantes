@@ -1,6 +1,6 @@
 # Entregables · Alba Lucero Avila López
 
-_Generado desde Airtable · 2026-12-19 18:42_
+_Generado desde Airtable · 2026-12-20 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -9,7 +9,7 @@ _Generado desde Airtable · 2026-12-19 18:42_
 | E03 | Lista de productos ganadores | 2026-12-19 | vencido |
 | E04 | Crea tu tienda | 2026-12-18 | vencido |
 | E05 | Configuración Shopify | 2026-12-19 | vencido |
-| E06 | Releasit | 2026-12-20 | próximo |
+| E06 | Releasit | 2026-12-20 | vencido |
 | E07 | Product page | 2026-12-25 | próximo |
 | E08 | Creativos | 2026-12-30 | próximo |
 | E09 | Examen de logística | 2027-01-07 | próximo |

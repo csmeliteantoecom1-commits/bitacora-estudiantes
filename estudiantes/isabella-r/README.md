@@ -1,6 +1,6 @@
 # Isabella R
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-19 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @isabella-no-4686 |
 | País | Colombia |
-| Fecha de ingreso | 2025-08-06 (500 días) |
+| Fecha de ingreso | 2025-08-06 (501 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |
