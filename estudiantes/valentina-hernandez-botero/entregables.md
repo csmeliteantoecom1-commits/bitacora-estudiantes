@@ -1,6 +1,6 @@
 # Entregables · Valentina Hernandez Botero
 
-_Generado desde Airtable · 2026-12-20 06:42_
+_Generado desde Airtable · 2026-12-20 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generado desde Airtable · 2026-12-20 06:42_
 | E04 | Crea tu tienda | 2026-11-04 | aprobado |
 | E05 | Configuración Shopify | 2026-11-05 | aprobado |
 | E06 | Releasit | 2026-11-06 | aprobado |
-| E07 | Product page | 2026-11-11 | vencido |
+| E07 | Product page | 2026-11-11 | por revisar |
 | E08 | Creativos | 2026-11-16 | vencido |
 | E09 | Examen de logística | 2026-11-24 | vencido |
 | E10 | Contabilidad | 2026-12-01 | vencido |

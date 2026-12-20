@@ -1,6 +1,6 @@
 # Santiago Rojas Beita
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** atención
-- **Entregables:** 5/15 aprobados · 2 vencidos ([detalle](entregables.md))
+- **Entregables:** 6/15 aprobados · 1 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-19 · 1a1 CSM

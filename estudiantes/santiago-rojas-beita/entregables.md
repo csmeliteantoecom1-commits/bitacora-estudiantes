@@ -1,6 +1,6 @@
 # Entregables · Santiago Rojas Beita
 
-_Generado desde Airtable · 2026-12-20 06:42_
+_Generado desde Airtable · 2026-12-20 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -9,7 +9,7 @@ _Generado desde Airtable · 2026-12-20 06:42_
 | E03 | Lista de productos ganadores | 2026-12-10 | aprobado |
 | E04 | Crea tu tienda | 2026-12-09 | aprobado |
 | E05 | Configuración Shopify | 2026-12-10 | aprobado |
-| E06 | Releasit | 2026-12-11 | vencido |
+| E06 | Releasit | 2026-12-11 | aprobado |
 | E07 | Product page | 2026-12-16 | vencido |
 | E08 | Creativos | 2026-12-21 | próximo |
 | E09 | Examen de logística | 2026-12-29 | próximo |

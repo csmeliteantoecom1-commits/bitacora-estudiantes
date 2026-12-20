@@ -1,6 +1,6 @@
 # Entregables · Daniel Mauricio Martinez Palta
 
-_Generado desde Airtable · 2026-12-20 06:42_
+_Generado desde Airtable · 2026-12-20 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -8,9 +8,9 @@ _Generado desde Airtable · 2026-12-20 06:42_
 | E02 | Registro Dropi | 2026-12-03 | aprobado |
 | E03 | Lista de productos ganadores | 2026-12-09 | aprobado |
 | E04 | Crea tu tienda | 2026-12-08 | aprobado |
-| E05 | Configuración Shopify | 2026-12-09 | vencido |
-| E06 | Releasit | 2026-12-10 | vencido |
-| E07 | Product page | 2026-12-15 | vencido |
+| E05 | Configuración Shopify | 2026-12-09 | aprobado |
+| E06 | Releasit | 2026-12-10 | aprobado |
+| E07 | Product page | 2026-12-15 | aprobado |
 | E08 | Creativos | 2026-12-20 | vencido |
 | E09 | Examen de logística | 2026-12-28 | próximo |
 | E10 | Contabilidad | 2027-01-04 | próximo |

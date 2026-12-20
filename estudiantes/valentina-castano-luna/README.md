@@ -1,6 +1,6 @@
 # Valentina Castaño Luna
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -16,8 +16,8 @@
 | Estado Airtable | ACTIVO |
 
 ## Estado actual
-- **Salud:** atención
-- **Entregables:** 7/15 aprobados · 1 vencidos ([detalle](entregables.md))
+- **Salud:** al día
+- **Entregables:** 9/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-05 · 1a1 CSM
