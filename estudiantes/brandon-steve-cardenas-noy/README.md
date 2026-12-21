@@ -1,6 +1,6 @@
 # Brandon Steve Cardenas Noy
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 06:43. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | bcardenasnoy@gmail.com |
 | País |  |
-| Fecha de ingreso | 2026-10-01 (80 días) |
+| Fecha de ingreso | 2026-10-01 (81 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |

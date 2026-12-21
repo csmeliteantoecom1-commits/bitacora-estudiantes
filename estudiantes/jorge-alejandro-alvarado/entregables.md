@@ -1,6 +1,6 @@
 # Entregables · Jorge Alejandro Alvarado
 
-_Generado desde Airtable · 2026-12-20 18:42_
+_Generado desde Airtable · 2026-12-21 06:43_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Generado desde Airtable · 2026-12-20 18:42_
 | E07 | Product page | 2026-12-01 | vencido |
 | E08 | Creativos | 2026-12-06 | vencido |
 | E09 | Examen de logística | 2026-12-14 | vencido |
-| E10 | Contabilidad | 2026-12-21 | próximo |
+| E10 | Contabilidad | 2026-12-21 | vencido |
 | E11 | Campaña interacción FB | 2026-12-22 | próximo |
 | E12 | Análisis métricas Facebook | 2026-12-25 | próximo |
 | E13 | Contingencia Facebook | 2026-12-29 | próximo |

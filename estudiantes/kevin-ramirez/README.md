@@ -1,6 +1,6 @@
 # Kevin Ramirez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 06:43. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +52 438 112 5177 |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-08-03 (139 días) |
+| Fecha de ingreso | 2026-08-03 (140 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Sin Asignar |

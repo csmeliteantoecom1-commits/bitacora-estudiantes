@@ -1,6 +1,6 @@
 # Diego Prado
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 06:43. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @diego-prado-9356 |
 | País | EEUU |
-| Fecha de ingreso | 2026-02-13 (310 días) |
+| Fecha de ingreso | 2026-02-13 (311 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

@@ -1,6 +1,6 @@
 # Leidy Vanessa Reyes Bravo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 06:43. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | colombia |
-| Fecha de ingreso | 2026-08-25 (117 días) |
+| Fecha de ingreso | 2026-08-25 (118 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

@@ -1,6 +1,6 @@
 # Entregables · Angie Morales
 
-_Generado desde Airtable · 2026-12-20 18:42_
+_Generado desde Airtable · 2026-12-21 06:43_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

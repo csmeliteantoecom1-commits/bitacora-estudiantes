@@ -1,6 +1,6 @@
 # Mauren Naranjo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 06:43. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573102489770 |
 | Usuario Skool | maurenn99@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-09-05 (106 días) |
+| Fecha de ingreso | 2026-09-05 (107 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

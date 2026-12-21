@@ -1,6 +1,6 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-20 18:42 (hora Bogotá).
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-21 06:43 (hora Bogotá).
 519 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |
@@ -62,7 +62,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Anyi posada | [anyi-posada](estudiantes/anyi-posada/) | Sin Asignar |  | 2026-09-08 | ACTIVO | al día | 0 | 0/15 |  |
 | Arbey Stiven Silva Rodriguez | [arbey-stiven-silva-rodriguez](estudiantes/arbey-stiven-silva-rodriguez/) | Giomar |  | 2026-11-18 | ACTIVO | en riesgo | 0 | 0/15 | 2026-11-23 |
 | Arnold Mauricio Jerez Ariza | [arnold-mauricio-jerez-ariza](estudiantes/arnold-mauricio-jerez-ariza/) | Sin Asignar |  | 2026-12-01 | ACTIVO | al día | 0 | 0/15 |  |
-| Bastián Felipe Carvajal González | [bastian-felipe-carvajal-gonzalez](estudiantes/bastian-felipe-carvajal-gonzalez/) | Wilton |  | 2026-03-10 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 6/15 | 2026-11-12 |
+| Bastián Felipe Carvajal González | [bastian-felipe-carvajal-gonzalez](estudiantes/bastian-felipe-carvajal-gonzalez/) | Wilton |  | 2026-03-10 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 6/15 | 2026-12-21 |
 | Bayron Estrada cubides | [bayron-estrada-cubides](estudiantes/bayron-estrada-cubides/) | Wilton |  | 2026-09-12 | ACTIVO | en riesgo | 0 | 7/15 | 2026-11-26 |
 | Bernaldo Bernal Cobo | [bernaldo-bernal-cobo](estudiantes/bernaldo-bernal-cobo/) | Giomar |  | 2026-06-15 | ACTIVO | en riesgo | 0 | 5/15 | 2026-12-07 |
 | Brahian Loaiza Hernández | [brahian-loaiza-hernandez](estudiantes/brahian-loaiza-hernandez/) | Giomar | Luis | 2026-05-14 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 12/15 | 2026-11-06 |
@@ -174,7 +174,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Fredy Sebastian Pirazan Palma | [fredy-sebastian-pirazan-palma](estudiantes/fredy-sebastian-pirazan-palma/) | Sin Asignar |  | 2026-01-17 | ACTIVO | al día | 0 | 0/15 | 2026-01-19 |
 | Gabriela Quintero Pardo | [gabriela-quintero-pardo](estudiantes/gabriela-quintero-pardo/) | Wilton |  | 2026-12-10 | ACTIVO | atención | 0 | 2/15 | 2026-12-14 |
 | Gerónimo Bustamante | [geronimo-bustamante](estudiantes/geronimo-bustamante/) | Sin Asignar |  | 2026-08-25 | ACTIVO | al día | 0 | 0/15 |  |
-| Gianina Nieto Zárate | [gianina-nieto-zarate](estudiantes/gianina-nieto-zarate/) | Wilton |  | 2026-10-01 | ACTIVO | en riesgo | 0 | 10/15 | 2026-10-26 |
+| Gianina Nieto Zárate | [gianina-nieto-zarate](estudiantes/gianina-nieto-zarate/) | Wilton |  | 2026-10-01 | ACTIVO | en riesgo | 0 | 10/15 | 2026-12-22 |
 | Giulia Battaglini | [giulia-battaglini](estudiantes/giulia-battaglini/) | Luisa |  | 2026-09-09 | ACTIVO | al día | 0 | 10/15 | 2026-11-10 |
 | Greidy Andrea Cardenas Correa | [greidy-andrea-cardenas-correa](estudiantes/greidy-andrea-cardenas-correa/) | Wilton |  | 2026-11-30 | ACTIVO | en riesgo | 0 | 2/15 | 2026-12-01 |
 | Guadalupe Fernandez Bolaños | [guadalupe-fernandez-bolanos](estudiantes/guadalupe-fernandez-bolanos/) | Luisa |  | 2026-12-04 | ACTIVO | al día | 0 | 1/15 | 2026-12-08 |
@@ -234,7 +234,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Jorge Alejandro Alvarado | [jorge-alejandro-alvarado](estudiantes/jorge-alejandro-alvarado/) | Elian |  | 2026-11-13 | ACTIVO | en riesgo | 0 | 6/15 | 2026-12-15 |
 | JORGE JOHANN AMAYA MUÑOZ | [jorge-johann-amaya-munoz](estudiantes/jorge-johann-amaya-munoz/) | Elian |  | 2026-10-16 | ACTIVO | en riesgo | 0 | 8/15 | 2026-10-20 |
 | Jorge Luis Vargas Ochoa | [jorge-luis-vargas-ochoa](estudiantes/jorge-luis-vargas-ochoa/) | Giomar |  | 2026-07-29 | ACTIVO | en riesgo | 0 | 9/15 | 2026-12-19 |
-| Jorge Santamaria  Caicedo Machiquez | [jorge-santamaria-caicedo-machiquez](estudiantes/jorge-santamaria-caicedo-machiquez/) | Wilton |  | 2026-10-27 | ACTIVO | en riesgo | 0 | 10/15 | 2026-10-27 |
+| Jorge Santamaria  Caicedo Machiquez | [jorge-santamaria-caicedo-machiquez](estudiantes/jorge-santamaria-caicedo-machiquez/) | Wilton |  | 2026-10-27 | ACTIVO | en riesgo | 0 | 10/15 | 2026-12-22 |
 | José Luis Cardenas Cobos | [jose-luis-cardenas-cobos](estudiantes/jose-luis-cardenas-cobos/) | Wilton |  | 2026-11-28 | ACTIVO | en riesgo | 0 | 3/15 | 2026-11-30 |
 | José Maria Silva Padilla | [jose-maria-silva-padilla](estudiantes/jose-maria-silva-padilla/) | Wilton |  | 2026-09-28 | ACTIVO | en riesgo | 0 | 5/15 | 2026-09-30 |
 | José Miguel Trujillo Trujillo | [jose-miguel-trujillo-trujillo](estudiantes/jose-miguel-trujillo-trujillo/) | Giomar | Felipe | 2026-04-13 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 8/15 | 2026-06-03 |
@@ -294,7 +294,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Kevin Santiago Leyton Romero | [kevin-santiago-leyton-romero](estudiantes/kevin-santiago-leyton-romero/) | Sin Asignar |  | 2026-12-23 | ACTIVO | al día | 0 | 0/15 |  |
 | Kimberly Villa Machado | [kimberly-villa-machado](estudiantes/kimberly-villa-machado/) | Wilton |  | 2026-09-22 | ACTIVO | en riesgo | 2 | 0/15 |  |
 | Kimberly Villa Machado | [kimberly-villa-machado-2](estudiantes/kimberly-villa-machado-2/) | Wilton |  | 2026-09-21 | ACTIVO | en riesgo | 2 | 0/15 | 2026-09-24 |
-| Lady Marcela Manjarres Guerrero | [lady-marcela-manjarres-guerrero](estudiantes/lady-marcela-manjarres-guerrero/) | Wilton |  | 2026-12-16 | ACTIVO | al día | 0 | 0/15 | 2026-12-19 |
+| Lady Marcela Manjarres Guerrero | [lady-marcela-manjarres-guerrero](estudiantes/lady-marcela-manjarres-guerrero/) | Wilton |  | 2026-12-16 | ACTIVO | atención | 0 | 0/15 | 2026-12-19 |
 | Laura Alejandra Duran Valle | [laura-alejandra-duran-valle](estudiantes/laura-alejandra-duran-valle/) | Sin Asignar |  | 2026-01-17 | ACTIVO | al día | 0 | 0/15 |  |
 | Laura Camila Gonzalez Castillo | [laura-camila-gonzalez-castillo](estudiantes/laura-camila-gonzalez-castillo/) | Elian |  |  | ACTIVO | al día | 0 | 6/15 | 2026-12-10 |
 | Laura Camila Gonzalez Castillo | [laura-camila-gonzalez-castillo-2](estudiantes/laura-camila-gonzalez-castillo-2/) | Elian |  | 2026-11-03 | ACTIVO | en riesgo | 2 | 9/15 |  |

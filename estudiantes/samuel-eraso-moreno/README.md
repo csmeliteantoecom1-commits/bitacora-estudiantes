@@ -1,6 +1,6 @@
 # Samuel Eraso Moreno
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 06:43. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573117202191 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-20 (30 días) |
+| Fecha de ingreso | 2026-11-20 (31 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 1/15 aprobados · 7 vencidos ([detalle](entregables.md))
+- **Entregables:** 1/15 aprobados · 8 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** sin registro

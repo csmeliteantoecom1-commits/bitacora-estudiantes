@@ -1,6 +1,6 @@
 # Ruey Antonio Sui Jiang
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 06:43. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @antonio-sui-4170 |
 | País | Colombia |
-| Fecha de ingreso | 2026-03-01 (294 días) |
+| Fecha de ingreso | 2026-03-01 (295 días) |
 | Fin de contrato | 2026-09-01 · Firmado |
 | Closer | Luz Maria |
 | CSM | Elian |

@@ -1,6 +1,6 @@
 # Andres Ballen
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-20 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 06:43. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @andres-ballen-5782 |
 | País | Colombia |
-| Fecha de ingreso | 2024-12-04 (746 días) |
+| Fecha de ingreso | 2024-12-04 (747 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

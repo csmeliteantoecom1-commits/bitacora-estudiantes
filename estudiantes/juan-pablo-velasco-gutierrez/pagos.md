@@ -1,6 +1,6 @@
 # Pagos · Juan Pablo Velasco Gutiérrez
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-20 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-21 06:43_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|
