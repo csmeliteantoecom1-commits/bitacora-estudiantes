@@ -1,6 +1,6 @@
 # Entregables · Maria Alejandra Montoya Yepes
 
-_Generado desde Airtable · 2026-12-21 06:43_
+_Generado desde Airtable · 2026-12-21 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Generado desde Airtable · 2026-12-21 06:43_
 | E07 | Product page | 2026-11-06 | aprobado |
 | E08 | Creativos | 2026-11-11 | aprobado |
 | E09 | Examen de logística | 2026-11-19 | aprobado |
-| E10 | Contabilidad | 2026-11-26 | vencido |
+| E10 | Contabilidad | 2026-11-26 | aprobado |
 | E11 | Campaña interacción FB | 2026-11-27 | vencido |
 | E12 | Análisis métricas Facebook | 2026-11-30 | vencido |
 | E13 | Contingencia Facebook | 2026-12-04 | vencido |

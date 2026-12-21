@@ -1,6 +1,6 @@
 # Pagos · Kevin Santiago Leyton Romero
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-21 06:43_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-21 18:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

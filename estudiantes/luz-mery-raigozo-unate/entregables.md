@@ -1,13 +1,13 @@
 # Entregables · LUZ MERY RAIGOZO UÑATE
 
-_Generado desde Airtable · 2026-12-21 06:43_
+_Generado desde Airtable · 2026-12-21 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner |  | aprobado |
 | E02 | Registro Dropi |  | aprobado |
-| E03 | Lista de productos ganadores |  | pendiente |
-| E04 | Crea tu tienda |  | próximo |
+| E03 | Lista de productos ganadores |  | por revisar |
+| E04 | Crea tu tienda |  | aprobado |
 | E05 | Configuración Shopify |  | próximo |
 | E06 | Releasit |  | próximo |
 | E07 | Product page |  | próximo |

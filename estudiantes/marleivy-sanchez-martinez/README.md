@@ -1,12 +1,12 @@
-# Marleivy Sánchez Martínez
+# marleivy sanchez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 06:43. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
 | Correo | marleivysanchez83@gmail.com |
 | Teléfono |  |
-| Usuario Skool |  |
+| Usuario Skool | marleivysanchez83@gmail.com |
 | País | Colombia |
 | Fecha de ingreso | 2026-10-28 (54 días) |
 | Fin de contrato |  ·  |

@@ -1,6 +1,6 @@
 # Entregables · Jorge Luis Vargas Ochoa
 
-_Generado desde Airtable · 2026-12-21 06:43_
+_Generado desde Airtable · 2026-12-21 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Generado desde Airtable · 2026-12-21 06:43_
 | E07 | Product page | 2026-08-16 | aprobado |
 | E08 | Creativos | 2026-08-21 | aprobado |
 | E09 | Examen de logística | 2026-08-29 | aprobado |
-| E10 | Contabilidad | 2026-09-05 | vencido |
+| E10 | Contabilidad | 2026-09-05 | aprobado |
 | E11 | Campaña interacción FB | 2026-09-06 | vencido |
 | E12 | Análisis métricas Facebook | 2026-09-09 | vencido |
 | E13 | Contingencia Facebook | 2026-09-13 | vencido |

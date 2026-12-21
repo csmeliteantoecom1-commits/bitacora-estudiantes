@@ -1,6 +1,6 @@
-# Entregables · Marleivy Sánchez Martínez
+# Entregables · marleivy sanchez
 
-_Generado desde Airtable · 2026-12-21 06:43_
+_Generado desde Airtable · 2026-12-21 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

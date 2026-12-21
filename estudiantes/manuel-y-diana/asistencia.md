@@ -1,6 +1,6 @@
 # Asistencia · Manuel y  Diana
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-21 06:43_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-21 18:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

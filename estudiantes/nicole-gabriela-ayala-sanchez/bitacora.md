@@ -4,6 +4,11 @@ Historial cronológico, lo más reciente arriba. Las entradas automáticas lleva
 
 ---
 
+<!-- auto:2026-12-22:onboarding: -->
+### 2026-12-22 · onboarding · 
+- **Resumen:** sin notas
+- **Fuente:** Airtable · Llamadas CSM
+
 <!-- auto:2026-12-21:onboarding: -->
 ### 2026-12-21 · onboarding · 
 - **Resumen:** sin notas

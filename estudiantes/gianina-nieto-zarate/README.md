@@ -1,12 +1,12 @@
 # Gianina Nieto Zárate
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 06:43. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
 | Correo | gianinanieto@hotmail.com |
 | Teléfono |  |
-| Usuario Skool |  |
+| Usuario Skool | gianinanieto@hotmail.com |
 | País |  |
 | Fecha de ingreso | 2026-10-01 (81 días) |
 | Fin de contrato |  ·  |
