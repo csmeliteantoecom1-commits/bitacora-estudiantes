@@ -88,6 +88,22 @@ def tipo_llamada(t):
     if 'Offboarding' in t.title(): return 'offboarding'
     return '1a1 CSM'
 
+# Carpetas ya existentes por correo: si el nombre cambia en Airtable, se conserva la carpeta.
+carpetas_por_correo = {}
+base_est = os.path.join(REPO, 'estudiantes') if REPO and REPO != '-' else ''
+for carpeta in sorted(os.listdir(base_est)) if os.path.isdir(base_est) else []:
+    ficha = os.path.join(base_est, carpeta, 'README.md')
+    if not os.path.isfile(ficha): continue
+    m = re.search(r'^\| Correo \| (\S+@\S+) \|$', open(ficha).read(), re.M)
+    if m: carpetas_por_correo.setdefault(m.group(1).lower(), []).append(carpeta)
+slugs_actuales = {slug((val(r, 'fldphQkGkNtM0xaBz') or '').strip()) for r in est}
+
+def carpeta_previa(nombre, correo):
+    """Carpeta única del mismo correo cuando el nombre actual todavía no tiene carpeta."""
+    previas = carpetas_por_correo.get(correo, [])
+    if len(previas) != 1 or os.path.isdir(os.path.join(base_est, slug(nombre))): return None
+    return None if previas[0] in slugs_actuales or previas[0] in usados else previas[0]
+
 out, usados = [], set()
 for r in est:
     v = r['cellValuesByFieldId']
@@ -95,8 +111,12 @@ for r in est:
     if not nombre: continue
     correo = (val(r, 'fld3rvfbQsrTzoQX3') or '').strip().lower()
     contrato = (v.get('fldAloSlC8Ke5zRmu') or [{}])[0]
-    s = slug(nombre); n = 2
-    while s in usados: s = f"{slug(nombre)}-{n}"; n += 1
+    s = carpeta_previa(nombre, correo)
+    if s:
+        print(f"Cambio de nombre: {nombre} conserva la carpeta {s}")
+    else:
+        s = slug(nombre); n = 2
+        while s in usados: s = f"{slug(nombre)}-{n}"; n += 1
     usados.add(s)
     ent = []
     for cod, nom, fe, fv in ENT:
