@@ -1,6 +1,6 @@
 # moises perez bechara
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | colombia, cartagena |
-| Fecha de ingreso | 2026-10-21 (61 días) |
+| Fecha de ingreso | 2026-10-21 (62 días) |
 | Fin de contrato | 2027-04-20 · Firmado |
 | Closer | Kevin Sanchez |
 | CSM | Wilton |

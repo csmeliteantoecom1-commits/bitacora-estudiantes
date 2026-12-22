@@ -1,6 +1,6 @@
 # Santiago Morales
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +19732291567 |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-03-26 (270 días) |
+| Fecha de ingreso | 2026-03-26 (271 días) |
 | Fin de contrato |  · Enviado |
 | Closer | Moises |
 | CSM | Sin Asignar |

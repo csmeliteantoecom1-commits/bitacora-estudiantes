@@ -1,6 +1,6 @@
 # SIMON PRUEBA
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | (299) 521-1234 |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-10-12 (70 días) |
+| Fecha de ingreso | 2026-10-12 (71 días) |
 | Fin de contrato | 2027-01-15 · Firmado |
 | Closer | Otro |
 | CSM | Sin Asignar |

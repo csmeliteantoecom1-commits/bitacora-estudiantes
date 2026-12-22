@@ -1,6 +1,6 @@
 # Jorge Alejandro Alvarado
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-13 (38 días) |
+| Fecha de ingreso | 2026-11-13 (39 días) |
 | Fin de contrato | 2027-05-13 ·  |
 | Closer | Kevin Sanchez |
 | CSM | Elian |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 6/15 aprobados · 4 vencidos ([detalle](entregables.md))
+- **Entregables:** 6/15 aprobados · 5 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-15 · 1a1 CSM

@@ -1,14 +1,14 @@
-# Yorlady Elena Restrepo Pérez
+# Elena Restrepo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
 | Correo | yerestrepop@gmail.com |
 | Teléfono |  |
-| Usuario Skool |  |
+| Usuario Skool | yerestrepop@gmail.com |
 | País | COLOMBIA |
-| Fecha de ingreso | 2026-10-26 (56 días) |
+| Fecha de ingreso | 2026-10-26 (57 días) |
 | Fin de contrato | 2027-04-26 · Firmado |
 | Closer | Kevin Sanchez |
 | CSM | Elian |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 10/15 aprobados · 5 vencidos ([detalle](entregables.md))
+- **Entregables:** 11/15 aprobados · 4 vencidos ([detalle](entregables.md))
 - **Pagos:** 2 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-11-10 · 1a1 CSM

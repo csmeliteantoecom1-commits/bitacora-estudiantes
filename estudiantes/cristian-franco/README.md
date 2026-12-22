@@ -1,6 +1,6 @@
 # Cristian Franco
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @cristian-franco-2414 |
 | País | Colombia |
-| Fecha de ingreso | 2024-12-04 (747 días) |
+| Fecha de ingreso | 2024-12-04 (748 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

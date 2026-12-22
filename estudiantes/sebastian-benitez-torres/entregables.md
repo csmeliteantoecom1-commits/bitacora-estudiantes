@@ -1,6 +1,6 @@
 # Entregables · Sebastian benitez torres
 
-_Generado desde Airtable · 2026-12-21 18:42_
+_Generado desde Airtable · 2026-12-22 06:41_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -15,7 +15,7 @@ _Generado desde Airtable · 2026-12-21 18:42_
 | E09 | Examen de logística | 2026-12-11 | vencido |
 | E10 | Contabilidad | 2026-12-18 | vencido |
 | E11 | Campaña interacción FB | 2026-12-19 | vencido |
-| E12 | Análisis métricas Facebook | 2026-12-22 | próximo |
+| E12 | Análisis métricas Facebook | 2026-12-22 | vencido |
 | E13 | Contingencia Facebook | 2026-12-26 | próximo |
 | E14 | Análisis métricas TikTok | 2027-01-01 | próximo |
 | E15 | Contingencia TikTok | 2027-01-01 | próximo |

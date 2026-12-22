@@ -1,6 +1,6 @@
 # Entregables · Martín Echeverri uribe
 
-_Generado desde Airtable · 2026-12-21 18:42_
+_Generado desde Airtable · 2026-12-22 06:41_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -11,7 +11,7 @@ _Generado desde Airtable · 2026-12-21 18:42_
 | E05 | Configuración Shopify | 2026-12-11 | vencido |
 | E06 | Releasit | 2026-12-12 | vencido |
 | E07 | Product page | 2026-12-17 | vencido |
-| E08 | Creativos | 2026-12-22 | próximo |
+| E08 | Creativos | 2026-12-22 | vencido |
 | E09 | Examen de logística | 2026-12-30 | próximo |
 | E10 | Contabilidad | 2027-01-06 | próximo |
 | E11 | Campaña interacción FB | 2027-01-07 | próximo |

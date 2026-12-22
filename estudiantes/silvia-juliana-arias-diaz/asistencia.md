@@ -1,6 +1,6 @@
 # Asistencia · SILVIA JULIANA ARIAS DIAZ
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-21 18:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-22 06:41_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

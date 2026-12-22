@@ -1,6 +1,6 @@
 # Ada Mishelle Secaida
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-11-18 (33 días) |
+| Fecha de ingreso | 2026-11-18 (34 días) |
 | Fin de contrato | 2027-05-19 · Firmado |
 | Closer | Otro |
 | CSM | Giomar |

@@ -1,6 +1,6 @@
 # Edgar Mauricio Meza Rey
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,10 +8,10 @@
 | Teléfono | +573162866198 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-12-18 (3 días) |
+| Fecha de ingreso | 2026-12-18 (4 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
-| CSM | Sin Asignar |
+| CSM | Wilton |
 | Líder |  |
 | Estado Airtable | ACTIVO |
 

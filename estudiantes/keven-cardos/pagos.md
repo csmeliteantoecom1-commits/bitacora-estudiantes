@@ -1,6 +1,6 @@
 # Pagos · Keven Cardos
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-21 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-22 06:41_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Luis Felipe Muñoz Muñoz
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-10-06 (76 días) |
+| Fecha de ingreso | 2026-10-06 (77 días) |
 | Fin de contrato | 2027-04-06 · Firmado |
 | Closer | David Marulanda |
 | CSM | Wilton |

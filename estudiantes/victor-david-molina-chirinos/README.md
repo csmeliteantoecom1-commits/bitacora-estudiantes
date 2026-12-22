@@ -1,6 +1,6 @@
 # Victor David Molina Chirinos
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-07-03 (171 días) |
+| Fecha de ingreso | 2026-07-03 (172 días) |
 | Fin de contrato | 2027-01-04 · Firmado |
 | Closer | Moises |
 | CSM | Wilton |

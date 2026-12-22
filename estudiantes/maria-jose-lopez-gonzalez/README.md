@@ -1,6 +1,6 @@
 # maria jose lopez gonzalez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-21 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | majolopez2204@gmail.com |
 | País |  |
-| Fecha de ingreso | 2026-09-25 (87 días) |
+| Fecha de ingreso | 2026-09-25 (88 días) |
 | Fin de contrato | 2027-03-25 · Firmado |
 | Closer | David Marulanda |
 | CSM | Luisa |
