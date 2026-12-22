@@ -96,13 +96,23 @@ for carpeta in sorted(os.listdir(base_est)) if os.path.isdir(base_est) else []:
     if not os.path.isfile(ficha): continue
     m = re.search(r'^\| Correo \| (\S+@\S+) \|$', open(ficha).read(), re.M)
     if m: carpetas_por_correo.setdefault(m.group(1).lower(), []).append(carpeta)
-slugs_actuales = {slug((val(r, 'fldphQkGkNtM0xaBz') or '').strip()) for r in est}
+slugs_por_registro = [(slug((val(r, 'fldphQkGkNtM0xaBz') or '').strip()), (val(r, 'fld3rvfbQsrTzoQX3') or '').strip().lower()) for r in est]
+slugs_actuales = {s for s, _ in slugs_por_registro}
 
 def carpeta_previa(nombre, correo):
-    """Carpeta única del mismo correo cuando el nombre actual todavía no tiene carpeta."""
+    """Carpeta única del mismo correo que ya no corresponde a ningún nombre actual.
+
+    Aplica si el nombre actual todavía no tiene carpeta, o si dos registros con el
+    mismo correo quedaron con el mismo nombre (así no se crea una carpeta "-2").
+    """
     previas = carpetas_por_correo.get(correo, [])
-    if len(previas) != 1 or os.path.isdir(os.path.join(base_est, slug(nombre))): return None
-    return None if previas[0] in slugs_actuales or previas[0] in usados else previas[0]
+    s = slug(nombre)
+    libres = [c for c in previas if c not in slugs_actuales and c not in usados]
+    if slugs_por_registro.count((s, correo)) > 1 and s in previas:
+        # Las carpetas "-2" de un nombre vigente ya tienen dueño.
+        libres = [c for c in libres if re.sub(r'-\d+$', '', c) not in slugs_actuales]
+        return libres[0] if len(libres) == 1 and s not in usados else None
+    return libres[0] if len(previas) == 1 and libres and not os.path.isdir(os.path.join(base_est, s)) else None
 
 out, usados = [], set()
 for r in est:
