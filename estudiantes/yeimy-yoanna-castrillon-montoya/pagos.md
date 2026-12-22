@@ -1,6 +1,6 @@
 # Pagos · YEIMY YOANNA CASTRILLON MONTOYA
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-22 06:41_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-22 18:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

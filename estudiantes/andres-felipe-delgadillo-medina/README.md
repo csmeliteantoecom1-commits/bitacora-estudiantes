@@ -1,13 +1,13 @@
 # Andres felipe delgadillo medina
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
 | Correo | andres.medina0322@gmail.com |
 | Teléfono |  |
 | Usuario Skool |  |
-| País |  |
+| País | Australia |
 | Fecha de ingreso | 2026-12-18 (4 días) |
 | Fin de contrato |  ·  |
 | Closer |  |

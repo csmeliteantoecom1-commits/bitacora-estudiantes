@@ -1,6 +1,6 @@
 # Jaime Alberto Rincon Lopez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -9,8 +9,8 @@
 | Usuario Skool |  |
 | País |  |
 | Fecha de ingreso | 2026-11-18 (34 días) |
-| Fin de contrato |  ·  |
-| Closer |  |
+| Fin de contrato | 2027-06-22 · Enviado |
+| Closer | Otro |
 | CSM | Sin Asignar |
 | Líder |  |
 | Estado Airtable | ACTIVO |

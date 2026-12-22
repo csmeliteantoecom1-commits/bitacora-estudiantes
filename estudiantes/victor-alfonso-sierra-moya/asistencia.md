@@ -1,6 +1,6 @@
 # Asistencia · Victor Alfonso Sierra Moya
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-22 06:41_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-22 18:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

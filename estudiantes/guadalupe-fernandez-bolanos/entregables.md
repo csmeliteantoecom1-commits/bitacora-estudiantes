@@ -1,13 +1,13 @@
 # Entregables · Guadalupe Fernandez Bolaños
 
-_Generado desde Airtable · 2026-12-22 06:41_
+_Generado desde Airtable · 2026-12-22 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner |  | aprobado |
-| E02 | Registro Dropi |  | próximo |
+| E02 | Registro Dropi |  | aprobado |
 | E03 | Lista de productos ganadores |  | próximo |
-| E04 | Crea tu tienda |  | próximo |
+| E04 | Crea tu tienda |  | aprobado |
 | E05 | Configuración Shopify |  | próximo |
 | E06 | Releasit |  | próximo |
 | E07 | Product page |  | próximo |

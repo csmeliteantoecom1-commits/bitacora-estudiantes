@@ -1,13 +1,13 @@
 # Nicole Daniela Castro Rojas
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 06:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
 | Correo | nicol.c1212@gmail.com |
 | Teléfono | +573209537027 |
 | Usuario Skool |  |
-| País |  |
+| País | Colombia |
 | Fecha de ingreso | 2026-12-21 (1 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
@@ -20,7 +20,7 @@
 - **Entregables:** 0/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** sin registro
+- **Último contacto registrado:** 2026-12-23 · onboarding
 
 ## Observaciones
 _Sin observaciones en Airtable._

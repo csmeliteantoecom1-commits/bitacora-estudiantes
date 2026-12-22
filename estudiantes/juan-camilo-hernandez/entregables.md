@@ -1,6 +1,6 @@
 # Entregables · Juan Camilo Hernandez
 
-_Generado desde Airtable · 2026-12-22 06:41_
+_Generado desde Airtable · 2026-12-22 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

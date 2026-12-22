@@ -1,7 +1,7 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-22 06:41 (hora Bogotá).
-520 estudiantes activos.
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-22 18:42 (hora Bogotá).
+517 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |
 |---|---|---|---|---|---|---|---|---|---|
@@ -13,10 +13,9 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | aldair santacruz | [aldair-santacruz](estudiantes/aldair-santacruz/) | Wilton | Felipe | 2026-10-06 | ACTIVO | en riesgo | 0 | 11/15 | 2026-11-19 |
 | Alejandra duitama Duitama | [alejandra-duitama-duitama](estudiantes/alejandra-duitama-duitama/) | Wilton |  | 2026-06-23 | ACTIVO | en riesgo | 0 | 2/15 |  |
 | Alejandra Pinto | [alejandra-pinto](estudiantes/alejandra-pinto/) | Giomar | Felipe | 2026-07-24 | ACTIVO | en riesgo | 0 | 9/15 | 2026-10-26 |
-| Alejandro Barriga Gonzále | [alejandro-barriga-gonzale](estudiantes/alejandro-barriga-gonzale/) | Sin Asignar |  |  | ACTIVO | al día | 0 | 0/15 | 2026-12-22 |
+| Alejandro Barriga Gonzále | [alejandro-barriga-gonzale](estudiantes/alejandro-barriga-gonzale/) | Wilton |  | 2026-12-16 | ACTIVO | al día | 0 | 0/15 | 2026-12-22 |
 | Alejandro Correa Alzate | [alejandro-correa-alzate](estudiantes/alejandro-correa-alzate/) | Sin Asignar |  | 2026-06-30 | ACTIVO | al día | 0 | 0/15 |  |
 | Alejandro Muñoz Agudelo | [alejandro-munoz-agudelo](estudiantes/alejandro-munoz-agudelo/) | Giomar |  | 2026-10-27 | ACTIVO | en riesgo | 0 | 8/15 | 2026-12-07 |
-| Alejandro Santacruz | [alejandro-santacruz](estudiantes/alejandro-santacruz/) | Wilton | Daniel | 2026-02-18 | ACTIVO | en riesgo | 0 | 7/15 | 2026-11-05 |
 | Alexander Betancur Naranjo | [alexander-betancur-naranjo](estudiantes/alexander-betancur-naranjo/) | Sin Asignar |  | 2026-01-27 | ACTIVO | al día | 0 | 0/15 | 2026-02-02 |
 | Alexander correa | [alexander-correa](estudiantes/alexander-correa/) | Giomar |  | 2026-10-06 | ACTIVO | en riesgo | 2 | 0/15 | 2026-11-28 |
 | Alison Planchais | [alison-planchais](estudiantes/alison-planchais/) | No Aplica | Luis | 2024-12-04 | ACTIVO | en riesgo | 0 | 0/15 |  |
@@ -62,7 +61,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Anyi posada | [anyi-posada](estudiantes/anyi-posada/) | Sin Asignar |  | 2026-09-08 | ACTIVO | al día | 0 | 0/15 |  |
 | Arbey Stiven Silva Rodriguez | [arbey-stiven-silva-rodriguez](estudiantes/arbey-stiven-silva-rodriguez/) | Giomar |  | 2026-11-18 | ACTIVO | en riesgo | 0 | 0/15 | 2026-11-23 |
 | Arnold Mauricio Jerez Ariza | [arnold-mauricio-jerez-ariza](estudiantes/arnold-mauricio-jerez-ariza/) | Sin Asignar |  | 2026-12-01 | ACTIVO | al día | 0 | 0/15 |  |
-| Bastián Felipe Carvajal González | [bastian-felipe-carvajal-gonzalez](estudiantes/bastian-felipe-carvajal-gonzalez/) | Wilton |  | 2026-03-10 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 6/15 | 2026-12-21 |
+| Bastián Felipe Carvajal González | [bastian-felipe-carvajal-gonzalez](estudiantes/bastian-felipe-carvajal-gonzalez/) | Wilton |  | 2026-03-10 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 6/15 | 2026-12-26 |
 | Bayron Estrada cubides | [bayron-estrada-cubides](estudiantes/bayron-estrada-cubides/) | Wilton |  | 2026-09-12 | ACTIVO | en riesgo | 0 | 7/15 | 2026-11-26 |
 | Bernaldo Bernal Cobo | [bernaldo-bernal-cobo](estudiantes/bernaldo-bernal-cobo/) | Giomar |  | 2026-06-15 | ACTIVO | en riesgo | 0 | 5/15 | 2026-12-07 |
 | Brahian Loaiza Hernández | [brahian-loaiza-hernandez](estudiantes/brahian-loaiza-hernandez/) | Giomar | Luis | 2026-05-14 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 12/15 | 2026-11-06 |
@@ -91,7 +90,6 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Cesar Montes | [cesar-montes](estudiantes/cesar-montes/) | Giomar | Johnny | 2026-02-25 | ACTIVO | en riesgo | 0 | 12/15 | 2026-06-16 |
 | Cindy Lozano López | [cindy-lozano-lopez](estudiantes/cindy-lozano-lopez/) | Sin Asignar |  | 2026-08-21 | ACTIVO | al día | 0 | 0/15 |  |
 | Claudia Rivas | [claudia-rivas](estudiantes/claudia-rivas/) | No Aplica | Daniel | 2025-01-22 | ACTIVO | en riesgo | 0 | 0/15 |  |
-| Cristian Andres Salazar Lopez | [cristian-andres-salazar-lopez](estudiantes/cristian-andres-salazar-lopez/) | Luisa |  | 2026-10-03 | ACTIVO | en riesgo | 0 | 9/15 | 2026-12-21 |
 | Cristian Andrés Anzola Díaz | [cristian-andres-anzola-diaz](estudiantes/cristian-andres-anzola-diaz/) | Sin Asignar |  | 2026-11-18 | ACTIVO | al día | 0 | 0/15 |  |
 | Cristian David Guzman Bedoya | [cristian-david-guzman-bedoya](estudiantes/cristian-david-guzman-bedoya/) | Wilton |  | 2026-08-05 | ACTIVO | en riesgo | 0 | 7/15 | 2026-10-13 |
 | Cristian Franco | [cristian-franco](estudiantes/cristian-franco/) | No Aplica | Johnny | 2024-12-04 | ACTIVO | en riesgo | 0 | 0/15 | 2026-02-10 |
@@ -99,6 +97,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Cristian Mejia Patiño | [cristian-mejia-patino](estudiantes/cristian-mejia-patino/) | Wilton |  | 2026-07-09 | ACTIVO | en riesgo | 0 | 0/15 |  |
 | Cristian Montoya | [cristian-montoya](estudiantes/cristian-montoya/) | Sin Asignar |  | 2026-10-27 | ACTIVO | al día | 0 | 0/15 |  |
 | Cristian Ortiz Sanmiguel | [cristian-ortiz-sanmiguel](estudiantes/cristian-ortiz-sanmiguel/) | Giomar |  | 2026-07-30 | ACTIVO | en riesgo | 2 | 10/15 | 2026-10-02 |
+| Cristian Salazar | [cristian-andres-salazar-lopez](estudiantes/cristian-andres-salazar-lopez/) | Luisa |  | 2026-10-03 | ACTIVO | en riesgo | 0 | 9/15 | 2026-12-21 |
 | Cristian Salazar | [cristian-salazar](estudiantes/cristian-salazar/) | Sin Asignar |  | 2026-10-03 | ACTIVO | atención | 0 | 0/15 | 2026-12-21 |
 | Cristian Santiago | [cristian-santiago](estudiantes/cristian-santiago/) | Wilton | Daniel | 2026-01-10 | ACTIVO | en riesgo | 0 | 12/15 | 2026-04-21 |
 | Damaris Guarin Martinez | [damaris-guarin-martinez](estudiantes/damaris-guarin-martinez/) | Sin Asignar |  | 2026-08-31 | ACTIVO | al día | 0 | 0/15 |  |
@@ -178,7 +177,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Gianina Nieto Zárate | [gianina-nieto-zarate](estudiantes/gianina-nieto-zarate/) | Wilton |  | 2026-10-01 | ACTIVO | en riesgo | 0 | 10/15 | 2026-12-22 |
 | Giulia Battaglini | [giulia-battaglini](estudiantes/giulia-battaglini/) | Luisa |  | 2026-09-09 | ACTIVO | al día | 0 | 10/15 | 2026-11-10 |
 | Greidy Andrea Cardenas Correa | [greidy-andrea-cardenas-correa](estudiantes/greidy-andrea-cardenas-correa/) | Wilton |  | 2026-11-30 | ACTIVO | en riesgo | 0 | 2/15 | 2026-12-01 |
-| Guadalupe Fernandez Bolaños | [guadalupe-fernandez-bolanos](estudiantes/guadalupe-fernandez-bolanos/) | Luisa |  | 2026-12-04 | ACTIVO | al día | 0 | 1/15 | 2026-12-08 |
+| Guadalupe Fernandez Bolaños | [guadalupe-fernandez-bolanos](estudiantes/guadalupe-fernandez-bolanos/) | Luisa |  | 2026-12-04 | ACTIVO | al día | 0 | 3/15 | 2026-12-08 |
 | Hasbleidy Pereira | [hasbleidy-pereira](estudiantes/hasbleidy-pereira/) | Sin Asignar |  | 2026-01-12 | ACTIVO | al día | 0 | 0/15 |  |
 | Helien Fernando Ordóñez Alarcón | [helien-fernando-ordonez-alarcon](estudiantes/helien-fernando-ordonez-alarcon/) | Sin Asignar |  | 2026-08-06 | ACTIVO | al día | 0 | 0/15 |  |
 | Helén Hodalys Pérez Villalta | [helen-hodalys-perez-villalta](estudiantes/helen-hodalys-perez-villalta/) | Sin Asignar |  | 2026-08-05 | ACTIVO | al día | 0 | 0/15 |  |
@@ -211,7 +210,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Jeronimo  Valencia | [jeronimo-valencia](estudiantes/jeronimo-valencia/) | Wilton |  | 2026-09-19 | ACTIVO | en riesgo | 0 | 7/15 | 2026-11-20 |
 | Jeronimo Callejas | [jeronimo-callejas](estudiantes/jeronimo-callejas/) | Sin Asignar |  | 2026-05-19 | ACTIVO | al día | 0 | 0/15 |  |
 | Jeronimo Gil Serna | [jeronimo-gil-serna](estudiantes/jeronimo-gil-serna/) | Wilton | Wilton | 2026-07-10 | ACTIVO | en riesgo | 0 | 10/15 |  |
-| Jesus Alejandro Rivero Camejo | [jesus-alejandro-rivero-camejo](estudiantes/jesus-alejandro-rivero-camejo/) | Luisa |  | 2026-10-13 | ACTIVO | atención | 0 | 7/15 | 2026-11-27 |
+| Jesus Alejandro Rivero Camejo | [jesus-alejandro-rivero-camejo](estudiantes/jesus-alejandro-rivero-camejo/) | Luisa |  | 2026-10-13 | ACTIVO | al día | 0 | 8/15 | 2026-11-27 |
 | Jesus María Parra Herrera | [jesus-maria-parra-herrera](estudiantes/jesus-maria-parra-herrera/) | Sin Asignar |  | 2026-08-10 | ACTIVO | al día | 0 | 0/15 |  |
 | Jesús David Perez | [jesus-david-perez](estudiantes/jesus-david-perez/) | Sin Asignar |  | 2026-08-29 | ACTIVO | al día | 0 | 0/15 |  |
 | jesús Pérez | [jesus-perez](estudiantes/jesus-perez/) | Wilton |  | 2026-08-29 | ACTIVO | en riesgo | 0 | 11/15 | 2026-10-05 |
@@ -223,7 +222,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Jhonatan Ramírez | [jhonatan-ramirez](estudiantes/jhonatan-ramirez/) | Elian | Wilton | 2026-09-22 | ACTIVO | en riesgo | 0 | 12/15 | 2026-12-17 |
 | Jimmy cadena | [jimmy-cadena](estudiantes/jimmy-cadena/) | Sin Asignar |  | 2026-11-16 | ACTIVO | al día | 0 | 0/15 |  |
 | Jimmy Osorio Trujillo | [jimmy-osorio-trujillo](estudiantes/jimmy-osorio-trujillo/) | Sin Asignar |  | 2026-09-09 | ACTIVO | al día | 0 | 0/15 |  |
-| Joan Steven Ariza Mejía | [joan-steven-ariza-mejia](estudiantes/joan-steven-ariza-mejia/) | Wilton | Wilton | 2026-07-23 | ACTIVO | atención | 0 | 13/15 | 2026-12-14 |
+| Joan Steven Ariza Mejía | [joan-steven-ariza-mejia](estudiantes/joan-steven-ariza-mejia/) | Wilton | Wilton | 2026-07-23 | ACTIVO | atención | 0 | 13/15 | 2026-12-23 |
 | johan Alejandro Buitrago Lopez | [johan-alejandro-buitrago-lopez](estudiantes/johan-alejandro-buitrago-lopez/) | Sin Asignar |  | 2026-02-14 | ACTIVO | al día | 0 | 0/15 | 2026-03-09 |
 | Johan Alejandro Buitrago López | [johan-alejandro-buitrago-lopez-2](estudiantes/johan-alejandro-buitrago-lopez-2/) | Sin Asignar |  | 2026-03-04 | ACTIVO | al día | 0 | 0/15 | 2026-03-09 |
 | Johan buitrago | [johan-buitrago](estudiantes/johan-buitrago/) | Sin Asignar |  | 2026-03-06 | ACTIVO | al día | 0 | 0/15 | 2026-03-09 |
@@ -329,11 +328,11 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Luis Leon | [luis-leon](estudiantes/luis-leon/) | Elian |  | 2026-11-18 | ACTIVO | en riesgo | 0 | 5/15 | 2026-11-24 |
 | Luis Leonardo cuervo Mejía | [luis-leonardo-cuervo-mejia](estudiantes/luis-leonardo-cuervo-mejia/) | Sin Asignar |  | 2026-11-25 | ACTIVO | al día | 0 | 0/15 |  |
 | Luis Miguel Rangel Hernandez | [luis-miguel-rangel-hernandez](estudiantes/luis-miguel-rangel-hernandez/) | Wilton |  | 2026-05-23 | ACTIVO | en riesgo | 0 | 0/15 | 2026-05-25 |
-| Luis Santiago  Gutiérrez Vargas | [luis-santiago-gutierrez-vargas](estudiantes/luis-santiago-gutierrez-vargas/) | Luisa |  |  | ACTIVO | al día | 0 | 6/15 | 2026-12-09 |
+| Luis Santiago  Gutiérrez Vargas | [luis-santiago-gutierrez-vargas](estudiantes/luis-santiago-gutierrez-vargas/) | Luisa |  |  | ACTIVO | al día | 0 | 6/15 | 2026-12-23 |
 | Luisa Fernanda Ramírez Álvarez | [luisa-fernanda-ramirez-alvarez](estudiantes/luisa-fernanda-ramirez-alvarez/) | Sin Asignar |  | 2026-11-01 | ACTIVO | al día | 0 | 0/15 |  |
 | Luisa Gomez | [luisa-gomez](estudiantes/luisa-gomez/) | Sin Asignar |  | 2025-07-14 | ACTIVO | en riesgo | 0 | 0/15 |  |
 | Luisa Toro | [luisa-toro](estudiantes/luisa-toro/) | No Aplica | Johnny | 2024-12-04 | ACTIVO | en riesgo | 0 | 0/15 |  |
-| LUZ MERY RAIGOZO UÑATE | [luz-mery-raigozo-unate](estudiantes/luz-mery-raigozo-unate/) | Luisa |  | 2026-12-10 | ACTIVO | atención | 0 | 3/15 | 2026-12-21 |
+| LUZ MERY RAIGOZO UÑATE | [luz-mery-raigozo-unate](estudiantes/luz-mery-raigozo-unate/) | Luisa |  | 2026-12-10 | ACTIVO | atención | 0 | 4/15 | 2026-12-21 |
 | Lázaro López Sarao | [lazaro-lopez-sarao](estudiantes/lazaro-lopez-sarao/) | Sin Asignar |  | 2026-08-11 | ACTIVO | al día | 0 | 0/15 |  |
 | Manuel Ignacio Florez Ruiz | [manuel-ignacio-florez-ruiz](estudiantes/manuel-ignacio-florez-ruiz/) | Luisa |  |  | ACTIVO | al día | 0 | 2/15 | 2026-12-09 |
 | Manuel y  Diana | [manuel-y-diana](estudiantes/manuel-y-diana/) | Luisa | Daniel | 2026-10-06 | ACTIVO | atención | 0 | 13/15 | 2026-10-08 |
@@ -349,7 +348,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Maria Jose  Echeverry Ponton | [maria-jose-echeverry-ponton](estudiantes/maria-jose-echeverry-ponton/) | Sin Asignar |  |  | ACTIVO | al día | 0 | 0/15 | 2026-06-20 |
 | MARIA JOSE GUTIERREZ GARCIA | [maria-jose-gutierrez-garcia](estudiantes/maria-jose-gutierrez-garcia/) | Wilton | Wilton | 2026-06-26 | ACTIVO | en riesgo | 0 | 11/15 | 2026-12-22 |
 | maria jose lopez gonzalez | [maria-jose-lopez-gonzalez](estudiantes/maria-jose-lopez-gonzalez/) | Luisa | Wilton | 2026-09-25 | ACTIVO | en riesgo | 0 | 12/15 | 2026-11-28 |
-| Maria Marin Montanaro | [maria-marin-montanaro](estudiantes/maria-marin-montanaro/) | Sin Asignar |  | 2026-12-16 | ACTIVO | al día | 0 | 0/15 | 2026-12-22 |
+| Maria Marin Montanaro | [maria-marin-montanaro](estudiantes/maria-marin-montanaro/) | Wilton |  | 2026-12-17 | ACTIVO | al día | 0 | 0/15 | 2026-12-22 |
 | Maria Paula Quiroga Vanegas | [maria-paula-quiroga-vanegas](estudiantes/maria-paula-quiroga-vanegas/) | Giomar |  | 2026-11-27 | ACTIVO | en riesgo | 0 | 5/15 | 2026-11-29 |
 | Mariana De Los Angeles  Ramirez Rosas | [mariana-de-los-angeles-ramirez-rosas](estudiantes/mariana-de-los-angeles-ramirez-rosas/) | Giomar |  | 2026-10-09 | ACTIVO | en riesgo | 0 | 9/15 | 2026-12-14 |
 | Mariana García Arbeláez | [mariana-garcia-arbelaez](estudiantes/mariana-garcia-arbelaez/) | Sin Asignar |  | 2026-01-20 | ACTIVO | al día | 0 | 0/15 | 2026-06-21 |
@@ -365,7 +364,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Martha Alexandra Daza Ferreira | [martha-alexandra-daza-ferreira](estudiantes/martha-alexandra-daza-ferreira/) | Sin Asignar |  | 2026-02-18 | ACTIVO | al día | 0 | 0/15 |  |
 | Martin Josue Díaz Cerón | [martin-josue-diaz-ceron](estudiantes/martin-josue-diaz-ceron/) | Sin Asignar |  | 2026-11-03 | ACTIVO | al día | 0 | 0/15 |  |
 | Martín Echeverri uribe | [martin-echeverri-uribe](estudiantes/martin-echeverri-uribe/) | Wilton |  | 2026-11-29 | ACTIVO | en riesgo | 0 | 4/15 | 2026-12-01 |
-| Mary Alejandra Santacruz Ramos | [mary-alejandra-santacruz-ramos](estudiantes/mary-alejandra-santacruz-ramos/) | Sin Asignar |  | 2026-12-16 | ACTIVO | al día | 0 | 0/15 | 2026-12-18 |
+| Mary Alejandra Santacruz Ramos | [mary-alejandra-santacruz-ramos](estudiantes/mary-alejandra-santacruz-ramos/) | Wilton |  | 2026-12-17 | ACTIVO | al día | 0 | 0/15 | 2026-12-18 |
 | Mary Hernandez Perez | [mary-hernandez-perez](estudiantes/mary-hernandez-perez/) | Sin Asignar |  | 2026-11-09 | ACTIVO | al día | 0 | 0/15 |  |
 | María Alejandra Martínez Ortega | [maria-alejandra-martinez-ortega](estudiantes/maria-alejandra-martinez-ortega/) | Wilton |  | 2026-12-01 | ACTIVO | en riesgo | 2 | 7/15 | 2026-12-03 |
 | María Camila Jiménez Gómez | [maria-camila-jimenez-gomez](estudiantes/maria-camila-jimenez-gomez/) | Sin Asignar |  | 2026-11-03 | ACTIVO | al día | 0 | 0/15 |  |
@@ -396,11 +395,10 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Natali Santos Tavarez | [natali-santos-tavarez](estudiantes/natali-santos-tavarez/) | Elian |  | 2026-08-08 | ACTIVO | en riesgo | 4 | 8/15 |  |
 | Natalia Andrea Duque Ortega | [natalia-andrea-duque-ortega](estudiantes/natalia-andrea-duque-ortega/) | Sin Asignar |  | 2026-06-30 | ACTIVO | al día | 0 | 0/15 |  |
 | Nataly Giraldo Betancur | [nataly-giraldo-betancur](estudiantes/nataly-giraldo-betancur/) | Giomar |  | 2026-11-11 | ACTIVO | en riesgo | 0 | 1/15 | 2026-11-15 |
-| NELLY MARCELA AYALA RODRIGUEZ | [nelly-marcela-ayala-rodriguez](estudiantes/nelly-marcela-ayala-rodriguez/) | Giomar | Wilton | 2026-09-16 | ACTIVO | en riesgo | 0 | 11/15 | 2026-12-11 |
 | Nicolas Moreno | [nicolas-moreno](estudiantes/nicolas-moreno/) | Giomar | Wilton | 2026-08-31 | ACTIVO | en riesgo | 2 | 9/15 | 2026-11-20 |
 | Nicolas Restrepo | [nicolas-restrepo](estudiantes/nicolas-restrepo/) | Sin Asignar | Luis | 2025-07-16 | ACTIVO | en riesgo | 0 | 7/15 |  |
-| Nicole Daniela Castro Rojas | [nicole-daniela-castro-rojas](estudiantes/nicole-daniela-castro-rojas/) | Sin Asignar |  | 2026-12-21 | ACTIVO | al día | 0 | 0/15 |  |
-| Nicole Gabriela Ayala Sánchez | [nicole-gabriela-ayala-sanchez](estudiantes/nicole-gabriela-ayala-sanchez/) | Wilton |  | 2026-12-17 | ACTIVO | al día | 0 | 0/15 | 2026-12-22 |
+| Nicole Daniela Castro Rojas | [nicole-daniela-castro-rojas](estudiantes/nicole-daniela-castro-rojas/) | Sin Asignar |  | 2026-12-21 | ACTIVO | al día | 0 | 0/15 | 2026-12-23 |
+| Nicole Gabriela Ayala Sánchez | [nicole-gabriela-ayala-sanchez](estudiantes/nicole-gabriela-ayala-sanchez/) | Wilton |  | 2026-12-17 | ACTIVO | al día | 0 | 1/15 | 2026-12-22 |
 | Nicolás Cardona | [nicolas-cardona](estudiantes/nicolas-cardona/) | Sin Asignar |  | 2026-10-08 | ACTIVO | al día | 0 | 0/15 |  |
 | Nicolás Francisco Zapata Muñoz | [nicolas-francisco-zapata-munoz](estudiantes/nicolas-francisco-zapata-munoz/) | Sin Asignar |  | 2026-11-11 | ACTIVO | al día | 0 | 0/15 |  |
 | Odey Chalhoub | [odey-chalhoub](estudiantes/odey-chalhoub/) | Luisa |  | 2026-12-04 | ACTIVO | en riesgo | 1 | 7/15 | 2026-12-15 |
@@ -408,12 +406,11 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Olmen Romel Pai Nastacuas | [olmen-romel-pai-nastacuas](estudiantes/olmen-romel-pai-nastacuas/) | Sin Asignar |  | 2026-01-12 | ACTIVO | al día | 0 | 0/15 |  |
 | OSCAR IVAN ARIZA TORRES | [oscar-ivan-ariza-torres](estudiantes/oscar-ivan-ariza-torres/) | Giomar |  | 2026-10-01 | ACTIVO | en riesgo | 0 | 10/15 | 2026-10-26 |
 | Oscar Palomarez | [oscar-palomarez](estudiantes/oscar-palomarez/) | Wilton | Felipe | 2026-02-09 | ACTIVO | en riesgo | 0 | 12/15 | 2026-09-25 |
-| osmar felipe gil artunduaga | [osmar-felipe-gil-artunduaga](estudiantes/osmar-felipe-gil-artunduaga/) | Giomar |  | 2026-11-25 | ACTIVO | atención | 0 | 5/15 | 2026-12-22 |
+| osmar felipe gil artunduaga | [osmar-felipe-gil-artunduaga](estudiantes/osmar-felipe-gil-artunduaga/) | Giomar |  | 2026-11-25 | ACTIVO | atención | 0 | 6/15 | 2026-12-22 |
 | Pablo Londoño | [pablo-londono](estudiantes/pablo-londono/) | No Aplica | Wilton | 2025-01-14 | ACTIVO | en riesgo | 0 | 0/15 |  |
 | Pablo Martin Mendoza Marin | [pablo-martin-mendoza-marin](estudiantes/pablo-martin-mendoza-marin/) | Sin Asignar |  | 2026-01-14 | ACTIVO | al día | 0 | 0/15 | 2026-04-17 |
 | Paola Bonilla Garzon | [paola-bonilla-garzon](estudiantes/paola-bonilla-garzon/) | Giomar |  | 2026-11-01 | ACTIVO | en riesgo | 0 | 7/15 | 2026-11-08 |
 | Paola carrasquilla | [paola-carrasquilla](estudiantes/paola-carrasquilla/) | Sin Asignar |  | 2026-11-27 | ACTIVO | al día | 0 | 0/15 |  |
-| Paula Andrea Correa Beltran | [paula-andrea-correa-beltran](estudiantes/paula-andrea-correa-beltran/) | Wilton |  | 2026-06-14 | ACTIVO | en riesgo | 0 | 7/15 | 2026-06-18 |
 | Paula Andrea Verano Hurtado | [paula-andrea-verano-hurtado](estudiantes/paula-andrea-verano-hurtado/) | Sin Asignar |  | 2026-11-22 | ACTIVO | al día | 0 | 0/15 |  |
 | Paula Verano | [paula-verano](estudiantes/paula-verano/) | Wilton | Daniel | 2026-10-19 | ACTIVO | atención | 0 | 12/15 | 2026-10-22 |
 | Pedro Medina | [pedro-medina](estudiantes/pedro-medina/) | Wilton | Felipe | 2026-01-16 | ACTIVO | en riesgo | 0 | 11/15 |  |
@@ -500,7 +497,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Victor Cortes | [victor-cortes](estudiantes/victor-cortes/) | Sin Asignar |  | 2026-07-06 | ACTIVO | en riesgo | 0 | 10/15 | 2026-09-03 |
 | Victor David Molina Chirinos | [victor-david-molina-chirinos](estudiantes/victor-david-molina-chirinos/) | Wilton |  | 2026-07-03 | ACTIVO | en riesgo | 2 | 3/15 |  |
 | Viviana  Bustamante cortés | [viviana-bustamante-cortes](estudiantes/viviana-bustamante-cortes/) | Elian |  | 2026-11-27 | ACTIVO | al día | 0 | 0/15 | 2026-12-03 |
-| Viviana Andrea Vasquez | [viviana-andrea-vasquez](estudiantes/viviana-andrea-vasquez/) | Elian |  | 2026-11-25 | ACTIVO | al día | 0 | 7/15 | 2026-12-16 |
+| Viviana Andrea Vasquez | [viviana-andrea-vasquez](estudiantes/viviana-andrea-vasquez/) | Elian |  | 2026-11-25 | ACTIVO | al día | 0 | 7/15 | 2026-12-22 |
 | Viviana Maria Venegas Pinzón | [viviana-maria-venegas-pinzon](estudiantes/viviana-maria-venegas-pinzon/) | Giomar |  | 2026-09-30 | ACTIVO | en riesgo | 0 | 11/15 | 2026-12-22 |
 | Viviana Yuliet Mera Peña | [viviana-yuliet-mera-pena](estudiantes/viviana-yuliet-mera-pena/) | Wilton |  | 2026-12-02 | ACTIVO | en riesgo | 0 | 2/15 | 2026-12-05 |
 | William Steven Delgado Riaño | [william-steven-delgado-riano](estudiantes/william-steven-delgado-riano/) | Elian | Felipe | 2026-08-18 | ACTIVO | en riesgo | 0 | 11/15 |  |
