@@ -1,6 +1,6 @@
 # Entregables · Maria Alejandra  Combs
 
-_Generado desde Airtable · 2026-12-22 18:42_
+_Generado desde Airtable · 2026-12-23 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generado desde Airtable · 2026-12-22 18:42_
 | E04 | Crea tu tienda | 2026-12-16 | vencido |
 | E05 | Configuración Shopify | 2026-12-17 | vencido |
 | E06 | Releasit | 2026-12-18 | vencido |
-| E07 | Product page | 2026-12-23 | próximo |
+| E07 | Product page | 2026-12-23 | vencido |
 | E08 | Creativos | 2026-12-28 | próximo |
 | E09 | Examen de logística | 2027-01-05 | próximo |
 | E10 | Contabilidad | 2027-01-12 | próximo |

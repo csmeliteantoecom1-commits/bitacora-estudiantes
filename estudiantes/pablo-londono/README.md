@@ -1,6 +1,6 @@
 # Pablo Londoño
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @pablo-londono-mahecha-3034 |
 | País | Colombia |
-| Fecha de ingreso | 2025-01-14 (707 días) |
+| Fecha de ingreso | 2025-01-14 (708 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

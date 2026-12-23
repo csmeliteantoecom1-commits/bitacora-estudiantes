@@ -1,6 +1,6 @@
 # Pagos · Alejandro Correa Alzate
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-22 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-23 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

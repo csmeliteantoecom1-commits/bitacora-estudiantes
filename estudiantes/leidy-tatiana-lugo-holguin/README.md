@@ -1,6 +1,6 @@
 # Leidy Tatiana  Lugo Holguin
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573135479452 |
 | Usuario Skool |  |
 | País | colombia |
-| Fecha de ingreso | 2026-11-30 (22 días) |
+| Fecha de ingreso | 2026-11-30 (23 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 2/15 aprobados · 5 vencidos ([detalle](entregables.md))
+- **Entregables:** 2/15 aprobados · 6 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** sin registro

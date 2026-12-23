@@ -1,6 +1,6 @@
 # Naren Orlando Mariño Hernández
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-04 (48 días) |
+| Fecha de ingreso | 2026-11-04 (49 días) |
 | Fin de contrato | 2027-05-08 · Firmado |
 | Closer | Otro |
 | CSM | Elian |

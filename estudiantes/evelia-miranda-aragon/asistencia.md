@@ -1,6 +1,6 @@
 # Asistencia · Evelia Miranda Aragon
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-22 18:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-23 06:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

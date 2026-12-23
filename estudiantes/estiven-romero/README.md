@@ -1,6 +1,6 @@
 # Estiven  Romero
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | romeroestiven90@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-10-06 (77 días) |
+| Fecha de ingreso | 2026-10-06 (78 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

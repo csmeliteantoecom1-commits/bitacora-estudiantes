@@ -1,6 +1,6 @@
 # Cristian Ortiz Sanmiguel
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +18548448824 |
 | Usuario Skool | sanmiguel260998@hotmail.com |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-07-30 (145 días) |
+| Fecha de ingreso | 2026-07-30 (146 días) |
 | Fin de contrato | 2027-01-31 · Firmado |
 | Closer | David Marulanda |
 | CSM | Giomar |
@@ -20,7 +20,7 @@
 - **Entregables:** 10/15 aprobados · 5 vencidos ([detalle](entregables.md))
 - **Pagos:** 2 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-10-02 · 1a1 CSM
+- **Último contacto registrado:** 2026-12-23 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

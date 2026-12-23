@@ -1,6 +1,6 @@
 # Edison Alexander Cardenas Useche
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-10-19 (64 días) |
+| Fecha de ingreso | 2026-10-19 (65 días) |
 | Fin de contrato | 2027-04-20 · Firmado |
 | Closer | Otro |
 | CSM | Elian |

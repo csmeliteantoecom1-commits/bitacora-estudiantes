@@ -1,6 +1,6 @@
 # Entregables · Paola Bonilla Garzon
 
-_Generado desde Airtable · 2026-12-22 18:42_
+_Generado desde Airtable · 2026-12-23 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -17,5 +17,5 @@ _Generado desde Airtable · 2026-12-22 18:42_
 | E11 | Campaña interacción FB | 2026-12-10 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-13 | vencido |
 | E13 | Contingencia Facebook | 2026-12-17 | vencido |
-| E14 | Análisis métricas TikTok | 2026-12-23 | próximo |
-| E15 | Contingencia TikTok | 2026-12-23 | próximo |
+| E14 | Análisis métricas TikTok | 2026-12-23 | vencido |
+| E15 | Contingencia TikTok | 2026-12-23 | vencido |

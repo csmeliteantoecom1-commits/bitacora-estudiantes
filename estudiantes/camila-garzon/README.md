@@ -1,6 +1,6 @@
 # Camila garzon
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-22 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | kgarzon2013@gmail.com |
 | País |  |
-| Fecha de ingreso | 2026-09-15 (98 días) |
+| Fecha de ingreso | 2026-09-15 (99 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |
@@ -20,7 +20,7 @@
 - **Entregables:** 10/15 aprobados · 3 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-12-03 · onboarding
+- **Último contacto registrado:** 2026-12-26 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._
