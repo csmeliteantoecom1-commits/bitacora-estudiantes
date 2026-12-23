@@ -1,6 +1,6 @@
 # Entregables · Cristian Salazar
 
-_Generado desde Airtable · 2026-12-23 06:42_
+_Generado desde Airtable · 2026-12-23 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -14,7 +14,7 @@ _Generado desde Airtable · 2026-12-23 06:42_
 | E08 | Creativos | 2026-10-26 | aprobado |
 | E09 | Examen de logística | 2026-11-03 | aprobado |
 | E10 | Contabilidad | 2026-11-10 | aprobado |
-| E11 | Campaña interacción FB | 2026-11-11 | vencido |
+| E11 | Campaña interacción FB | 2026-11-11 | aprobado |
 | E12 | Análisis métricas Facebook | 2026-11-14 | vencido |
 | E13 | Contingencia Facebook | 2026-11-18 | vencido |
 | E14 | Análisis métricas TikTok | 2026-11-24 | vencido |

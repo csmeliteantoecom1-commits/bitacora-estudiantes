@@ -4,6 +4,11 @@ Historial cronológico, lo más reciente arriba. Las entradas automáticas lleva
 
 ---
 
+<!-- auto:2026-12-23:1a1 CSM: -->
+### 2026-12-23 · 1a1 CSM · 
+- **Resumen:** sin notas
+- **Fuente:** Airtable · Llamadas CSM
+
 <!-- auto:2026-12-21:1a1 CSM: -->
 ### 2026-12-21 · 1a1 CSM · 
 - **Resumen:** sin notas

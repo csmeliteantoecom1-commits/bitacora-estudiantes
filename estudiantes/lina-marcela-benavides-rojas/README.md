@@ -1,6 +1,6 @@
 # Lina Marcela Benavides Rojas
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -9,8 +9,8 @@
 | Usuario Skool |  |
 | País |  |
 | Fecha de ingreso | 2026-12-22 (1 días) |
-| Fin de contrato |  ·  |
-| Closer |  |
+| Fin de contrato | 2027-06-24 · Enviado |
+| Closer | Otro |
 | CSM | Sin Asignar |
 | Líder |  |
 | Estado Airtable | ACTIVO |

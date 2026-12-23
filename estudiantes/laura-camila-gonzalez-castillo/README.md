@@ -1,6 +1,6 @@
 # Laura Camila Gonzalez Castillo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -11,7 +11,7 @@
 | Fecha de ingreso |  (0 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
-| CSM | Elian |
+| CSM | Sin Asignar |
 | Líder |  |
 | Estado Airtable | ACTIVO |
 

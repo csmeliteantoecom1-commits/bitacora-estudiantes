@@ -1,6 +1,6 @@
 # Samir José Carpio de la cruz
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -20,7 +20,7 @@
 - **Entregables:** 0/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-12-21 · 1a1 CSM
+- **Último contacto registrado:** 2026-12-23 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._
