@@ -1,6 +1,6 @@
 # Entregables · Santiago Isaac Infante Farías
 
-_Generado desde Airtable · 2026-12-24 06:42_
+_Generado desde Airtable · 2026-12-24 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

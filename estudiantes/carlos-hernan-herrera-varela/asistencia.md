@@ -1,6 +1,6 @@
 # Asistencia · Carlos Hernán  Herrera Varela
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-24 06:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-24 18:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

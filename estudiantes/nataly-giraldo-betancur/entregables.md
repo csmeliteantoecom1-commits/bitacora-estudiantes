@@ -1,11 +1,11 @@
 # Entregables · Nataly Giraldo Betancur
 
-_Generado desde Airtable · 2026-12-24 06:42_
+_Generado desde Airtable · 2026-12-24 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-11-16 | aprobado |
-| E02 | Registro Dropi | 2026-11-17 | vencido |
+| E02 | Registro Dropi | 2026-11-17 | aprobado |
 | E03 | Lista de productos ganadores | 2026-11-23 | vencido |
 | E04 | Crea tu tienda | 2026-11-22 | vencido |
 | E05 | Configuración Shopify | 2026-11-23 | vencido |

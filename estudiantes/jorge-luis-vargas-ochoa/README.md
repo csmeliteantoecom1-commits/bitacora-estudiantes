@@ -1,12 +1,12 @@
 # Jorge Luis Vargas Ochoa
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
 | Correo | jorgeluvar96@gmail.com |
 | Teléfono |  |
-| Usuario Skool |  |
+| Usuario Skool | jorgeluvar96@gmail.com |
 | País | Colombia |
 | Fecha de ingreso | 2026-07-29 (148 días) |
 | Fin de contrato | 2027-01-29 · Firmado |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 10/15 aprobados · 5 vencidos ([detalle](entregables.md))
+- **Entregables:** 11/15 aprobados · 4 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-19 · 1a1 CSM
