@@ -1,6 +1,6 @@
 # Ana Isabel Arias Joaqui
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | anaisjoaqui@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-02-13 (313 días) |
+| Fecha de ingreso | 2026-02-13 (314 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

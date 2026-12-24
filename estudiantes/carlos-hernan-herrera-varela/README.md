@@ -1,6 +1,6 @@
 # Carlos Hernán  Herrera Varela
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573186446188 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-12-01 (22 días) |
+| Fecha de ingreso | 2026-12-01 (23 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |
@@ -16,8 +16,8 @@
 | Estado Airtable | ACTIVO |
 
 ## Estado actual
-- **Salud:** al día
-- **Entregables:** 7/15 aprobados · 0 vencidos ([detalle](entregables.md))
+- **Salud:** atención
+- **Entregables:** 7/15 aprobados · 1 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-02 · 1a1 CSM

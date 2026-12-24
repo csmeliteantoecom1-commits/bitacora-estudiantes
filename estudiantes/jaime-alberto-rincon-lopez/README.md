@@ -1,14 +1,14 @@
 # Jaime Alberto Rincon Lopez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
 | Correo | jaimerincon2024@gmail.com |
 | Teléfono |  |
 | Usuario Skool |  |
-| País |  |
-| Fecha de ingreso | 2026-11-18 (35 días) |
+| País | Colombia |
+| Fecha de ingreso | 2026-11-18 (36 días) |
 | Fin de contrato | 2027-06-22 · Firmado |
 | Closer | Otro |
 | CSM | Sin Asignar |
@@ -20,7 +20,7 @@
 - **Entregables:** 0/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** sin registro
+- **Último contacto registrado:** 2026-12-26 · onboarding
 
 ## Observaciones
 _Sin observaciones en Airtable._

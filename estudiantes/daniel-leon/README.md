@@ -1,6 +1,6 @@
 # Daniel Leon
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +18019400742 |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-11-28 (25 días) |
+| Fecha de ingreso | 2026-11-28 (26 días) |
 | Fin de contrato | 2027-05-28 · Firmado |
 | Closer | David Marulanda |
 | CSM | Luisa |

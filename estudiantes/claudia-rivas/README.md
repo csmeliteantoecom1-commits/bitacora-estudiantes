@@ -1,6 +1,6 @@
 # Claudia Rivas
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @claudia-rivas-3329 |
 | País | Colombia |
-| Fecha de ingreso | 2025-01-22 (700 días) |
+| Fecha de ingreso | 2025-01-22 (701 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

@@ -1,6 +1,6 @@
 # Juan Santiago londoño Carmona
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | colombia |
-| Fecha de ingreso | 2026-11-27 (26 días) |
+| Fecha de ingreso | 2026-11-27 (27 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

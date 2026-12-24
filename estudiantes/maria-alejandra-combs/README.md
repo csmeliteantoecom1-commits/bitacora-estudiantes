@@ -1,6 +1,6 @@
 # Maria Alejandra  Combs
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +13074539120 |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-12-05 (18 días) |
+| Fecha de ingreso | 2026-12-05 (19 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

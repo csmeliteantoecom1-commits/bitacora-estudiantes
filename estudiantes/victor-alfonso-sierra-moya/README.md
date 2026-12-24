@@ -1,6 +1,6 @@
 # Victor Alfonso Sierra Moya
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573226374371 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-08-31 (114 días) |
+| Fecha de ingreso | 2026-08-31 (115 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

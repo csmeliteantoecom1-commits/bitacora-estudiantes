@@ -1,6 +1,6 @@
 # Jorge Santamaria  Caicedo Machiquez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573502237083 |
 | Usuario Skool |  |
 | País | colombia |
-| Fecha de ingreso | 2026-10-27 (57 días) |
+| Fecha de ingreso | 2026-10-27 (58 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

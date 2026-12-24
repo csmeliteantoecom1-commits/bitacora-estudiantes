@@ -1,8 +1,8 @@
 # Pagos · Sebastian Guzman Valencia
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-23 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-24 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|
 | 1/2 | 1500 USD | 2026-11-27 |  |  | vencida |  |
-| 2/2 | 1450 USD | 2026-12-27 |  |  | programada |  |
+| 2/2 | 1450 USD | 2026-12-27 |  |  | por vencer |  |

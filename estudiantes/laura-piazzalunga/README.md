@@ -1,6 +1,6 @@
 # Laura Piazzalunga
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Londres y Medellin |
-| Fecha de ingreso | 2026-10-28 (56 días) |
+| Fecha de ingreso | 2026-10-28 (57 días) |
 | Fin de contrato | 2027-04-28 · Firmado |
 | Closer | Kevin Sanchez |
 | CSM | Elian |

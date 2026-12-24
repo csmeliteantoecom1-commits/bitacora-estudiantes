@@ -1,6 +1,6 @@
 # Pagos · Cristian Salazar
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-23 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-24 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

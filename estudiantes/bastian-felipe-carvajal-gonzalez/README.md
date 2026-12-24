@@ -1,6 +1,6 @@
 # Bastián Felipe Carvajal González
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-23 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-24 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @bastian-carvajal-3672 |
 | País | Canadá |
-| Fecha de ingreso | 2026-03-10 (288 días) |
+| Fecha de ingreso | 2026-03-10 (289 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |
