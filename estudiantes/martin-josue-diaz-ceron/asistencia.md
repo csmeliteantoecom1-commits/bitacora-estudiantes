@@ -1,6 +1,6 @@
 # Asistencia · Martin Josue Díaz Cerón
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-24 18:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-25 06:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|
