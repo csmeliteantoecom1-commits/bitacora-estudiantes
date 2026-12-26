@@ -1,6 +1,6 @@
 # Entregables · Nicole Daniela Castro Rojas
 
-_Generado desde Airtable · 2026-12-25 06:42_
+_Generado desde Airtable · 2026-12-25 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

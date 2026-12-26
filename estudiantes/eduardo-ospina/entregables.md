@@ -1,6 +1,6 @@
 # Entregables · EDUARDO OSPINA
 
-_Generado desde Airtable · 2026-12-25 06:42_
+_Generado desde Airtable · 2026-12-25 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-25 06:42_
 | E06 | Releasit | 2026-12-08 | aprobado |
 | E07 | Product page | 2026-12-13 | aprobado |
 | E08 | Creativos | 2026-12-18 | vencido |
-| E09 | Examen de logística | 2026-12-26 | próximo |
+| E09 | Examen de logística | 2026-12-26 | vencido |
 | E10 | Contabilidad | 2027-01-02 | próximo |
 | E11 | Campaña interacción FB | 2027-01-03 | próximo |
 | E12 | Análisis métricas Facebook | 2027-01-06 | próximo |

@@ -1,6 +1,6 @@
 # Pagos · Sonia Maricielo Gonzales Quincho
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-25 06:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-25 22:03_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

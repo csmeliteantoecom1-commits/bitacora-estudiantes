@@ -1,6 +1,6 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-25 06:42 (hora Bogotá).
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-25 22:03 (hora Bogotá).
 496 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |
@@ -335,7 +335,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | maria jose lopez gonzalez | [maria-jose-lopez-gonzalez](estudiantes/maria-jose-lopez-gonzalez/) | Luisa | Wilton | 2026-09-25 | ACTIVO | en riesgo | 0 | 12/15 | 2026-11-28 |
 | Maria Marin Montanaro | [maria-marin-montanaro](estudiantes/maria-marin-montanaro/) | Wilton |  | 2026-12-17 | ACTIVO | al día | 0 | 0/15 | 2026-12-22 |
 | Maria Paula Quiroga Vanegas | [maria-paula-quiroga-vanegas](estudiantes/maria-paula-quiroga-vanegas/) | Giomar |  | 2026-11-27 | ACTIVO | en riesgo | 0 | 5/15 | 2026-11-29 |
-| Mariana De Los Angeles  Ramirez Rosas | [mariana-de-los-angeles-ramirez-rosas](estudiantes/mariana-de-los-angeles-ramirez-rosas/) | Giomar |  | 2026-10-09 | ACTIVO | en riesgo | 0 | 9/15 | 2026-12-14 |
+| Mariana De Los Angeles  Ramirez Rosas | [mariana-de-los-angeles-ramirez-rosas](estudiantes/mariana-de-los-angeles-ramirez-rosas/) | Giomar |  | 2026-10-09 | ACTIVO | en riesgo | 0 | 9/15 | 2026-12-27 |
 | Mariana García Arbeláez | [mariana-garcia-arbelaez](estudiantes/mariana-garcia-arbelaez/) | Sin Asignar |  | 2026-01-20 | ACTIVO | al día | 0 | 0/15 | 2026-06-21 |
 | Mariana Giraldo | [mariana-giraldo](estudiantes/mariana-giraldo/) | Elian | Luis | 2026-07-22 | ACTIVO | en riesgo | 0 | 11/15 | 2026-08-12 |
 | Mariana Jaramillo | [mariana-jaramillo](estudiantes/mariana-jaramillo/) | Giomar |  | 2026-02-17 | ACTIVO | en riesgo | 0 | 2/15 | 2026-02-25 |

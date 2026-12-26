@@ -1,6 +1,6 @@
 # Evelia Miranda Aragon
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-25 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-25 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Estado Unidos |
-| Fecha de ingreso | 2026-06-18 (190 días) |
+| Fecha de ingreso | 2026-06-18 (191 días) |
 | Fin de contrato | 2026-12-19 · Firmado |
 | Closer | Otro |
 | CSM | Elian |

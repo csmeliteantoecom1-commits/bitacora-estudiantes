@@ -1,6 +1,6 @@
 # aldair santacruz
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-25 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-25 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | aldairsantacruz364@gmail.com |
 | País | Perú |
-| Fecha de ingreso | 2026-10-06 (80 días) |
+| Fecha de ingreso | 2026-10-06 (81 días) |
 | Fin de contrato | 2027-04-07 · Firmado |
 | Closer | Otro |
 | CSM | Wilton |

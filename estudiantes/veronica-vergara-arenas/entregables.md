@@ -1,6 +1,6 @@
 # Entregables · Verónica vergara Arenas
 
-_Generado desde Airtable · 2026-12-25 06:42_
+_Generado desde Airtable · 2026-12-25 22:03_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -15,7 +15,7 @@ _Generado desde Airtable · 2026-12-25 06:42_
 | E09 | Examen de logística | 2026-12-15 | vencido |
 | E10 | Contabilidad | 2026-12-22 | vencido |
 | E11 | Campaña interacción FB | 2026-12-23 | vencido |
-| E12 | Análisis métricas Facebook | 2026-12-26 | próximo |
+| E12 | Análisis métricas Facebook | 2026-12-26 | vencido |
 | E13 | Contingencia Facebook | 2026-12-30 | próximo |
 | E14 | Análisis métricas TikTok | 2027-01-05 | próximo |
 | E15 | Contingencia TikTok | 2027-01-05 | próximo |

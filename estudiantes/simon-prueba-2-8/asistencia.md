@@ -1,6 +1,6 @@
 # Asistencia · Simon prueba 2
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-25 06:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-25 22:03_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Nicole Gabriela Ayala Sánchez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-25 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-25 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573124288925 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-12-17 (8 días) |
+| Fecha de ingreso | 2026-12-17 (9 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

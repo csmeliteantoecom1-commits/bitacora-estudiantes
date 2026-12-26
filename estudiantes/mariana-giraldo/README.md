@@ -1,6 +1,6 @@
 # Mariana Giraldo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-25 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-25 22:03. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | marigiraldoy99@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-07-22 (156 días) |
+| Fecha de ingreso | 2026-07-22 (157 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |
