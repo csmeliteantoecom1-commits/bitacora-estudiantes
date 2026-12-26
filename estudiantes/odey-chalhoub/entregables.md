@@ -1,6 +1,6 @@
 # Entregables · Odey Chalhoub
 
-_Generado desde Airtable · 2026-12-26 06:42_
+_Generado desde Airtable · 2026-12-26 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-26 06:42_
 | E06 | Releasit |  | aprobado |
 | E07 | Product page |  | aprobado |
 | E08 | Creativos |  | pendiente |
-| E09 | Examen de logística |  | próximo |
+| E09 | Examen de logística |  | aprobado |
 | E10 | Contabilidad |  | próximo |
 | E11 | Campaña interacción FB |  | próximo |
 | E12 | Análisis métricas Facebook |  | próximo |

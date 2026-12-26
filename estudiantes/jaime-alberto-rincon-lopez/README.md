@@ -1,6 +1,6 @@
 # Jaime Alberto Rincon Lopez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-26 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-26 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,10 +8,10 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-11-18 (38 días) |
+| Fecha de ingreso | 2026-12-23 (3 días) |
 | Fin de contrato | 2027-06-22 · Firmado |
 | Closer | Otro |
-| CSM | Sin Asignar |
+| CSM | Wilton |
 | Líder |  |
 | Estado Airtable | ACTIVO |
 

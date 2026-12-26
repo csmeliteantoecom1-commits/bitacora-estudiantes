@@ -1,6 +1,6 @@
 # Pagos · Santiago Isaac Infante Farías
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-26 06:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-26 18:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|
