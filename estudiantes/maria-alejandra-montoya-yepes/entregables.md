@@ -1,6 +1,6 @@
 # Entregables · Maria Alejandra Montoya Yepes
 
-_Generado desde Airtable · 2026-12-25 22:03_
+_Generado desde Airtable · 2026-12-26 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

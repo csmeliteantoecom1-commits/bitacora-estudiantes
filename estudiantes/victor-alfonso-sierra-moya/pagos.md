@@ -1,6 +1,6 @@
 # Pagos · Victor Alfonso Sierra Moya
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-25 22:03_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-26 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|
