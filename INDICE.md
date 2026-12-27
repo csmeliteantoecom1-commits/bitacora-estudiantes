@@ -1,6 +1,6 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-26 18:42 (hora Bogotá).
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-27 06:42 (hora Bogotá).
 482 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |
@@ -222,7 +222,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Juan Bautista | [juan-bautista](estudiantes/juan-bautista/) | Elian | Felipe | 2026-08-21 | ACTIVO | en riesgo | 0 | 12/15 | 2026-12-02 |
 | Juan Camilo Hernandez | [juan-camilo-hernandez](estudiantes/juan-camilo-hernandez/) | Wilton |  | 2026-11-28 | ACTIVO | al día | 0 | 9/15 | 2026-12-04 |
 | Juan Camilo Melguizo | [juan-camilo-melguizo](estudiantes/juan-camilo-melguizo/) | Giomar |  | 2026-06-22 | ACTIVO | en riesgo | 0 | 10/15 | 2026-09-06 |
-| Juan camilo Zapata ibarra | [juan-camilo-zapata-ibarra](estudiantes/juan-camilo-zapata-ibarra/) | Wilton | Wilton | 2026-11-18 | ACTIVO | atención | 0 | 7/15 | 2026-12-18 |
+| Juan camilo Zapata ibarra | [juan-camilo-zapata-ibarra](estudiantes/juan-camilo-zapata-ibarra/) | Wilton | Wilton | 2026-11-18 | ACTIVO | en riesgo | 0 | 7/15 | 2026-12-18 |
 | Juan Carlos Hernández López | [juan-carlos-hernandez-lopez](estudiantes/juan-carlos-hernandez-lopez/) | Sin Asignar |  | 2026-01-23 | ACTIVO | al día | 0 | 0/15 | 2026-01-27 |
 | Juan Carlos Velmam | [juan-carlos-velmam](estudiantes/juan-carlos-velmam/) | Sin Asignar |  | 2026-08-28 | ACTIVO | al día | 0 | 0/15 |  |
 | Juan David arboleda Jaramillo | [juan-david-arboleda-jaramillo](estudiantes/juan-david-arboleda-jaramillo/) | Wilton |  | 2026-11-26 | ACTIVO | en riesgo | 0 | 0/15 | 2026-12-17 |
@@ -286,7 +286,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Leslie Pamela Carvajal Hoyos | [leslie-pamela-carvajal-hoyos-2](estudiantes/leslie-pamela-carvajal-hoyos-2/) | Sin Asignar |  | 2026-06-15 | ACTIVO | al día | 0 | 0/15 |  |
 | Leydi Rosana  Quintero real | [leydi-rosana-quintero-real](estudiantes/leydi-rosana-quintero-real/) | Giomar | Felipe | 2026-02-12 | PAGÓ EXTENSIÓN | en riesgo | 0 | 10/15 | 2026-12-11 |
 | Liceth Yuliana Parra Rodríguez | [liceth-yuliana-parra-rodriguez](estudiantes/liceth-yuliana-parra-rodriguez/) | Sin Asignar |  | 2026-02-18 | ACTIVO | al día | 0 | 0/15 |  |
-| Lina Marcela Benavides Rojas | [lina-marcela-benavides-rojas](estudiantes/lina-marcela-benavides-rojas/) | Sin Asignar |  | 2026-12-22 | ACTIVO | al día | 0 | 0/15 |  |
+| Lina Marcela Benavides Rojas | [lina-marcela-benavides-rojas](estudiantes/lina-marcela-benavides-rojas/) | Sin Asignar |  | 2026-12-22 | ACTIVO | al día | 0 | 0/15 | 2026-12-28 |
 | Liseth Niyireth Villamizar Hernandez | [liseth-niyireth-villamizar-hernandez](estudiantes/liseth-niyireth-villamizar-hernandez/) | Wilton | Luis | 2026-05-19 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 10/15 |  |
 | Liz Morgan Cortes Encizo | [liz-morgan-cortes-encizo](estudiantes/liz-morgan-cortes-encizo/) | Sin Asignar |  | 2026-02-19 | ACTIVO | al día | 0 | 0/15 | 2026-02-11 |
 | Lizeth Rocio  Rojas Rojas | [lizeth-rocio-rojas-rojas](estudiantes/lizeth-rocio-rojas-rojas/) | Elian |  | 2026-10-26 | ACTIVO | en riesgo | 0 | 11/15 | 2026-10-28 |
@@ -470,7 +470,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Wilton Hernando Herrera Cabrera | [wilton-hernando-herrera-cabrera](estudiantes/wilton-hernando-herrera-cabrera/) | Wilton |  | 2026-07-25 | ACTIVO | en riesgo | 0 | 7/15 | 2026-08-17 |
 | Yader Durango | [yader-durango](estudiantes/yader-durango/) | Sin Asignar |  | 2026-10-19 | ACTIVO | al día | 0 | 0/15 |  |
 | Yael Cruz de Arcia | [yael-cruz-de-arcia](estudiantes/yael-cruz-de-arcia/) | Sin Asignar |  | 2026-10-24 | ACTIVO | al día | 0 | 0/15 |  |
-| Yankwa Lema | [yankwa-lema](estudiantes/yankwa-lema/) | Giomar |  | 2026-08-24 | ACTIVO | en riesgo | 0 | 10/15 | 2026-12-23 |
+| Yankwa Lema | [yankwa-lema](estudiantes/yankwa-lema/) | Giomar |  | 2026-08-24 | ACTIVO | en riesgo | 0 | 10/15 | 2026-12-27 |
 | Yeferson Camilo Ortega martinez | [yeferson-camilo-ortega-martinez](estudiantes/yeferson-camilo-ortega-martinez/) | Sin Asignar |  | 2026-11-18 | ACTIVO | al día | 0 | 0/15 |  |
 | YEIMY YOANNA CASTRILLON MONTOYA | [yeimy-yoanna-castrillon-montoya](estudiantes/yeimy-yoanna-castrillon-montoya/) | Wilton | Luis | 2026-07-03 | EXTENSIÓN SIN PAGO | en riesgo | 0 | 4/15 | 2026-12-12 |
 | yenifer  Peña | [yenifer-pena](estudiantes/yenifer-pena/) | Giomar |  |  | ACTIVO | al día | 0 | 8/15 |  |

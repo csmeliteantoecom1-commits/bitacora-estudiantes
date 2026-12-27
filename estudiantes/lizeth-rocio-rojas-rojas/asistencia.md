@@ -1,6 +1,6 @@
 # Asistencia · Lizeth Rocio  Rojas Rojas
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-26 18:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-27 06:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

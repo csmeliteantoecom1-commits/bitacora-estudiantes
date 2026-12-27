@@ -1,6 +1,6 @@
 # Alison Planchais
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-26 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-27 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @alison-planchais-3362 |
 | País | Colombia |
-| Fecha de ingreso | 2024-12-04 (752 días) |
+| Fecha de ingreso | 2024-12-04 (753 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

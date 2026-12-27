@@ -1,6 +1,6 @@
 # Entregables · Nataly Giraldo Betancur
 
-_Generado desde Airtable · 2026-12-26 18:42_
+_Generado desde Airtable · 2026-12-27 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -16,6 +16,6 @@ _Generado desde Airtable · 2026-12-26 18:42_
 | E10 | Contabilidad | 2026-12-19 | vencido |
 | E11 | Campaña interacción FB | 2026-12-20 | vencido |
 | E12 | Análisis métricas Facebook | 2026-12-23 | vencido |
-| E13 | Contingencia Facebook | 2026-12-27 | próximo |
+| E13 | Contingencia Facebook | 2026-12-27 | vencido |
 | E14 | Análisis métricas TikTok | 2027-01-02 | próximo |
 | E15 | Contingencia TikTok | 2027-01-02 | próximo |

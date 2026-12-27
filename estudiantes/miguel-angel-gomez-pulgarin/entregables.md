@@ -1,6 +1,6 @@
 # Entregables · Miguel Angel  Gomez Pulgarin
 
-_Generado desde Airtable · 2026-12-26 18:42_
+_Generado desde Airtable · 2026-12-27 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -17,5 +17,5 @@ _Generado desde Airtable · 2026-12-26 18:42_
 | E11 | Campaña interacción FB | 2026-12-14 | aprobado |
 | E12 | Análisis métricas Facebook | 2026-12-17 | aprobado |
 | E13 | Contingencia Facebook | 2026-12-21 | vencido |
-| E14 | Análisis métricas TikTok | 2026-12-27 | próximo |
-| E15 | Contingencia TikTok | 2026-12-27 | próximo |
+| E14 | Análisis métricas TikTok | 2026-12-27 | vencido |
+| E15 | Contingencia TikTok | 2026-12-27 | vencido |
