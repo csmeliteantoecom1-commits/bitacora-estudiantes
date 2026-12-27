@@ -1,6 +1,6 @@
 # Asistencia · Bastián Felipe Carvajal González
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-27 06:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-27 18:41_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

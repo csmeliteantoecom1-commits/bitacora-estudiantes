@@ -1,6 +1,6 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-27 06:42 (hora Bogotá).
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-27 18:41 (hora Bogotá).
 482 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |
@@ -63,7 +63,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Brayan david sosa villamarin | [brayan-david-sosa-villamarin](estudiantes/brayan-david-sosa-villamarin/) | Wilton |  | 2026-09-30 | ACTIVO | en riesgo | 0 | 9/15 | 2026-11-09 |
 | Brayan Domínguez | [brayan-dominguez](estudiantes/brayan-dominguez/) | Sin Asignar |  | 2026-09-02 | ACTIVO | al día | 0 | 0/15 |  |
 | bryan GOMEZ | [bryan-gomez](estudiantes/bryan-gomez/) | Sin Asignar |  |  | ACTIVO | al día | 0 | 0/15 |  |
-| Camila garzon | [camila-garzon](estudiantes/camila-garzon/) | Giomar | Felipe | 2026-09-15 | ACTIVO | en riesgo | 0 | 10/15 | 2026-12-27 |
+| Camila garzon | [camila-garzon](estudiantes/camila-garzon/) | Giomar | Felipe | 2026-09-15 | ACTIVO | en riesgo | 0 | 10/15 | 2026-12-28 |
 | Camila Zamora | [camila-zamora](estudiantes/camila-zamora/) | Wilton | Wilton | 2025-08-18 | ACTIVO | en riesgo | 0 | 8/15 | 2026-09-21 |
 | Camilo Andres Guzman Guzman | [camilo-andres-guzman-guzman](estudiantes/camilo-andres-guzman-guzman/) | Giomar |  | 2026-09-04 | ACTIVO | en riesgo | 0 | 8/15 | 2026-11-21 |
 | Camilo Andres Pérez Moreno | [camilo-andres-perez-moreno](estudiantes/camilo-andres-perez-moreno/) | Sin Asignar |  | 2026-01-14 | ACTIVO | al día | 0 | 0/15 |  |
@@ -87,7 +87,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Cristian Julián Cruz Ferreira | [cristian-julian-cruz-ferreira](estudiantes/cristian-julian-cruz-ferreira/) | Sin Asignar |  | 2026-09-02 | ACTIVO | al día | 0 | 0/15 |  |
 | Cristian Mejia Patiño | [cristian-mejia-patino](estudiantes/cristian-mejia-patino/) | Wilton |  | 2026-07-09 | ACTIVO | en riesgo | 0 | 0/15 |  |
 | Cristian Montoya | [cristian-montoya](estudiantes/cristian-montoya/) | Sin Asignar |  | 2026-10-27 | ACTIVO | al día | 0 | 0/15 |  |
-| Cristian Ortiz Sanmiguel | [cristian-ortiz-sanmiguel](estudiantes/cristian-ortiz-sanmiguel/) | Giomar |  | 2026-07-30 | ACTIVO | en riesgo | 2 | 10/15 | 2026-12-26 |
+| Cristian Ortiz Sanmiguel | [cristian-ortiz-sanmiguel](estudiantes/cristian-ortiz-sanmiguel/) | Giomar |  | 2026-07-30 | ACTIVO | en riesgo | 2 | 10/15 | 2026-12-29 |
 | Cristian Salazar | [cristian-andres-salazar-lopez](estudiantes/cristian-andres-salazar-lopez/) | Luisa |  | 2026-10-03 | ACTIVO | en riesgo | 0 | 10/15 | 2026-12-21 |
 | Cristian Salazar | [cristian-salazar](estudiantes/cristian-salazar/) | Sin Asignar |  | 2026-10-03 | ACTIVO | atención | 0 | 0/15 | 2026-12-21 |
 | Cristian Santiago | [cristian-santiago](estudiantes/cristian-santiago/) | Wilton | Daniel | 2026-01-10 | ACTIVO | en riesgo | 0 | 12/15 | 2026-04-21 |
@@ -464,7 +464,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Victor David Molina Chirinos | [victor-david-molina-chirinos](estudiantes/victor-david-molina-chirinos/) | Wilton |  | 2026-07-03 | ACTIVO | en riesgo | 2 | 3/15 |  |
 | Viviana  Bustamante cortés | [viviana-bustamante-cortes](estudiantes/viviana-bustamante-cortes/) | Elian |  | 2026-11-27 | ACTIVO | al día | 0 | 0/15 | 2026-12-03 |
 | Viviana Andrea Vasquez | [viviana-andrea-vasquez](estudiantes/viviana-andrea-vasquez/) | Elian |  | 2026-11-25 | ACTIVO | atención | 0 | 7/15 | 2026-12-22 |
-| Viviana Maria Venegas Pinzón | [viviana-maria-venegas-pinzon](estudiantes/viviana-maria-venegas-pinzon/) | Giomar |  | 2026-09-30 | ACTIVO | en riesgo | 0 | 11/15 | 2026-12-22 |
+| Viviana Maria Venegas Pinzón | [viviana-maria-venegas-pinzon](estudiantes/viviana-maria-venegas-pinzon/) | Giomar |  | 2026-09-30 | ACTIVO | en riesgo | 0 | 11/15 | 2026-12-29 |
 | Viviana Yuliet Mera Peña | [viviana-yuliet-mera-pena](estudiantes/viviana-yuliet-mera-pena/) | Wilton |  | 2026-12-02 | ACTIVO | en riesgo | 0 | 2/15 | 2026-12-05 |
 | William Steven Delgado Riaño | [william-steven-delgado-riano](estudiantes/william-steven-delgado-riano/) | Elian | Felipe | 2026-08-18 | ACTIVO | en riesgo | 0 | 11/15 |  |
 | Wilton Hernando Herrera Cabrera | [wilton-hernando-herrera-cabrera](estudiantes/wilton-hernando-herrera-cabrera/) | Wilton |  | 2026-07-25 | ACTIVO | en riesgo | 0 | 7/15 | 2026-08-17 |

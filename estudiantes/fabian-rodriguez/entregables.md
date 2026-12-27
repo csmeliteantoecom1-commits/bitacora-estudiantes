@@ -1,6 +1,6 @@
 # Entregables · Fabian Rodri­guez
 
-_Generado desde Airtable · 2026-12-27 06:42_
+_Generado desde Airtable · 2026-12-27 18:41_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
