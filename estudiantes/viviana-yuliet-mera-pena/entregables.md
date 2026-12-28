@@ -1,12 +1,12 @@
 # Entregables · Viviana Yuliet Mera Peña
 
-_Generado desde Airtable · 2026-12-27 18:41_
+_Generado desde Airtable · 2026-12-28 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-12-07 | aprobado |
 | E02 | Registro Dropi | 2026-12-08 | aprobado |
-| E03 | Lista de productos ganadores | 2026-12-14 | vencido |
+| E03 | Lista de productos ganadores | 2026-12-14 | por revisar |
 | E04 | Crea tu tienda | 2026-12-13 | vencido |
 | E05 | Configuración Shopify | 2026-12-14 | vencido |
 | E06 | Releasit | 2026-12-15 | vencido |

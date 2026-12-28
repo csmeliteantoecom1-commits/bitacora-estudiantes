@@ -1,6 +1,6 @@
 # Pagos · Simon prueba 2
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-27 18:41_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-28 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

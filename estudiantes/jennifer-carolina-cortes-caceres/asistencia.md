@@ -1,6 +1,6 @@
 # Asistencia · Jennifer Carolina cortes Cáceres
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-27 18:41_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-28 06:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

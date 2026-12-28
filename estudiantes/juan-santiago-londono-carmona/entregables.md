@@ -1,6 +1,6 @@
 # Entregables · Juan Santiago londoño Carmona
 
-_Generado desde Airtable · 2026-12-27 18:41_
+_Generado desde Airtable · 2026-12-28 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-27 18:41_
 | E06 | Releasit | 2026-12-10 | vencido |
 | E07 | Product page | 2026-12-15 | vencido |
 | E08 | Creativos | 2026-12-20 | vencido |
-| E09 | Examen de logística | 2026-12-28 | próximo |
+| E09 | Examen de logística | 2026-12-28 | vencido |
 | E10 | Contabilidad | 2027-01-04 | próximo |
 | E11 | Campaña interacción FB | 2027-01-05 | próximo |
 | E12 | Análisis métricas Facebook | 2027-01-08 | próximo |

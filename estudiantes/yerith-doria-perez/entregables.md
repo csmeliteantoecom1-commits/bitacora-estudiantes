@@ -1,6 +1,6 @@
 # Entregables · Yerith Doria Pérez
 
-_Generado desde Airtable · 2026-12-27 18:41_
+_Generado desde Airtable · 2026-12-28 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-27 18:41_
 | E06 | Releasit | 2026-08-29 | aprobado |
 | E07 | Product page | 2026-09-03 | aprobado |
 | E08 | Creativos | 2026-09-08 | aprobado |
-| E09 | Examen de logística | 2026-09-16 | vencido |
+| E09 | Examen de logística | 2026-09-16 | aprobado |
 | E10 | Contabilidad | 2026-09-23 | vencido |
 | E11 | Campaña interacción FB | 2026-09-24 | vencido |
 | E12 | Análisis métricas Facebook | 2026-09-27 | vencido |

@@ -1,6 +1,6 @@
 # Maria Alejandra  Combs
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-27 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-28 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +13074539120 |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-12-05 (22 días) |
+| Fecha de ingreso | 2026-12-05 (23 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |
@@ -17,10 +17,10 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 1/15 aprobados · 6 vencidos ([detalle](entregables.md))
+- **Entregables:** 1/15 aprobados · 7 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-12-15 · 1a1 CSM
+- **Último contacto registrado:** 2026-12-30 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

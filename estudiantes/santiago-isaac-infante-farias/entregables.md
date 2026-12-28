@@ -1,16 +1,16 @@
 # Entregables · Santiago Isaac Infante Farías
 
-_Generado desde Airtable · 2026-12-27 18:41_
+_Generado desde Airtable · 2026-12-28 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-12-21 | aprobado |
 | E02 | Registro Dropi | 2026-12-22 | aprobado |
-| E03 | Lista de productos ganadores | 2026-12-28 | por revisar |
-| E04 | Crea tu tienda | 2026-12-27 | próximo |
-| E05 | Configuración Shopify | 2026-12-28 | próximo |
-| E06 | Releasit | 2026-12-29 | próximo |
-| E07 | Product page | 2027-01-03 | próximo |
+| E03 | Lista de productos ganadores | 2026-12-28 | aprobado |
+| E04 | Crea tu tienda | 2026-12-27 | aprobado |
+| E05 | Configuración Shopify | 2026-12-28 | aprobado |
+| E06 | Releasit | 2026-12-29 | aprobado |
+| E07 | Product page | 2027-01-03 | aprobado |
 | E08 | Creativos | 2027-01-08 | próximo |
 | E09 | Examen de logística | 2027-01-16 | próximo |
 | E10 | Contabilidad | 2027-01-23 | próximo |

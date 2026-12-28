@@ -1,6 +1,6 @@
 # Entregables · LAURA VALENTINA ALVARADO AVILA
 
-_Generado desde Airtable · 2026-12-27 18:41_
+_Generado desde Airtable · 2026-12-28 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

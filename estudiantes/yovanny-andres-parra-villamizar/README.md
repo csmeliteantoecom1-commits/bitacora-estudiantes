@@ -1,6 +1,6 @@
 # Yovanny Andrés Parra Villamizar
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-27 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-28 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-06-07 (203 días) |
+| Fecha de ingreso | 2026-06-07 (204 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Sin Asignar |
