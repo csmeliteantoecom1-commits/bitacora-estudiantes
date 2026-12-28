@@ -1,10 +1,10 @@
 # Entregables · Nicole Daniela Castro Rojas
 
-_Generado desde Airtable · 2026-12-28 06:42_
+_Generado desde Airtable · 2026-12-28 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
-| E01 | Visión Planner |  | próximo |
+| E01 | Visión Planner |  | aprobado |
 | E02 | Registro Dropi |  | próximo |
 | E03 | Lista de productos ganadores |  | próximo |
 | E04 | Crea tu tienda |  | próximo |

@@ -1,6 +1,6 @@
 # Entregables · Viviana Andrea Vasquez
 
-_Generado desde Airtable · 2026-12-28 06:42_
+_Generado desde Airtable · 2026-12-28 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -11,8 +11,8 @@ _Generado desde Airtable · 2026-12-28 06:42_
 | E05 | Configuración Shopify |  | aprobado |
 | E06 | Releasit |  | aprobado |
 | E07 | Product page |  | aprobado |
-| E08 | Creativos |  | pendiente |
-| E09 | Examen de logística |  | próximo |
+| E08 | Creativos |  | aprobado |
+| E09 | Examen de logística |  | aprobado |
 | E10 | Contabilidad |  | próximo |
 | E11 | Campaña interacción FB |  | próximo |
 | E12 | Análisis métricas Facebook |  | próximo |

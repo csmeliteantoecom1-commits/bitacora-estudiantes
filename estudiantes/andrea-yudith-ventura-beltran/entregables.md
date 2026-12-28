@@ -1,21 +1,21 @@
 # Entregables · Andrea yudith ventura beltran
 
-_Generado desde Airtable · 2026-12-28 06:42_
+_Generado desde Airtable · 2026-12-28 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
-| E01 | Visión Planner |  | próximo |
-| E02 | Registro Dropi |  | próximo |
-| E03 | Lista de productos ganadores |  | próximo |
-| E04 | Crea tu tienda |  | próximo |
-| E05 | Configuración Shopify |  | próximo |
-| E06 | Releasit |  | próximo |
-| E07 | Product page |  | próximo |
-| E08 | Creativos |  | próximo |
-| E09 | Examen de logística |  | próximo |
-| E10 | Contabilidad |  | próximo |
-| E11 | Campaña interacción FB |  | próximo |
-| E12 | Análisis métricas Facebook |  | próximo |
-| E13 | Contingencia Facebook |  | próximo |
-| E14 | Análisis métricas TikTok |  | próximo |
-| E15 | Contingencia TikTok |  | próximo |
+| E01 | Visión Planner | 2026-08-02 | aprobado |
+| E02 | Registro Dropi | 2026-08-03 | vencido |
+| E03 | Lista de productos ganadores | 2026-08-09 | vencido |
+| E04 | Crea tu tienda | 2026-08-08 | vencido |
+| E05 | Configuración Shopify | 2026-08-09 | vencido |
+| E06 | Releasit | 2026-08-10 | vencido |
+| E07 | Product page | 2026-08-15 | vencido |
+| E08 | Creativos | 2026-08-20 | vencido |
+| E09 | Examen de logística | 2026-08-28 | vencido |
+| E10 | Contabilidad | 2026-09-04 | vencido |
+| E11 | Campaña interacción FB | 2026-09-05 | vencido |
+| E12 | Análisis métricas Facebook | 2026-09-08 | vencido |
+| E13 | Contingencia Facebook | 2026-09-12 | vencido |
+| E14 | Análisis métricas TikTok | 2026-09-18 | vencido |
+| E15 | Contingencia TikTok | 2026-09-18 | vencido |
