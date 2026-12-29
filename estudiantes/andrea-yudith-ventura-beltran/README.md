@@ -1,6 +1,6 @@
 # Andrea yudith ventura beltran
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 1/15 aprobados · 14 vencidos ([detalle](entregables.md))
+- **Entregables:** 2/15 aprobados · 13 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-19 · onboarding

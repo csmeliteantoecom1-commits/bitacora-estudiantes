@@ -1,13 +1,13 @@
 # Entregables · Jaime Alberto Rincon Lopez
 
-_Generado desde Airtable · 2026-12-29 06:42_
+_Generado desde Airtable · 2026-12-29 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-12-28 | aprobado |
 | E02 | Registro Dropi | 2026-12-29 | aprobado |
 | E03 | Lista de productos ganadores | 2027-01-04 | próximo |
-| E04 | Crea tu tienda | 2027-01-03 | próximo |
+| E04 | Crea tu tienda | 2027-01-03 | aprobado |
 | E05 | Configuración Shopify | 2027-01-04 | próximo |
 | E06 | Releasit | 2027-01-05 | próximo |
 | E07 | Product page | 2027-01-10 | próximo |

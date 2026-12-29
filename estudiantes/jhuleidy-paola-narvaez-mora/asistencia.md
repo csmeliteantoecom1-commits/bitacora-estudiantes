@@ -1,0 +1,7 @@
+# Asistencia · Jhuleidy paola Narváez Mora
+
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-29 18:42_
+
+| Participó | Salió antes | Clases activas | Clases inactivas |
+|---|---|---|---|
+| 0 | 0 | 0 | 0 |

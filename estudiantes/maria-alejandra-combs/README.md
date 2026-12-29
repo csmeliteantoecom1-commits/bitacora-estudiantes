@@ -1,6 +1,6 @@
 # Maria Alejandra  Combs
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 1/15 aprobados · 7 vencidos ([detalle](entregables.md))
+- **Entregables:** 2/15 aprobados · 6 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-30 · 1a1 CSM

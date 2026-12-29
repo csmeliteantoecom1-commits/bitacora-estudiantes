@@ -1,0 +1,7 @@
+# Asistencia · Yeison Andres Quiroga Malambo
+
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-29 18:42_
+
+| Participó | Salió antes | Clases activas | Clases inactivas |
+|---|---|---|---|
+| 1 | 0 | 0 | 0 |

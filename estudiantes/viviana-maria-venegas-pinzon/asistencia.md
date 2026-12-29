@@ -1,6 +1,6 @@
 # Asistencia · Viviana Maria Venegas Pinzón
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-29 06:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-29 18:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

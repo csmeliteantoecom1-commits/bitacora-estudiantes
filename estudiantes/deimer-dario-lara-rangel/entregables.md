@@ -1,6 +1,6 @@
 # Entregables · Deimer Dario Lara Rangel
 
-_Generado desde Airtable · 2026-12-29 06:42_
+_Generado desde Airtable · 2026-12-29 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -11,7 +11,7 @@ _Generado desde Airtable · 2026-12-29 06:42_
 | E05 | Configuración Shopify | 2026-09-22 | aprobado |
 | E06 | Releasit | 2026-09-23 | aprobado |
 | E07 | Product page | 2026-09-28 | aprobado |
-| E08 | Creativos | 2026-10-03 | vencido |
+| E08 | Creativos | 2026-10-03 | por revisar |
 | E09 | Examen de logística | 2026-10-11 | vencido |
 | E10 | Contabilidad | 2026-10-18 | vencido |
 | E11 | Campaña interacción FB | 2026-10-19 | vencido |

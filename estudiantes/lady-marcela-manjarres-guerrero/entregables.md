@@ -1,6 +1,6 @@
 # Entregables · Lady Marcela Manjarres Guerrero
 
-_Generado desde Airtable · 2026-12-29 06:42_
+_Generado desde Airtable · 2026-12-29 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -8,8 +8,8 @@ _Generado desde Airtable · 2026-12-29 06:42_
 | E02 | Registro Dropi | 2026-12-22 | aprobado |
 | E03 | Lista de productos ganadores | 2026-12-28 | aprobado |
 | E04 | Crea tu tienda | 2026-12-27 | aprobado |
-| E05 | Configuración Shopify | 2026-12-28 | vencido |
-| E06 | Releasit | 2026-12-29 | vencido |
+| E05 | Configuración Shopify | 2026-12-28 | aprobado |
+| E06 | Releasit | 2026-12-29 | aprobado |
 | E07 | Product page | 2027-01-03 | próximo |
 | E08 | Creativos | 2027-01-08 | próximo |
 | E09 | Examen de logística | 2027-01-16 | próximo |

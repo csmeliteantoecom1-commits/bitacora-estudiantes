@@ -1,6 +1,6 @@
 # Entregables · Santiago Rojas Beita
 
-_Generado desde Airtable · 2026-12-29 06:42_
+_Generado desde Airtable · 2026-12-29 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-29 06:42_
 | E06 | Releasit | 2026-12-11 | aprobado |
 | E07 | Product page | 2026-12-16 | aprobado |
 | E08 | Creativos | 2026-12-21 | aprobado |
-| E09 | Examen de logística | 2026-12-29 | vencido |
+| E09 | Examen de logística | 2026-12-29 | aprobado |
 | E10 | Contabilidad | 2027-01-05 | próximo |
 | E11 | Campaña interacción FB | 2027-01-06 | próximo |
 | E12 | Análisis métricas Facebook | 2027-01-09 | próximo |

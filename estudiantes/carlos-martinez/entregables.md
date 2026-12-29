@@ -1,6 +1,6 @@
 # Entregables · Carlos Martinez
 
-_Generado desde Airtable · 2026-12-29 06:42_
+_Generado desde Airtable · 2026-12-29 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -15,7 +15,7 @@ _Generado desde Airtable · 2026-12-29 06:42_
 | E09 | Examen de logística | 2026-10-31 | pendiente |
 | E10 | Contabilidad | 2026-11-07 | aprobado |
 | E11 | Campaña interacción FB | 2026-11-08 | aprobado |
-| E12 | Análisis métricas Facebook | 2026-11-11 | vencido |
+| E12 | Análisis métricas Facebook | 2026-11-11 | aprobado |
 | E13 | Contingencia Facebook | 2026-11-15 | vencido |
 | E14 | Análisis métricas TikTok | 2026-11-21 | vencido |
 | E15 | Contingencia TikTok | 2026-11-21 | vencido |

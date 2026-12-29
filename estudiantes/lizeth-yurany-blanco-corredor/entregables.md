@@ -1,6 +1,6 @@
 # Entregables · Lizeth Yurany Blanco Corredor
 
-_Generado desde Airtable · 2026-12-29 06:42_
+_Generado desde Airtable · 2026-12-29 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
