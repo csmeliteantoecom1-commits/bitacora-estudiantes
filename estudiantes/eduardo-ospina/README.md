@@ -1,6 +1,6 @@
 # EDUARDO OSPINA
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-28 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573209127841 |
 | Usuario Skool |  |
 | País | COLOMBIA |
-| Fecha de ingreso | 2026-11-25 (33 días) |
+| Fecha de ingreso | 2026-11-25 (34 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |
@@ -20,7 +20,7 @@
 - **Entregables:** 7/15 aprobados · 2 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-11-28 · 1a1 CSM
+- **Último contacto registrado:** 2026-12-29 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

@@ -1,6 +1,6 @@
 # Brahyan Cortes
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-28 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +34676515076 |
 | Usuario Skool |  |
 | País | España |
-| Fecha de ingreso | 2026-10-11 (78 días) |
+| Fecha de ingreso | 2026-10-11 (79 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

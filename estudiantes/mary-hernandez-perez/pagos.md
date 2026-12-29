@@ -1,6 +1,6 @@
 # Pagos · Mary Hernandez Perez
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-28 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-29 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

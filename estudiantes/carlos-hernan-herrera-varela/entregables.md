@@ -1,6 +1,6 @@
 # Entregables · Carlos Hernán  Herrera Varela
 
-_Generado desde Airtable · 2026-12-28 18:42_
+_Generado desde Airtable · 2026-12-29 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-28 18:42_
 | E06 | Releasit | 2026-12-14 | aprobado |
 | E07 | Product page | 2026-12-19 | aprobado |
 | E08 | Creativos | 2026-12-24 | vencido |
-| E09 | Examen de logística | 2027-01-01 | próximo |
+| E09 | Examen de logística | 2027-01-01 | aprobado |
 | E10 | Contabilidad | 2027-01-08 | próximo |
 | E11 | Campaña interacción FB | 2027-01-09 | próximo |
 | E12 | Análisis métricas Facebook | 2027-01-12 | próximo |

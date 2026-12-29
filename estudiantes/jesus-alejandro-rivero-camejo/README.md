@@ -1,6 +1,6 @@
 # Jesus Alejandro Rivero Camejo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-28 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +584120151183 |
 | Usuario Skool |  |
 | País | VENEZUELA |
-| Fecha de ingreso | 2026-10-13 (76 días) |
+| Fecha de ingreso | 2026-10-13 (77 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Luisa |

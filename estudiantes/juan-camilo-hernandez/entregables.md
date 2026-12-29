@@ -1,6 +1,6 @@
 # Entregables · Juan Camilo Hernandez
 
-_Generado desde Airtable · 2026-12-28 18:42_
+_Generado desde Airtable · 2026-12-29 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Generado desde Airtable · 2026-12-28 18:42_
 | E07 | Product page | 2026-12-16 | aprobado |
 | E08 | Creativos | 2026-12-21 | aprobado |
 | E09 | Examen de logística | 2026-12-29 | aprobado |
-| E10 | Contabilidad | 2027-01-05 | próximo |
+| E10 | Contabilidad | 2027-01-05 | pendiente |
 | E11 | Campaña interacción FB | 2027-01-06 | próximo |
 | E12 | Análisis métricas Facebook | 2027-01-09 | próximo |
 | E13 | Contingencia Facebook | 2027-01-13 | próximo |
