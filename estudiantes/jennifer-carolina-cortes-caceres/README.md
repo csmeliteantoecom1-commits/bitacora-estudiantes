@@ -1,6 +1,6 @@
 # Jennifer Carolina cortes Cáceres
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-05-08 (235 días) |
+| Fecha de ingreso | 2026-05-08 (236 días) |
 | Fin de contrato | 2026-11-10 · Firmado |
 | Closer | Moises |
 | CSM | Giomar |

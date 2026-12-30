@@ -1,6 +1,6 @@
 # Camila Zamora
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @camila-zamora-7503 |
 | País | Colombia |
-| Fecha de ingreso | 2025-08-18 (498 días) |
+| Fecha de ingreso | 2025-08-18 (499 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

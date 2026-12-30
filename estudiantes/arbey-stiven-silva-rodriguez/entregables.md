@@ -1,6 +1,6 @@
 # Entregables · Arbey Stiven Silva Rodriguez
 
-_Generado desde Airtable · 2026-12-29 18:42_
+_Generado desde Airtable · 2026-12-30 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -15,7 +15,7 @@ _Generado desde Airtable · 2026-12-29 18:42_
 | E09 | Examen de logística | 2026-12-19 | vencido |
 | E10 | Contabilidad | 2026-12-26 | vencido |
 | E11 | Campaña interacción FB | 2026-12-27 | vencido |
-| E12 | Análisis métricas Facebook | 2026-12-30 | próximo |
+| E12 | Análisis métricas Facebook | 2026-12-30 | vencido |
 | E13 | Contingencia Facebook | 2027-01-03 | próximo |
 | E14 | Análisis métricas TikTok | 2027-01-09 | próximo |
 | E15 | Contingencia TikTok | 2027-01-09 | próximo |

@@ -1,6 +1,6 @@
 # Nicole Daniela Castro Rojas
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573209537027 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-12-22 (7 días) |
+| Fecha de ingreso | 2026-12-22 (8 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Luisa |

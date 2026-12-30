@@ -1,6 +1,6 @@
 # Entregables · osmar felipe gil artunduaga
 
-_Generado desde Airtable · 2026-12-29 18:42_
+_Generado desde Airtable · 2026-12-30 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

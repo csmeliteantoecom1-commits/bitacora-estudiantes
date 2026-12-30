@@ -1,6 +1,6 @@
 # Andres Alvarez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @andres-alvarez-8471 |
 | País | Colombia |
-| Fecha de ingreso | 2025-08-26 (490 días) |
+| Fecha de ingreso | 2025-08-26 (491 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |

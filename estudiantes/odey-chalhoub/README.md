@@ -1,6 +1,6 @@
 # Odey Chalhoub
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-29 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +13852159366 |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-12-04 (25 días) |
+| Fecha de ingreso | 2026-12-04 (26 días) |
 | Fin de contrato | 2027-06-05 · Firmado |
 | Closer | David Marulanda |
 | CSM | Luisa |
@@ -20,7 +20,7 @@
 - **Entregables:** 8/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 1 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-12-15 · 1a1 CSM
+- **Último contacto registrado:** 2027-01-02 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._
