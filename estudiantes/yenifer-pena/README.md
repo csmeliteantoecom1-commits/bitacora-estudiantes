@@ -1,6 +1,6 @@
 # yenifer  Peña
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -13,10 +13,10 @@
 | Closer |  |
 | CSM | Giomar |
 | Líder |  |
-| Estado Airtable | ACTIVO |
+| Estado Airtable | EXTENSIÓN SIN PAGO |
 
 ## Estado actual
-- **Salud:** al día
+- **Salud:** en riesgo
 - **Entregables:** 8/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))

@@ -1,0 +1,7 @@
+# Pagos · Maria Luisa Garay Hernández
+
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-30 18:42_
+
+| Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
+|---|---|---|---|---|---|---|
+| | _Sin cuotas registradas en Airtable_ | | | | | |

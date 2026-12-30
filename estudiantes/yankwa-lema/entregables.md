@@ -1,6 +1,6 @@
 # Entregables · Yankwa Lema
 
-_Generado desde Airtable · 2026-12-30 06:42_
+_Generado desde Airtable · 2026-12-30 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -14,8 +14,8 @@ _Generado desde Airtable · 2026-12-30 06:42_
 | E08 | Creativos | 2026-09-16 | aprobado |
 | E09 | Examen de logística | 2026-09-24 | aprobado |
 | E10 | Contabilidad | 2026-10-01 | aprobado |
-| E11 | Campaña interacción FB | 2026-10-02 | vencido |
-| E12 | Análisis métricas Facebook | 2026-10-05 | vencido |
+| E11 | Campaña interacción FB | 2026-10-02 | aprobado |
+| E12 | Análisis métricas Facebook | 2026-10-05 | pendiente |
 | E13 | Contingencia Facebook | 2026-10-09 | vencido |
 | E14 | Análisis métricas TikTok | 2026-10-15 | vencido |
 | E15 | Contingencia TikTok | 2026-10-15 | vencido |

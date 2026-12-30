@@ -1,6 +1,6 @@
 # Rolo cris Gonzalez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -13,7 +13,7 @@
 | Closer |  |
 | CSM | Giomar |
 | Líder | Luis |
-| Estado Airtable | ACTIVO |
+| Estado Airtable | Terminado con 300 pedidos/mes |
 
 ## Estado actual
 - **Salud:** en riesgo

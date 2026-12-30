@@ -1,6 +1,6 @@
 # Miguel Angel Diaz Lara
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -16,7 +16,7 @@
 | Estado Airtable | ACTIVO |
 
 ## Estado actual
-- **Salud:** al día
+- **Salud:** atención
 - **Entregables:** 2/15 aprobados · 0 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
