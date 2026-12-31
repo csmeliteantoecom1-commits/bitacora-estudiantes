@@ -1,6 +1,6 @@
 # Entregables · Sebastian Guzman Valencia
 
-_Generado desde Airtable · 2026-12-30 18:42_
+_Generado desde Airtable · 2026-12-31 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2026-12-30 18:42_
 | E06 | Releasit | 2026-12-13 | aprobado |
 | E07 | Product page | 2026-12-18 | vencido |
 | E08 | Creativos | 2026-12-23 | vencido |
-| E09 | Examen de logística | 2026-12-31 | próximo |
+| E09 | Examen de logística | 2026-12-31 | vencido |
 | E10 | Contabilidad | 2027-01-07 | próximo |
 | E11 | Campaña interacción FB | 2027-01-08 | próximo |
 | E12 | Análisis métricas Facebook | 2027-01-11 | próximo |

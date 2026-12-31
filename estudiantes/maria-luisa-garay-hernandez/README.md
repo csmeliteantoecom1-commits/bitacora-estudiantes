@@ -1,6 +1,6 @@
 # Maria Luisa Garay Hernández
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-31 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @maria-luisa-garay-hernandez-1383 |
 | País |  |
-| Fecha de ingreso | 2026-12-26 (4 días) |
+| Fecha de ingreso | 2026-12-26 (5 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

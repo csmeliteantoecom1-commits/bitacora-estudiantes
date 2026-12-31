@@ -1,6 +1,6 @@
 # Entregables · María Alejandra Martínez Ortega
 
-_Generado desde Airtable · 2026-12-30 18:42_
+_Generado desde Airtable · 2026-12-31 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -11,7 +11,7 @@ _Generado desde Airtable · 2026-12-30 18:42_
 | E05 | Configuración Shopify | 2026-12-13 | aprobado |
 | E06 | Releasit | 2026-12-14 | aprobado |
 | E07 | Product page | 2026-12-19 | aprobado |
-| E08 | Creativos | 2026-12-24 | por revisar |
+| E08 | Creativos | 2026-12-24 | aprobado |
 | E09 | Examen de logística | 2027-01-01 | próximo |
 | E10 | Contabilidad | 2027-01-08 | próximo |
 | E11 | Campaña interacción FB | 2027-01-09 | próximo |

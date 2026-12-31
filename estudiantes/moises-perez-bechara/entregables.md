@@ -1,6 +1,6 @@
 # Entregables · moises perez bechara
 
-_Generado desde Airtable · 2026-12-30 18:42_
+_Generado desde Airtable · 2026-12-31 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generado desde Airtable · 2026-12-30 18:42_
 | E04 | Crea tu tienda | 2026-11-01 | aprobado |
 | E05 | Configuración Shopify | 2026-11-02 | aprobado |
 | E06 | Releasit | 2026-11-03 | aprobado |
-| E07 | Product page | 2026-11-08 | por revisar |
+| E07 | Product page | 2026-11-08 | aprobado |
 | E08 | Creativos | 2026-11-13 | vencido |
 | E09 | Examen de logística | 2026-11-21 | vencido |
 | E10 | Contabilidad | 2026-11-28 | vencido |

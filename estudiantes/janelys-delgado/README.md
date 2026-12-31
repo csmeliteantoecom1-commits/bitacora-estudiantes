@@ -1,6 +1,6 @@
 # janelys delgado
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-31 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | djanelys@gmail.com |
 | País | Venezuela |
-| Fecha de ingreso | 2026-09-26 (95 días) |
+| Fecha de ingreso | 2026-09-26 (96 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

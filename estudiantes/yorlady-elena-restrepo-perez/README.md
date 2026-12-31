@@ -1,6 +1,6 @@
 # Elena Restrepo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-30 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2026-12-31 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | yerestrepop@gmail.com |
 | País | COLOMBIA |
-| Fecha de ingreso | 2026-10-26 (65 días) |
+| Fecha de ingreso | 2026-10-26 (66 días) |
 | Fin de contrato | 2027-04-26 · Firmado |
 | Closer | Kevin Sanchez |
 | CSM | Elian |

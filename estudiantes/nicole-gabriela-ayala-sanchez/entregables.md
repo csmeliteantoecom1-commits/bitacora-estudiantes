@@ -1,12 +1,12 @@
 # Entregables · Nicole Gabriela Ayala Sánchez
 
-_Generado desde Airtable · 2026-12-30 18:42_
+_Generado desde Airtable · 2026-12-31 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
 | E01 | Visión Planner | 2026-12-22 | aprobado |
 | E02 | Registro Dropi | 2026-12-23 | aprobado |
-| E03 | Lista de productos ganadores | 2026-12-29 | por revisar |
+| E03 | Lista de productos ganadores | 2026-12-29 | aprobado |
 | E04 | Crea tu tienda | 2026-12-28 | aprobado |
 | E05 | Configuración Shopify | 2026-12-29 | vencido |
 | E06 | Releasit | 2026-12-30 | vencido |
