@@ -1,6 +1,6 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-31 06:42 (hora Bogotá).
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-31 18:42 (hora Bogotá).
 484 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |
@@ -200,7 +200,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Jhon Rativa | [jhon-rativa](estudiantes/jhon-rativa/) | Sin Asignar |  | 2026-09-10 | ACTIVO | al día | 0 | 0/15 |  |
 | Jhon Vega | [jhon-vega](estudiantes/jhon-vega/) | No Aplica | Wilton | 2025-06-27 | ACTIVO | en riesgo | 0 | 0/15 |  |
 | Jhonatan Ramírez | [jhonatan-ramirez](estudiantes/jhonatan-ramirez/) | Elian | Wilton | 2026-09-22 | ACTIVO | en riesgo | 0 | 12/15 | 2026-12-17 |
-| Jhuleidy paola Narváez Mora | [jhuleidy-paola-narvaez-mora](estudiantes/jhuleidy-paola-narvaez-mora/) | Luisa |  |  | ACTIVO | al día | 0 | 0/15 | 2027-01-02 |
+| Jhuleidy paola Narváez Mora | [jhuleidy-paola-narvaez-mora](estudiantes/jhuleidy-paola-narvaez-mora/) | Luisa |  |  | ACTIVO | al día | 0 | 0/15 | 2027-01-03 |
 | Jimmy cadena | [jimmy-cadena](estudiantes/jimmy-cadena/) | Sin Asignar |  | 2026-11-16 | ACTIVO | al día | 0 | 0/15 |  |
 | Jimmy Osorio Trujillo | [jimmy-osorio-trujillo](estudiantes/jimmy-osorio-trujillo/) | Sin Asignar |  | 2026-09-09 | ACTIVO | al día | 0 | 0/15 |  |
 | Joan Steven Ariza Mejía | [joan-steven-ariza-mejia](estudiantes/joan-steven-ariza-mejia/) | Wilton | Wilton | 2026-07-23 | ACTIVO | atención | 0 | 13/15 | 2026-12-23 |

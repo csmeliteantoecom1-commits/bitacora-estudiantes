@@ -1,6 +1,6 @@
 # Pagos · Lizeth Yurany Blanco Corredor
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-31 06:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-31 18:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

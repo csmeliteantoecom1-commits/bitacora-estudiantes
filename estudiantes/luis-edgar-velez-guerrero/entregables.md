@@ -1,6 +1,6 @@
 # Entregables · Luis Edgar Velez Guerrero
 
-_Generado desde Airtable · 2026-12-31 06:42_
+_Generado desde Airtable · 2026-12-31 18:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
