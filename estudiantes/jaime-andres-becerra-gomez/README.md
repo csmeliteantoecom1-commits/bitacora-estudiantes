@@ -1,12 +1,12 @@
-# Jaime Andres Becerra Gomez
+# Jaime Becerra
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
 | Correo | jabego.12@hotmail.com |
 | Teléfono | +573167843445 |
-| Usuario Skool |  |
+| Usuario Skool | jabego.12@hotmail.com |
 | País | Colombia |
 | Fecha de ingreso | 2026-11-24 (38 días) |
 | Fin de contrato |  ·  |

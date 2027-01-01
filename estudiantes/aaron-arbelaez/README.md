@@ -1,6 +1,6 @@
 # Aaron Arbelaez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -20,7 +20,7 @@
 - **Entregables:** 12/15 aprobados · 3 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
-- **Último contacto registrado:** 2026-12-28 · 1a1 CSM
+- **Último contacto registrado:** 2027-01-04 · 1a1 CSM
 
 ## Observaciones
 _Sin observaciones en Airtable._

@@ -1,12 +1,12 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2027-01-01 06:42 (hora Bogotá).
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2027-01-01 18:41 (hora Bogotá).
 484 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | [1](estudiantes/1/) | Sin Asignar |  | 2026-06-18 | ACTIVO | al día | 0 | 0/15 |  |
-| Aaron Arbelaez | [aaron-arbelaez](estudiantes/aaron-arbelaez/) | Giomar | Luis | 2026-10-02 | ACTIVO | en riesgo | 0 | 12/15 | 2026-12-28 |
+| Aaron Arbelaez | [aaron-arbelaez](estudiantes/aaron-arbelaez/) | Giomar | Luis | 2026-10-02 | ACTIVO | en riesgo | 0 | 12/15 | 2027-01-04 |
 | Ada Mishelle Secaida | [ada-mishelle-secaida](estudiantes/ada-mishelle-secaida/) | Giomar |  | 2026-11-18 | ACTIVO | al día | 0 | 0/15 | 2026-11-21 |
 | adsasdasd | [adsasdasd](estudiantes/adsasdasd/) | Sin Asignar |  | 2026-04-14 | ACTIVO | al día | 0 | 0/15 |  |
 | Alba Lucero Avila López | [alba-lucero-avila-lopez](estudiantes/alba-lucero-avila-lopez/) | Giomar |  | 2026-12-07 | ACTIVO | en riesgo | 0 | 1/15 | 2026-12-23 |
@@ -175,7 +175,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Ivan Felipe Perico Rodriguez | [ivan-felipe-perico-rodriguez](estudiantes/ivan-felipe-perico-rodriguez/) | Sin Asignar | Daniel | 2025-08-01 | ACTIVO | en riesgo | 0 | 5/15 |  |
 | Iván marino Zamora | [ivan-marino-zamora](estudiantes/ivan-marino-zamora/) | Elian |  | 2026-11-16 | ACTIVO | al día | 0 | 0/15 |  |
 | Jaime Alberto Rincon Lopez | [jaime-alberto-rincon-lopez](estudiantes/jaime-alberto-rincon-lopez/) | Wilton |  | 2026-12-23 | ACTIVO | al día | 0 | 3/15 | 2026-12-26 |
-| Jaime Andres Becerra Gomez | [jaime-andres-becerra-gomez](estudiantes/jaime-andres-becerra-gomez/) | Giomar |  | 2026-11-24 | ACTIVO | atención | 0 | 8/15 | 2026-11-28 |
+| Jaime Becerra | [jaime-andres-becerra-gomez](estudiantes/jaime-andres-becerra-gomez/) | Giomar |  | 2026-11-24 | ACTIVO | atención | 0 | 8/15 | 2026-11-28 |
 | Jair Esteban  Hinestroza Reyes | [jair-esteban-hinestroza-reyes-2](estudiantes/jair-esteban-hinestroza-reyes-2/) | Giomar |  | 2026-11-07 | ACTIVO | en riesgo | 0 | 2/15 | 2026-11-12 |
 | Jair Esteban Hinestroza Reyes | [jair-esteban-hinestroza-reyes](estudiantes/jair-esteban-hinestroza-reyes/) | Sin Asignar |  | 2026-11-06 | ACTIVO | al día | 0 | 0/15 |  |
 | Jaky Vivian Gómez Ruiz | [jaky-vivian-gomez-ruiz](estudiantes/jaky-vivian-gomez-ruiz/) | Sin Asignar |  | 2026-07-30 | ACTIVO | al día | 0 | 0/15 |  |

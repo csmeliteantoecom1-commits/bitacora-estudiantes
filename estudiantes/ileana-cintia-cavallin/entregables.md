@@ -1,6 +1,6 @@
 # Entregables · Ileana Cintia Cavallin
 
-_Generado desde Airtable · 2027-01-01 06:42_
+_Generado desde Airtable · 2027-01-01 18:41_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
