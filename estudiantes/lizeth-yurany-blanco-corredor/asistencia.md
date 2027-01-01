@@ -1,6 +1,6 @@
 # Asistencia · Lizeth Yurany Blanco Corredor
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2026-12-31 18:42_
+_Generado desde Airtable (Control de Asistencia Clase) · 2027-01-01 06:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

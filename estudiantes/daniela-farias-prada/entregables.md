@@ -1,6 +1,6 @@
 # Entregables · Daniela farias prada
 
-_Generado desde Airtable · 2026-12-31 18:42_
+_Generado desde Airtable · 2027-01-01 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

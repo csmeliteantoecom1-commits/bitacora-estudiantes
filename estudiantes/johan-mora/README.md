@@ -1,6 +1,6 @@
 # Johan Mora
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-31 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @johan-mora-6262 |
 | País |  |
-| Fecha de ingreso | 2026-12-29 (2 días) |
+| Fecha de ingreso | 2026-12-29 (3 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

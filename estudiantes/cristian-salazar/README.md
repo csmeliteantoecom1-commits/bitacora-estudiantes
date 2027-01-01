@@ -1,6 +1,6 @@
 # Cristian Salazar
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-31 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +12409358734 |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-10-03 (89 días) |
+| Fecha de ingreso | 2026-10-03 (90 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Sin Asignar |

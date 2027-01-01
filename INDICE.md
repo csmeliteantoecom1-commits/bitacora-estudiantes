@@ -1,6 +1,6 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2026-12-31 18:42 (hora Bogotá).
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2027-01-01 06:42 (hora Bogotá).
 484 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |

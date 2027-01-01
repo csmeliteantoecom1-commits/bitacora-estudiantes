@@ -1,6 +1,6 @@
 # Dennys Logroño
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-31 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | dennyslogrono377@gmail.com |
 | País | Ecuador |
-| Fecha de ingreso | 2026-11-02 (59 días) |
+| Fecha de ingreso | 2026-11-02 (60 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

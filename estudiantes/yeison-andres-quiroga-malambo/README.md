@@ -1,6 +1,6 @@
 # Yeison Andres Quiroga Malambo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-31 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Australia |
-| Fecha de ingreso | 2026-06-09 (205 días) |
+| Fecha de ingreso | 2026-06-09 (206 días) |
 | Fin de contrato | 2026-12-25 · Firmado |
 | Closer | Moises |
 | CSM | Wilton |

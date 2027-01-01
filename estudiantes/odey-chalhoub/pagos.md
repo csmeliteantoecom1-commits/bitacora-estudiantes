@@ -1,8 +1,8 @@
 # Pagos · Odey Chalhoub
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-31 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2027-01-01 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|
 | 1/2 | 1575 USD | 2026-12-04 |  |  | vencida |  |
-| 2/2 | 1575 USD | 2027-01-04 |  |  | programada |  |
+| 2/2 | 1575 USD | 2027-01-04 |  |  | por vencer |  |

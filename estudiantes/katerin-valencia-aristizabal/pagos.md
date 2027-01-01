@@ -1,6 +1,6 @@
 # Pagos · Katerin Valencia Aristizabal
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2026-12-31 18:42_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2027-01-01 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

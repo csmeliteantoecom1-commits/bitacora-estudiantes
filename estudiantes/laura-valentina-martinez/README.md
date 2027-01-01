@@ -1,6 +1,6 @@
 # Laura Valentina Martinez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2026-12-31 18:42. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @laura-valentina-martinez-garcia-5150 |
 | País | Colombia |
-| Fecha de ingreso | 2025-12-12 (384 días) |
+| Fecha de ingreso | 2025-12-12 (385 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |
