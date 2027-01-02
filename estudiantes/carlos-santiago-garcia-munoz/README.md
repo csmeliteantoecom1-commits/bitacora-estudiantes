@@ -1,6 +1,6 @@
 # Carlos santiago garcia munoz
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573023547975 |
 | Usuario Skool | casanty22@gmail.com |
 | País | colombia |
-| Fecha de ingreso | 2026-08-31 (123 días) |
+| Fecha de ingreso | 2026-08-31 (124 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

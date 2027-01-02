@@ -1,6 +1,6 @@
 # Carlos Rodriguez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @carlos-rodriguez-3325 |
 | País | Estados Unidos |
-| Fecha de ingreso | 2025-11-24 (403 días) |
+| Fecha de ingreso | 2025-11-24 (404 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

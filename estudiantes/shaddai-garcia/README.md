@@ -1,6 +1,6 @@
 # Shaddai Garcia
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | shaddaigarcia33@gmail.com |
 | País | Panamá |
-| Fecha de ingreso | 2026-07-13 (172 días) |
+| Fecha de ingreso | 2026-07-13 (173 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |

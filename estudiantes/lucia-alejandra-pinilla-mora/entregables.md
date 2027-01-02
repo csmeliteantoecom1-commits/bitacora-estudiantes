@@ -1,6 +1,6 @@
 # Entregables · Lucia Alejandra Pinilla Mora
 
-_Generado desde Airtable · 2027-01-01 18:41_
+_Generado desde Airtable · 2027-01-02 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -13,7 +13,7 @@ _Generado desde Airtable · 2027-01-01 18:41_
 | E07 | Product page | 2026-12-13 | aprobado |
 | E08 | Creativos | 2026-12-18 | por revisar |
 | E09 | Examen de logística | 2026-12-26 | vencido |
-| E10 | Contabilidad | 2027-01-02 | próximo |
+| E10 | Contabilidad | 2027-01-02 | vencido |
 | E11 | Campaña interacción FB | 2027-01-03 | próximo |
 | E12 | Análisis métricas Facebook | 2027-01-06 | próximo |
 | E13 | Contingencia Facebook | 2027-01-10 | próximo |

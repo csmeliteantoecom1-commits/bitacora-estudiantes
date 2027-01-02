@@ -1,6 +1,6 @@
 # Fernando carabali Sandoval
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País |  |
-| Fecha de ingreso | 2026-11-26 (36 días) |
+| Fecha de ingreso | 2026-11-26 (37 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Sin Asignar |

@@ -1,6 +1,6 @@
 # Viviana Yuliet Mera Peña
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-12-02 (30 días) |
+| Fecha de ingreso | 2026-12-02 (31 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |
@@ -17,7 +17,7 @@
 
 ## Estado actual
 - **Salud:** en riesgo
-- **Entregables:** 3/15 aprobados · 5 vencidos ([detalle](entregables.md))
+- **Entregables:** 3/15 aprobados · 6 vencidos ([detalle](entregables.md))
 - **Pagos:** 0 cuotas vencidas ([detalle](pagos.md))
 - **Asistencia:** participó en 0 clases ([detalle](asistencia.md))
 - **Último contacto registrado:** 2026-12-05 · onboarding

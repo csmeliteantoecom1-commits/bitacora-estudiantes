@@ -1,6 +1,6 @@
 # Entregables · Jesus Alejandro Rivero Camejo
 
-_Generado desde Airtable · 2027-01-01 18:41_
+_Generado desde Airtable · 2027-01-02 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|

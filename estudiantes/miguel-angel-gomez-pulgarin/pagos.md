@@ -1,9 +1,9 @@
 # Pagos · Miguel Angel  Gomez Pulgarin
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2027-01-01 18:41_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2027-01-02 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|
 | 1/3 | 1117 USD | 2026-11-05 |  |  | vencida |  |
 | 2/3 | 1117 USD | 2026-12-05 |  |  | vencida |  |
-| 3/3 | 1116 USD | 2027-01-05 |  |  | programada |  |
+| 3/3 | 1116 USD | 2027-01-05 |  |  | por vencer |  |

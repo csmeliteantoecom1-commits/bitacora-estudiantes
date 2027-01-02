@@ -1,6 +1,6 @@
 # Anmi Ventura
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +13236783900 |
 | Usuario Skool |  |
 | País | Estados Unidos |
-| Fecha de ingreso | 2026-07-27 (158 días) |
+| Fecha de ingreso | 2026-07-27 (159 días) |
 | Fin de contrato | 2027-01-28 · Firmado |
 | Closer | David Marulanda |
 | CSM | Elian |

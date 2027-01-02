@@ -1,6 +1,6 @@
 # Carlos Rojas
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @carlos-rojas-6104 |
 | País | Colombia |
-| Fecha de ingreso | 2025-03-04 (668 días) |
+| Fecha de ingreso | 2025-03-04 (669 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | No Aplica |

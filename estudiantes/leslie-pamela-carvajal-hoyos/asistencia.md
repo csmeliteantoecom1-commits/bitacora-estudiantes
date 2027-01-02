@@ -1,6 +1,6 @@
 # Asistencia · LESLIE PAMELA CARVAJAL HOYOS
 
-_Generado desde Airtable (Control de Asistencia Clase) · 2027-01-01 18:41_
+_Generado desde Airtable (Control de Asistencia Clase) · 2027-01-02 06:42_
 
 | Participó | Salió antes | Clases activas | Clases inactivas |
 |---|---|---|---|

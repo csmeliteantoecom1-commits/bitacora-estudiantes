@@ -1,6 +1,6 @@
 # Diego Alejandro Achury Aguilar
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | diegoachury1417@gmail.com |
 | País | Colombia |
-| Fecha de ingreso | 2026-10-22 (71 días) |
+| Fecha de ingreso | 2026-10-22 (72 días) |
 | Fin de contrato | 2027-04-23 · Firmado |
 | Closer | Otro |
 | CSM | Elian |

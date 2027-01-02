@@ -1,6 +1,6 @@
 # Kevin Leandro sanchez moncaleano
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573160406874 |
 | Usuario Skool | @kevin-sanchez-7488 |
 | País | Colombia |
-| Fecha de ingreso | 2026-03-12 (295 días) |
+| Fecha de ingreso | 2026-03-12 (296 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |

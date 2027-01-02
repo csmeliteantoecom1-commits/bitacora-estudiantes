@@ -1,6 +1,6 @@
 # SILVIA JULIANA ARIAS DIAZ
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | julidiaz302005@gmail.com |
 | País |  |
-| Fecha de ingreso | 2026-10-03 (90 días) |
+| Fecha de ingreso | 2026-10-03 (91 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Elian |

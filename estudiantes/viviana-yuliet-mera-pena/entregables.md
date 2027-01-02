@@ -1,6 +1,6 @@
 # Entregables · Viviana Yuliet Mera Peña
 
-_Generado desde Airtable · 2027-01-01 18:41_
+_Generado desde Airtable · 2027-01-02 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -12,7 +12,7 @@ _Generado desde Airtable · 2027-01-01 18:41_
 | E06 | Releasit | 2026-12-15 | vencido |
 | E07 | Product page | 2026-12-20 | vencido |
 | E08 | Creativos | 2026-12-25 | vencido |
-| E09 | Examen de logística | 2027-01-02 | próximo |
+| E09 | Examen de logística | 2027-01-02 | vencido |
 | E10 | Contabilidad | 2027-01-09 | próximo |
 | E11 | Campaña interacción FB | 2027-01-10 | próximo |
 | E12 | Análisis métricas Facebook | 2027-01-13 | próximo |

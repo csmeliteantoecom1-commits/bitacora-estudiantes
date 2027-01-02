@@ -1,6 +1,6 @@
 # Entregables · Gabriela Quintero Pardo
 
-_Generado desde Airtable · 2027-01-01 18:41_
+_Generado desde Airtable · 2027-01-02 06:42_
 
 | Código | Entregable | Vence | Estado |
 |---|---|---|---|
@@ -11,7 +11,7 @@ _Generado desde Airtable · 2027-01-01 18:41_
 | E05 | Configuración Shopify | 2026-12-22 | vencido |
 | E06 | Releasit | 2026-12-23 | vencido |
 | E07 | Product page | 2026-12-28 | vencido |
-| E08 | Creativos | 2027-01-02 | próximo |
+| E08 | Creativos | 2027-01-02 | vencido |
 | E09 | Examen de logística | 2027-01-10 | próximo |
 | E10 | Contabilidad | 2027-01-17 | próximo |
 | E11 | Campaña interacción FB | 2027-01-18 | próximo |

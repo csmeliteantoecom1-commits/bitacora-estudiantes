@@ -1,6 +1,6 @@
 # Pagos · Yhosely Camila Gaviria Yepes
 
-_Generado desde Airtable (tabla 💳 Cuotas) · 2027-01-01 18:41_
+_Generado desde Airtable (tabla 💳 Cuotas) · 2027-01-02 06:42_
 
 | Cuota | Monto | Vence | Pagada el | Cobrado | Estado | Nota |
 |---|---|---|---|---|---|---|

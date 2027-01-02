@@ -1,6 +1,6 @@
 # Nicolas Restrepo
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @nicolas-restrepo-3687 |
 | País | Colombia |
-| Fecha de ingreso | 2025-07-16 (534 días) |
+| Fecha de ingreso | 2025-07-16 (535 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Sin Asignar |

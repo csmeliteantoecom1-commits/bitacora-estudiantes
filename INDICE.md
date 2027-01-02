@@ -1,6 +1,6 @@
 # Índice de estudiantes
 
-Generado automáticamente cada 12 horas desde Airtable · última actualización 2027-01-01 18:41 (hora Bogotá).
+Generado automáticamente cada 12 horas desde Airtable · última actualización 2027-01-02 06:42 (hora Bogotá).
 484 estudiantes activos.
 
 | Estudiante | Carpeta | CSM | Líder | Ingreso | Estado | Salud | Cuotas vencidas | Entregables | Último contacto |
@@ -97,7 +97,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Daniel Cortes | [daniel-cortes](estudiantes/daniel-cortes/) | Giomar | Felipe | 2026-02-04 | PAGÓ EXTENSIÓN | en riesgo | 0 | 10/15 |  |
 | Daniel Felipe Tabares Alzate | [daniel-felipe-tabares-alzate](estudiantes/daniel-felipe-tabares-alzate/) | Luisa |  | 2026-10-13 | ACTIVO | en riesgo | 0 | 9/15 | 2026-10-16 |
 | Daniel Jerónimo Blandón Salgado | [daniel-jeronimo-blandon-salgado](estudiantes/daniel-jeronimo-blandon-salgado/) | Wilton | Felipe | 2026-07-03 | ACTIVO | en riesgo | 1 | 13/15 |  |
-| Daniel Leon | [daniel-leon](estudiantes/daniel-leon/) | Luisa |  | 2026-11-28 | ACTIVO | al día | 0 | 10/15 | 2026-12-17 |
+| Daniel Leon | [daniel-leon](estudiantes/daniel-leon/) | Luisa |  | 2026-11-28 | ACTIVO | al día | 0 | 10/15 | 2027-01-05 |
 | Daniel Mauricio Martinez Palta | [daniel-mauricio-martinez-palta](estudiantes/daniel-mauricio-martinez-palta/) | Giomar |  | 2026-11-27 | ACTIVO | atención | 0 | 8/15 | 2026-11-30 |
 | Daniel Steven Gomez cardona | [daniel-steven-gomez-cardona](estudiantes/daniel-steven-gomez-cardona/) | Sin Asignar |  | 2026-10-02 | ACTIVO | al día | 0 | 0/15 |  |
 | Daniela farias prada | [daniela-farias-prada](estudiantes/daniela-farias-prada/) | Sin Asignar |  | 2026-09-01 | ACTIVO | al día | 0 | 0/15 |  |
@@ -127,7 +127,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Edgar Mauricio Meza Rey | [edgar-mauricio-meza-rey](estudiantes/edgar-mauricio-meza-rey/) | Wilton |  | 2026-12-18 | ACTIVO | al día | 0 | 0/15 | 2026-12-21 |
 | Edison Alexander Cardenas Useche | [edison-alexander-cardenas-useche](estudiantes/edison-alexander-cardenas-useche/) | Elian |  | 2026-10-19 | ACTIVO | en riesgo | 0 | 2/15 | 2026-10-21 |
 | Eduardo Macias | [eduardo-macias](estudiantes/eduardo-macias/) | Sin Asignar |  | 2026-03-08 | ACTIVO | al día | 0 | 0/15 | 2026-04-04 |
-| EDUARDO OSPINA | [eduardo-ospina](estudiantes/eduardo-ospina/) | Giomar |  | 2026-11-25 | ACTIVO | atención | 0 | 7/15 | 2026-12-29 |
+| EDUARDO OSPINA | [eduardo-ospina](estudiantes/eduardo-ospina/) | Giomar |  | 2026-11-25 | ACTIVO | en riesgo | 0 | 7/15 | 2026-12-29 |
 | Edwin mathfer arias ortiz | [edwin-mathfer-arias-ortiz](estudiantes/edwin-mathfer-arias-ortiz/) | Sin Asignar |  | 2026-11-23 | ACTIVO | al día | 0 | 0/15 |  |
 | Efrain David  Perez Romero | [efrain-david-perez-romero](estudiantes/efrain-david-perez-romero/) | Elian |  | 2026-09-15 | ACTIVO | atención | 0 | 13/15 | 2026-09-17 |
 | Efraín Rondón | [efrain-rondon](estudiantes/efrain-rondon/) | Sin Asignar |  | 2026-08-29 | ACTIVO | al día | 0 | 0/15 |  |
@@ -174,7 +174,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Isabella Villegas Tesic | [isabella-villegas-tesic](estudiantes/isabella-villegas-tesic/) | No Aplica | Luis | 2024-12-03 | ACTIVO | en riesgo | 0 | 0/15 |  |
 | Ivan Felipe Perico Rodriguez | [ivan-felipe-perico-rodriguez](estudiantes/ivan-felipe-perico-rodriguez/) | Sin Asignar | Daniel | 2025-08-01 | ACTIVO | en riesgo | 0 | 5/15 |  |
 | Iván marino Zamora | [ivan-marino-zamora](estudiantes/ivan-marino-zamora/) | Elian |  | 2026-11-16 | ACTIVO | al día | 0 | 0/15 |  |
-| Jaime Alberto Rincon Lopez | [jaime-alberto-rincon-lopez](estudiantes/jaime-alberto-rincon-lopez/) | Wilton |  | 2026-12-23 | ACTIVO | al día | 0 | 3/15 | 2026-12-26 |
+| Jaime Alberto Rincon Lopez | [jaime-alberto-rincon-lopez](estudiantes/jaime-alberto-rincon-lopez/) | Wilton |  | 2026-12-23 | ACTIVO | atención | 0 | 3/15 | 2026-12-26 |
 | Jaime Becerra | [jaime-andres-becerra-gomez](estudiantes/jaime-andres-becerra-gomez/) | Giomar |  | 2026-11-24 | ACTIVO | atención | 0 | 8/15 | 2026-11-28 |
 | Jair Esteban  Hinestroza Reyes | [jair-esteban-hinestroza-reyes-2](estudiantes/jair-esteban-hinestroza-reyes-2/) | Giomar |  | 2026-11-07 | ACTIVO | en riesgo | 0 | 2/15 | 2026-11-12 |
 | Jair Esteban Hinestroza Reyes | [jair-esteban-hinestroza-reyes](estudiantes/jair-esteban-hinestroza-reyes/) | Sin Asignar |  | 2026-11-06 | ACTIVO | al día | 0 | 0/15 |  |
@@ -251,7 +251,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Juan Sebastian Alvarado Avila | [juan-sebastian-alvarado-avila](estudiantes/juan-sebastian-alvarado-avila/) | No Aplica | Luis | 2025-07-17 | ACTIVO | en riesgo | 0 | 0/15 |  |
 | Juliana Toro | [juliana-toro](estudiantes/juliana-toro/) | No Aplica | Luis | 2025-08-07 | ACTIVO | en riesgo | 0 | 0/15 |  |
 | Juliana Vanessa González Vásquez | [juliana-vanessa-gonzalez-vasquez](estudiantes/juliana-vanessa-gonzalez-vasquez/) | Sin Asignar |  | 2026-07-28 | ACTIVO | al día | 0 | 0/15 |  |
-| JULIETH NATALLY PINO MORALES | [julieth-natally-pino-morales](estudiantes/julieth-natally-pino-morales/) | Giomar |  | 2026-11-25 | ACTIVO | atención | 0 | 6/15 | 2026-12-11 |
+| JULIETH NATALLY PINO MORALES | [julieth-natally-pino-morales](estudiantes/julieth-natally-pino-morales/) | Giomar |  | 2026-11-25 | ACTIVO | en riesgo | 0 | 6/15 | 2026-12-11 |
 | Julio Cesar Tirado Henao | [julio-cesar-tirado-henao](estudiantes/julio-cesar-tirado-henao/) | Wilton |  | 2026-11-28 | ACTIVO | en riesgo | 0 | 1/15 | 2026-12-21 |
 | Julián Esteban Sánchez Obregon | [julian-esteban-sanchez-obregon](estudiantes/julian-esteban-sanchez-obregon/) | Wilton |  | 2026-07-17 | ACTIVO | en riesgo | 2 | 6/15 |  |
 | Karla Alvarez Tascon | [karla-alvarez-tascon](estudiantes/karla-alvarez-tascon/) | Sin Asignar |  | 2026-01-02 | ACTIVO | al día | 0 | 0/15 | 2026-03-30 |
@@ -453,7 +453,7 @@ Generado automáticamente cada 12 horas desde Airtable · última actualización
 | Tomas Espinal Velásquez | [tomas-espinal-velasquez](estudiantes/tomas-espinal-velasquez/) | Sin Asignar |  | 2026-02-26 | ACTIVO | al día | 0 | 0/15 |  |
 | Tyrone aizawa | [tyrone-aizawa](estudiantes/tyrone-aizawa/) | Sin Asignar |  | 2026-08-26 | ACTIVO | al día | 0 | 0/15 |  |
 | Vale Agudelo | [vale-agudelo](estudiantes/vale-agudelo/) | Sin Asignar | Luis | 2025-08-23 | ACTIVO | en riesgo | 0 | 5/15 |  |
-| Valentina Castaño Luna | [valentina-castano-luna](estudiantes/valentina-castano-luna/) | Giomar |  | 2026-11-25 | ACTIVO | al día | 0 | 9/15 | 2026-12-05 |
+| Valentina Castaño Luna | [valentina-castano-luna](estudiantes/valentina-castano-luna/) | Giomar |  | 2026-11-25 | ACTIVO | atención | 0 | 9/15 | 2026-12-05 |
 | Valentina Hernandez Botero | [valentina-hernandez-botero](estudiantes/valentina-hernandez-botero/) | Wilton |  | 2026-10-24 | ACTIVO | en riesgo | 0 | 6/15 | 2026-12-21 |
 | Valentina Vargas valentina.525@gmail.com | [valentina-vargas-valentina-525-gmail-com](estudiantes/valentina-vargas-valentina-525-gmail-com/) | Giomar | Luis | 2026-05-19 | ACTIVO | en riesgo | 0 | 9/15 | 2026-12-04 |
 | Valeria Bustamante Molina | [valeria-bustamante-molina](estudiantes/valeria-bustamante-molina/) | Sin Asignar |  | 2026-12-26 | ACTIVO | al día | 0 | 0/15 |  |

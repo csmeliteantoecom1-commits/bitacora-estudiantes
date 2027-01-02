@@ -1,6 +1,6 @@
 # Carlos Martinez
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | carlosmartinezs0808@gmail.com |
 | País | España |
-| Fecha de ingreso | 2026-09-30 (93 días) |
+| Fecha de ingreso | 2026-09-30 (94 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |

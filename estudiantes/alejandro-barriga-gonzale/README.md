@@ -1,6 +1,6 @@
 # Alejandro Barriga Gonzále
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono | +573155811453 |
 | Usuario Skool |  |
 | País | Colombia |
-| Fecha de ingreso | 2026-12-16 (16 días) |
+| Fecha de ingreso | 2026-12-16 (17 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Wilton |

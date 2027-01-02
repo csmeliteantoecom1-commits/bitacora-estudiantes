@@ -1,6 +1,6 @@
 # Juan Camilo Becerra
 
-> Archivo generado automáticamente desde Airtable · última actualización 2027-01-01 18:41. Las notas manuales van en [bitacora.md](bitacora.md).
+> Archivo generado automáticamente desde Airtable · última actualización 2027-01-02 06:42. Las notas manuales van en [bitacora.md](bitacora.md).
 
 | Campo | Valor |
 |---|---|
@@ -8,7 +8,7 @@
 | Teléfono |  |
 | Usuario Skool | @juan-camilo-becerra-5849 |
 | País |  |
-| Fecha de ingreso | 2026-12-19 (13 días) |
+| Fecha de ingreso | 2026-12-19 (14 días) |
 | Fin de contrato |  ·  |
 | Closer |  |
 | CSM | Giomar |
